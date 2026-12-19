@@ -1,0 +1,307 @@
+/* SPDX-License-Identifier: LGPL-2.1-or-later
+ *
+ * Queries with canned answers in place of the server, and a clock the
+ * test moves: the request each makes, how each answer ends, and when the
+ * next request may go.
+ */
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include <time.h>
+
+#include <musicbz/musicbz.h>
+
+#include "test.h"
+#include "testing.h"
+
+/* What the next request gets, and what was asked. */
+static mbz_test_answer next_answer;
+static char last_url[2048];
+static int sent;
+static long long fake_now = 1000000;
+
+static void transport(const char *url, mbz_test_answer *answer)
+{
+    snprintf(last_url, sizeof(last_url), "%s", url);
+    sent++;
+    *answer = next_answer;
+}
+
+static long long clock_now(void)
+{
+    return fake_now;
+}
+
+static void answer(long status, const char *headers, const char *body)
+{
+    next_answer = (mbz_test_answer){0, status, headers, body};
+}
+
+static const char *message(const mbz_query *q)
+{
+    static char buf[512];
+    mbz_query_get_lasterrormessage(q, buf, sizeof(buf));
+    return buf;
+}
+
+static const char release_json[] =
+    "{\"id\":\"r1\",\"title\":\"Nevermind\",\"media\":[{\"position\":1,"
+    "\"discs\":[{\"id\":\"disc-a\",\"sectors\":1}],\"track-count\":0,"
+    "\"tracks\":[]},{\"position\":2,\"discs\":[{\"id\":\"disc-b\"}]}]}";
+
+static void test_request(void)
+{
+    mbz_test_forget_servers();
+    mbz_query *q = mbz_query_new("test-1.0", "localhost", 8080);
+    CHECK(q);
+    answer(200, "HTTP/1.1 200 OK\r\n\r\n",
+           "{\"releases\":[],\"release-count\":0}");
+    const char *names[] = {"query", "limit", "inc", NULL};
+    const char *values[] = {"title:\"a b\"&c", "5", "x", "skipped"};
+    mbz_metadata *m =
+        mbz_query_query(q, "release", NULL, NULL, 4, names, values);
+    CHECK(m);
+    /* In order of name, escaped, and fmt=json. */
+    CHECK_STR(last_url, "http://localhost:8080/ws/2/release?inc=x&limit=5&"
+                        "query=title%3A%22a%20b%22%26c&fmt=json");
+    CHECK_INT(mbz_query_get_lastresult(q), MBZ_QUERY_SUCCESS);
+    CHECK_INT(mbz_query_get_lasthttpcode(q), 200);
+    CHECK_STR(message(q), "");
+    /* A search with no results still has its list. */
+    const mbz_release_list *list = mbz_metadata_get_releaselist(m);
+    CHECK(list);
+    CHECK_INT(mbz_release_list_size(list), 0);
+    mbz_metadata_delete(m);
+
+    answer(200, "HTTP/1.1 200 OK\r\n\r\n", release_json);
+    mbz_release *r = mbz_query_lookup_release(q, "r1");
+    CHECK(r);
+    CHECK_STR(last_url,
+              "http://localhost:8080/ws/2/release/r1?inc=artists%20labels%20"
+              "recordings%20release-groups%20url-rels%20discids%20"
+              "artist-credits&fmt=json");
+    char title[4];
+    /* The whole length, and as much as fits. */
+    CHECK_INT(mbz_release_get_title(r, title, sizeof(title)), 9);
+    CHECK_STR(title, "Nev");
+    CHECK_INT(mbz_release_get_title(r, NULL, 0), 9);
+    CHECK_INT(mbz_release_get_title(NULL, title, sizeof(title)), 0);
+    CHECK_STR(title, "");
+
+    mbz_medium_list *media = mbz_release_media_matching_discid(r, "disc-b");
+    CHECK_INT(mbz_medium_list_size(media), 1);
+    CHECK_INT(mbz_medium_get_position(mbz_medium_list_item(media, 0)), 2);
+    mbz_medium_list_delete(media);
+    const mbz_medium_list *all = mbz_release_get_mediumlist(r);
+    CHECK(mbz_medium_contains_discid(mbz_medium_list_item(all, 0), "disc-a"));
+    CHECK(!mbz_medium_contains_discid(mbz_medium_list_item(all, 0), "disc-b"));
+    /* An empty list stays when the JSON gives its count, as the XML has
+       it then; otherwise there is none. */
+    CHECK(mbz_medium_get_tracklist(mbz_medium_list_item(all, 0)));
+    mbz_release_delete(r);
+
+    answer(200, "HTTP/1.1 200 OK\r\n\r\n",
+           "{\"id\":\"d1\",\"sectors\":100,\"offsets\":[150],\"releases\":[]}");
+    mbz_release_list *releases = mbz_query_lookup_discid(q, "d1");
+    CHECK(releases);
+    CHECK_INT(mbz_release_list_size(releases), 0);
+    mbz_release_list_delete(releases);
+    CHECK_STR(last_url, "http://localhost:8080/ws/2/discid/d1?fmt=json");
+    mbz_query_delete(q);
+}
+
+static void test_search_score(void)
+{
+    mbz_test_forget_servers();
+    mbz_query *q = mbz_query_new("test-1.0", "localhost", 8080);
+    answer(200, "HTTP/2 200\r\n\r\n",
+           "{\"count\":7,\"offset\":2,\"releases\":[{\"id\":\"a\",\"score\":"
+           "100},{\"id\":\"b\",\"score\":55}]}");
+    const char *names[] = {"query", "offset"};
+    const char *values[] = {"nevermind", "2"};
+    mbz_metadata *m =
+        mbz_query_query(q, "release", NULL, NULL, 2, names, values);
+    const mbz_release_list *list = mbz_metadata_get_releaselist(m);
+    CHECK_INT(mbz_release_list_size(list), 2);
+    CHECK_INT(mbz_release_list_get_count(list), 7);
+    CHECK_INT(mbz_release_list_get_offset(list), 2);
+    const mbz_entity *e = mbz_release_entity(mbz_release_list_item(list, 1));
+    char buf[32];
+    CHECK_INT(mbz_entity_ext_attributes_size(e), 1);
+    mbz_entity_ext_attribute_name(e, 0, buf, sizeof(buf));
+    CHECK_STR(buf, "ext:score");
+    mbz_entity_ext_attribute_value(e, 0, buf, sizeof(buf));
+    CHECK_STR(buf, "55");
+    CHECK_INT(mbz_entity_ext_attribute_name(e, 1, buf, sizeof(buf)), 0);
+    mbz_metadata_delete(m);
+    mbz_query_delete(q);
+}
+
+static void test_errors(void)
+{
+    mbz_test_forget_servers();
+    mbz_query *q = mbz_query_new("test-1.0", "localhost", 8080);
+    static const struct {
+        long status;
+        const char *headers;
+        mbz_query_result result;
+        const char *message;
+    } cases[] = {
+        {404, "HTTP/1.1 404 Not Found\r\n\r\n", MBZ_QUERY_RESOURCE_NOT_FOUND,
+         "404 Not Found"},
+        /* HTTP/2 has no reason phrase: libmusicbz adds it. */
+        {404, "HTTP/2 404\r\n\r\n", MBZ_QUERY_RESOURCE_NOT_FOUND,
+         "404 Not Found"},
+        {400, "HTTP/1.1 400 Bad Request\r\n\r\n", MBZ_QUERY_REQUEST_ERROR,
+         "400 Bad Request"},
+        {401, "HTTP/1.1 401 Unauthorized\r\n\r\n",
+         MBZ_QUERY_AUTHENTICATION_ERROR, "401 Unauthorized"},
+        {500, "HTTP/2 500\r\n\r\n", MBZ_QUERY_FETCH_ERROR,
+         "500 Internal Server Error"},
+        {302, "HTTP/2 302\r\n\r\n", MBZ_QUERY_FETCH_ERROR, "302"},
+    };
+    for (size_t i = 0; i < sizeof(cases) / sizeof(cases[0]); i++) {
+        answer(cases[i].status, cases[i].headers, "{\"error\":\"x\"}");
+        CHECK(!mbz_query_lookup_release(q, "r"));
+        CHECK_INT(mbz_query_get_lastresult(q), cases[i].result);
+        CHECK_INT(mbz_query_get_lasthttpcode(q), cases[i].status);
+        CHECK_STR(message(q), cases[i].message);
+    }
+    /* libcurl's own failures (CURLE_COULDNT_CONNECT, _OPERATION_TIMEDOUT). */
+    next_answer = (mbz_test_answer){7, 0, NULL, NULL};
+    CHECK(!mbz_query_lookup_release(q, "r"));
+    CHECK_INT(mbz_query_get_lastresult(q), MBZ_QUERY_CONNECTION_ERROR);
+    CHECK_INT(mbz_query_get_lasthttpcode(q), 0);
+    next_answer = (mbz_test_answer){28, 0, NULL, NULL};
+    CHECK(!mbz_query_lookup_release(q, "r"));
+    CHECK_INT(mbz_query_get_lastresult(q), MBZ_QUERY_TIMEOUT);
+    /* A body that is not JSON. */
+    answer(200, "HTTP/1.1 200 OK\r\n\r\n", "<metadata/>");
+    CHECK(!mbz_query_lookup_release(q, "r"));
+    CHECK_INT(mbz_query_get_lastresult(q), MBZ_QUERY_FETCH_ERROR);
+    /* Not paced: localhost is not MusicBrainz's. */
+    CHECK_INT(mbz_query_get_wait(q), 0);
+    mbz_query_delete(q);
+}
+
+static const char ok_json[] = "{\"id\":\"r\"}";
+
+static void test_pace(void)
+{
+    mbz_test_forget_servers();
+    mbz_query *q = mbz_query_new("test-1.0", NULL, 0);
+    mbz_query *other = mbz_query_new("other-2.0", "musicbrainz.org", 80);
+    answer(200, "HTTP/1.1 200 OK\r\n\r\n", ok_json);
+    CHECK_INT(mbz_query_get_wait(q), 0);
+    mbz_release *r = mbz_query_lookup_release(q, "r");
+    CHECK(r);
+    mbz_release_delete(r);
+    CHECK(strncmp(last_url, "http://musicbrainz.org:80/ws/2/", 31) == 0);
+    /* A second at most: the next is not sent, by any query. */
+    CHECK_INT(mbz_query_get_wait(q), 1000);
+    fake_now += 400;
+    CHECK_INT(mbz_query_get_wait(other), 600);
+    int before = sent;
+    CHECK(!mbz_query_lookup_release(other, "r"));
+    CHECK_INT(sent, before);
+    CHECK_INT(mbz_query_get_lastresult(other), MBZ_QUERY_THROTTLED);
+    CHECK_INT(mbz_query_get_lasthttpcode(other), 429);
+    CHECK_STR(message(other), "429 Too Many Requests (not sent: wait 600 ms)");
+    fake_now += 600;
+    CHECK_INT(mbz_query_get_wait(q), 0);
+    r = mbz_query_lookup_release(other, "r");
+    CHECK(r);
+    mbz_release_delete(r);
+    CHECK_INT(sent, before + 1);
+    mbz_query_delete(other);
+    mbz_query_delete(q);
+}
+
+static void test_throttled(void)
+{
+    mbz_test_forget_servers();
+    mbz_query *q = mbz_query_new("test-1.0", "localhost", 8080);
+
+    /* 503 with Retry-After in seconds. */
+    answer(503, "HTTP/1.1 503 Service Unavailable\r\nretry-after: 5\r\n\r\n",
+           "{\"error\":\"busy\"}");
+    CHECK(!mbz_query_lookup_release(q, "r"));
+    CHECK_INT(mbz_query_get_lastresult(q), MBZ_QUERY_THROTTLED);
+    CHECK_INT(mbz_query_get_lasthttpcode(q), 503);
+    CHECK_STR(message(q), "503 Service Unavailable");
+    CHECK_INT(mbz_query_get_wait(q), 5000);
+    /* Before then: not sent, and the same answer, to the same time. */
+    fake_now += 2000;
+    int before = sent;
+    CHECK(!mbz_query_lookup_release(q, "r"));
+    CHECK_INT(sent, before);
+    CHECK_INT(mbz_query_get_lastresult(q), MBZ_QUERY_THROTTLED);
+    CHECK_INT(mbz_query_get_lasthttpcode(q), 503);
+    CHECK_STR(message(q), "503 Service Unavailable (not sent: wait 3000 ms)");
+    CHECK_INT(mbz_query_get_wait(q), 3000);
+    fake_now += 3000;
+    CHECK_INT(mbz_query_get_wait(q), 0);
+    answer(200, "HTTP/1.1 200 OK\r\n\r\n", ok_json);
+    mbz_release *r = mbz_query_lookup_release(q, "r");
+    CHECK(r);
+    mbz_release_delete(r);
+    CHECK_INT(sent, before + 1);
+
+    /* 429 without Retry-After: 2 seconds. */
+    answer(429, "HTTP/2 429\r\n\r\n", "");
+    CHECK(!mbz_query_lookup_release(q, "r"));
+    CHECK_INT(mbz_query_get_lastresult(q), MBZ_QUERY_THROTTLED);
+    CHECK_STR(message(q), "429 Too Many Requests");
+    CHECK_INT(mbz_query_get_wait(q), 2000);
+    fake_now += 2000;
+
+    /* Retry-After as an HTTP date, ten seconds from now. A Retry-After
+       of the status line before a redirect's is not the answer's. */
+    char headers[256], date[64];
+    time_t when = time(NULL) + 10;
+    strftime(date, sizeof(date), "%a, %d %b %Y %H:%M:%S GMT", gmtime(&when));
+    snprintf(headers, sizeof(headers),
+             "HTTP/1.1 302 Found\r\nRetry-After: 100\r\n\r\n"
+             "HTTP/1.1 503 Service Unavailable\r\nRetry-After: %s\r\n\r\n",
+             date);
+    answer(503, headers, "");
+    CHECK(!mbz_query_lookup_release(q, "r"));
+    long long wait = mbz_query_get_wait(q);
+    CHECK(wait > 8000 && wait <= 10000);
+    fake_now += wait;
+
+    /* Retry-After past a day is a day. */
+    answer(503, "HTTP/1.1 503 x\r\nRetry-After: 99999999999999\r\n\r\n", "");
+    CHECK(!mbz_query_lookup_release(q, "r"));
+    CHECK_INT(mbz_query_get_wait(q), 24LL * 3600 * 1000);
+    mbz_test_forget_servers();
+
+    /* Retry-After that is neither: 2 seconds. */
+    answer(503, "HTTP/1.1 503 x\r\nRetry-After: soon\r\n\r\n", "");
+    CHECK(!mbz_query_lookup_release(q, "r"));
+    CHECK_INT(mbz_query_get_wait(q), 2000);
+    mbz_query_delete(q);
+}
+
+static void test_version(void)
+{
+    char buf[64];
+    int n = mbz_query_get_version(NULL, buf, sizeof(buf));
+    CHECK(n > 12);
+    CHECK(strncmp(buf, "libmusicbz-v", 12) == 0);
+}
+
+int main(void)
+{
+    mbz_test_set_transport(transport);
+    mbz_test_set_clock(clock_now);
+    test_request();
+    test_search_score();
+    test_errors();
+    test_pace();
+    test_throttled();
+    test_version();
+    if (failures)
+        fprintf(stderr, "%d checks failed\n", failures);
+    return failures ? 1 : 0;
+}

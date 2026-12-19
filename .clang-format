@@ -1,0 +1,17 @@
+# The layout of madrip's C and C++ code, for clang-format.  All of it is
+# formatted (lib/src/vocab_data.h by its generator, in the same layout);
+# CI checks the lines a pull request changes (git clang-format).
+BasedOnStyle: LLVM
+IndentWidth: 4
+ColumnLimit: 80
+BreakBeforeBraces: Custom
+BraceWrapping:
+  AfterFunction: true
+PointerAlignment: Right
+AllowShortFunctionsOnASingleLine: None
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+AllowShortBlocksOnASingleLine: Never
+AlignTrailingComments:
+  Kind: Leave
+SortIncludes: Never

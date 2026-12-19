@@ -1,0 +1,5 @@
+option('strict', type: 'boolean', value: false,
+       description: 'Treat warnings in libmusicbz\'s own code as errors ' +
+                    '(not the libraries\', as -Dwerror would)')
+option('tests', type: 'boolean', value: true,
+       description: 'Build the tests')

@@ -1,0 +1,163 @@
+# SPDX-License-Identifier: LGPL-2.1-or-later
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  linux:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          # the distribution's libcurl and cJSON
+          - name: system
+            setup: ''
+          # a second compiler's warnings
+          - name: clang
+            setup: ''
+            cc: clang
+          # AddressSanitizer (with LeakSanitizer: any leak fails the tests)
+          # and UndefinedBehaviorSanitizer
+          - name: sanitizers
+            setup: -Db_sanitize=address,undefined
+          # cJSON from its wrap, statically; curl from the system, as its
+          # wrap would need OpenSSL's
+          - name: wraps-static
+            setup: --force-fallback-for=libcjson -Ddefault_library=static
+    name: linux (${{ matrix.name }})
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install the dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y meson ninja-build libcjson-dev libcurl4-openssl-dev
+      - name: Build and test
+        env:
+          CC: ${{ matrix.cc || 'cc' }}
+        run: |
+          meson setup build -Dstrict=true ${{ matrix.setup }}
+          meson compile -C build
+          meson test -C build --print-errorlogs
+      - uses: actions/upload-artifact@v7
+        if: failure()
+        with:
+          name: testlog-${{ github.job }}-${{ strategy.job-index }}
+          path: build/meson-logs/testlog.txt
+          if-no-files-found: ignore
+
+  # libmusicbrainz5 and libmusicbz given the same recorded answers, as XML
+  # and as JSON: every getter gives the same, but for what README.md says
+  # the JSON makes (tests/compare).
+  compare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install the dependencies and libmusicbrainz5
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y meson ninja-build libcjson-dev libcurl4-openssl-dev \
+            libmusicbrainz5-dev pkg-config
+      - name: Compare
+        run: |
+          meson setup build -Dtests=false
+          meson compile -C build
+          tests/compare/compare.sh build
+
+  macos:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install Meson
+        run: brew install meson ninja
+      - name: Build and test
+        # The system's libcurl; cJSON from its wrap.
+        run: |
+          meson setup build --wrap-mode=forcefallback -Ddefault_library=static -Dstrict=true
+          meson compile -C build
+          meson test -C build --print-errorlogs
+      - uses: actions/upload-artifact@v7
+        if: failure()
+        with:
+          name: testlog-${{ github.job }}-${{ strategy.job-index }}
+          path: build/meson-logs/testlog.txt
+          if-no-files-found: ignore
+
+  msvc:
+    runs-on: windows-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        library: [shared, static]
+    name: msvc (${{ matrix.library }})
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.x'
+      - name: Install Meson
+        run: pip install meson ninja
+      - uses: ilammy/msvc-dev-cmd@v1
+      - name: Build and test
+        # libcurl (with Schannel) and cJSON from their wraps.  PowerShell,
+        # not bash, whose /usr/bin/link.exe Meson would take for MSVC's.
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $PSNativeCommandUseErrorActionPreference = $true
+          meson setup build --wrap-mode=forcefallback -Ddefault_library=${{ matrix.library }} -Dstrict=true
+          meson compile -C build
+          meson test -C build --print-errorlogs
+      - uses: actions/upload-artifact@v7
+        if: failure()
+        with:
+          name: testlog-${{ github.job }}-${{ strategy.job-index }}
+          path: build/meson-logs/testlog.txt
+          if-no-files-found: ignore
+
+  mingw:
+    name: mingw (${{ matrix.sys }})
+    runs-on: windows-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        sys: [ucrt64, mingw64]
+    defaults:
+      run:
+        shell: msys2 {0}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: msys2/setup-msys2@v2
+        with:
+          msystem: ${{ matrix.sys }}
+          update: true
+          pacboy: >-
+            cc:p meson:p ninja:p pkgconf:p python:p
+      - name: Build and test
+        run: |
+          meson setup build --wrap-mode=forcefallback -Ddefault_library=static -Dstrict=true
+          meson compile -C build
+          meson test -C build --print-errorlogs
+      - uses: actions/upload-artifact@v7
+        if: failure()
+        with:
+          name: testlog-${{ github.job }}-${{ strategy.job-index }}
+          path: build/meson-logs/testlog.txt
+          if-no-files-found: ignore
+
+  # Pull requests: the lines they change are formatted as .clang-format
+  # says.
+  format:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - name: Install clang-format
+        run: sudo apt-get update && sudo apt-get install -y clang-format
+      - name: Check the changed lines
+        run: |
+          git clang-format --diff --extensions c,h \
+            "origin/${{ github.base_ref }}" -- src tests include

@@ -1,0 +1,6 @@
+# Text files are stored with LF and checked out with LF on every platform,
+# whatever core.autocrlf says.
+* text=auto eol=lf
+
+# The recorded answers and the dumps expected of them, byte for byte.
+tests/data/** -text

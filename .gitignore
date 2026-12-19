@@ -1,0 +1,13 @@
+# Build and install directories
+/build*/
+/_build*/
+/builddir/
+/_install*/
+
+# Subprojects that Meson downloads from the wraps
+/subprojects/*/
+!/subprojects/packagefiles/
+/subprojects/packagecache/
+/subprojects/.wraplock
+
+__pycache__/

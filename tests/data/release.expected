@@ -1,0 +1,1862 @@
+xmlns: ""
+xmlnsext: ""
+generator: ""
+created: ""
+release:
+  id: "8e061dc4-790e-4587-ba53-011e7852f88d"
+  title: "Nevermind"
+  status: "Official"
+  quality: "normal"
+  disambiguation: ""
+  packaging: "Jewel Case"
+  textrepresentation:
+    language: "eng"
+    script: "Latn"
+  artistcredit:
+    namecreditlist:
+      size 1 count 1 offset 0
+      [0]
+        joinphrase: ""
+        name: "Nirvana"
+        artist:
+          id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+          type: "Group"
+          name: "Nirvana"
+          sortname: "Nirvana"
+          gender: ""
+          country: "US"
+          disambiguation: "1980s–1990s US grunge band"
+  releasegroup:
+    id: "1b022e01-4da6-387b-8658-8678046e4cef"
+    primarytype: "Album"
+    title: "Nevermind"
+    disambiguation: ""
+    firstreleasedate: "1991-09-24"
+    artistcredit:
+      namecreditlist:
+        size 1 count 1 offset 0
+        [0]
+          joinphrase: ""
+          name: "Nirvana"
+          artist:
+            id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+            type: "Group"
+            name: "Nirvana"
+            sortname: "Nirvana"
+            gender: ""
+            country: "US"
+            disambiguation: "1980s–1990s US grunge band"
+  date: "1991-09-24"
+  country: "US"
+  barcode: "0720642442524"
+  asin: "B000003TA4"
+  labelinfolist:
+    size 1 count 1 offset 0
+    [0]
+      catalognumber: "GED24425"
+      label:
+        id: "0fadc2ce-f7de-4e27-bbe6-612b317e716b"
+        type: "Imprint"
+        name: "Geffen"
+        sortname: "Geffen"
+        labelcode: 7266
+        disambiguation: ""
+        country: ""
+  mediumlist:
+    size 1 count 1 offset 0
+    trackcount: 0
+    [0]
+      title: ""
+      position: 1
+      format: "CD"
+      disclist:
+        size 32 count 32 offset 0
+        [0]
+          id: "2y0jFMwYQP7gb9iSUKagmoT6DIw-"
+          sectors: 267225
+          offsetlist:
+            size 12 count 12 offset 0
+            [0]
+              position: 1
+              offset: 150
+            [1]
+              position: 2
+              offset: 22767
+            [2]
+              position: 3
+              offset: 41887
+            [3]
+              position: 4
+              offset: 58317
+            [4]
+              position: 5
+              offset: 72102
+            [5]
+              position: 6
+              offset: 91375
+            [6]
+              position: 7
+              offset: 104652
+            [7]
+              position: 8
+              offset: 115380
+            [8]
+              position: 9
+              offset: 132165
+            [9]
+              position: 10
+              offset: 143932
+            [10]
+              position: 11
+              offset: 159870
+            [11]
+              position: 12
+              offset: 174597
+        [1]
+          id: "3ItdW499StnL_XraYrBePHfP2S0-"
+          sectors: 267042
+          offsetlist:
+            size 12 count 12 offset 0
+            [0]
+              position: 1
+              offset: 150
+            [1]
+              position: 2
+              offset: 22705
+            [2]
+              position: 3
+              offset: 41823
+            [3]
+              position: 4
+              offset: 58305
+            [4]
+              position: 5
+              offset: 72117
+            [5]
+              position: 6
+              offset: 91407
+            [6]
+              position: 7
+              offset: 104532
+            [7]
+              position: 8
+              offset: 115412
+            [8]
+              position: 9
+              offset: 132292
+            [9]
+              position: 10
+              offset: 144138
+            [10]
+              position: 11
+              offset: 160049
+            [11]
+              position: 12
+              offset: 174629
+        [2]
+          id: "4HygHMwFE8DplriX8TdvDdoyHWs-"
+          sectors: 267507
+          offsetlist:
+            size 12 count 12 offset 0
+            [0]
+              position: 1
+              offset: 150
+            [1]
+              position: 2
+              offset: 22812
+            [2]
+              position: 3
+              offset: 41947
+            [3]
+              position: 4
+              offset: 58380
+            [4]
+              position: 5
+              offset: 72187
+            [5]
+              position: 6
+              offset: 91485
+            [6]
+              position: 7
+              offset: 104675
+            [7]
+              position: 8
+              offset: 115405
+            [8]
+              position: 9
+              offset: 132210
+            [9]
+              position: 10
+              offset: 143990
+            [10]
+              position: 11
+              offset: 159942
+            [11]
+              position: 12
+              offset: 174687
+        [3]
+          id: "64e.YDM.N2tZJzmqrN48iWfJ9.4-"
+          sectors: 267238
+          offsetlist:
+            size 12 count 12 offset 0
+            [0]
+              position: 1
+              offset: 193
+            [1]
+              position: 2
+              offset: 22778
+            [2]
+              position: 3
+              offset: 41898
+            [3]
+              position: 4
+              offset: 58328
+            [4]
+              position: 5
+              offset: 72110
+            [5]
+              position: 6
+              offset: 91385
+            [6]
+              position: 7
+              offset: 104660
+            [7]
+              position: 8
+              offset: 115395
+            [8]
+              position: 9
+              offset: 132185
+            [9]
+              position: 10
+              offset: 143943
+            [10]
+              position: 11
+              offset: 159878
+            [11]
+              position: 12
+              offset: 174608
+        [4]
+          id: "7wJofg9FI0Y4mcRYJQxkVCnlqAM-"
+          sectors: 267362
+          offsetlist:
+            size 12 count 12 offset 0
+            [0]
+              position: 1
+              offset: 187
+            [1]
+              position: 2
+              offset: 22832
+            [2]
+              position: 3
+              offset: 41950
+            [3]
+              position: 4
+              offset: 58372
+            [4]
+              position: 5
+              offset: 72167
+            [5]
+              position: 6
+              offset: 91440
+            [6]
+              position: 7
+              offset: 104717
+            [7]
+              position: 8
+              offset: 115435
+            [8]
+              position: 9
+              offset: 132227
+            [9]
+              position: 10
+              offset: 143997
+            [10]
+              position: 11
+              offset: 159935
+            [11]
+              position: 12
+              offset: 174662
+        [5]
+          id: "A2sFNLDz0QFkD3G2ooUmhXeyqh8-"
+          sectors: 267357
+          offsetlist:
+            size 12 count 12 offset 0
+            [0]
+              position: 1
+              offset: 150
+            [1]
+              position: 2
+              offset: 22812
+            [2]
+              position: 3
+              offset: 41947
+            [3]
+              position: 4
+              offset: 58380
+            [4]
+              position: 5
+              offset: 72187
+            [5]
+              position: 6
+              offset: 91485
+            [6]
+              position: 7
+              offset: 104675
+            [7]
+              position: 8
+              offset: 115405
+            [8]
+              position: 9
+              offset: 132210
+            [9]
+              position: 10
+              offset: 143990
+            [10]
+              position: 11
+              offset: 159942
+            [11]
+              position: 12
+              offset: 174687
+        [6]
+          id: "AsT3m__Kt0RhqxFvDrafhMnci1I-"
+          sectors: 267225
+          offsetlist:
+            size 12 count 12 offset 0
+            [0]
+              position: 1
+              offset: 150
+            [1]
+              position: 2
+              offset: 22768
+            [2]
+              position: 3
+              offset: 41888
+            [3]
+              position: 4
+              offset: 58318
+            [4]
+              position: 5
+              offset: 72103
+            [5]
+              position: 6
+              offset: 91375
+            [6]
+              position: 7
+              offset: 104653
+            [7]
+              position: 8
+              offset: 115380
+            [8]
+              position: 9
+              offset: 132165
+            [9]
+              position: 10
+              offset: 143933
+            [10]
+              position: 11
+              offset: 159870
+            [11]
+              position: 12
+              offset: 174598
+        [7]
+          id: "BMKwOLLlihxLhDFnh60_8ONHCu4-"
+          sectors: 267325
+          offsetlist:
+            size 12 count 12 offset 0
+            [0]
+              position: 1
+              offset: 150
+            [1]
+              position: 2
+              offset: 22795
+            [2]
+              position: 3
+              offset: 41912
+            [3]
+              position: 4
+              offset: 58335
+            [4]
+              position: 5
+              offset: 72130
+            [5]
+              position: 6
+              offset: 91402
+            [6]
+              position: 7
+              offset: 104680
+            [7]
+              position: 8
+              offset: 115397
+            [8]
+              position: 9
+              offset: 132190
+            [9]
+              position: 10
+              offset: 143960
+            [10]
+              position: 11
+              offset: 159897
+            [11]
+              position: 12
+              offset: 174625
+        [8]
+          id: "HOtHvphb0XtheJeYJS.6UUY3TSU-"
+          sectors: 267258
+          offsetlist:
+            size 12 count 12 offset 0
+            [0]
+              position: 1
+              offset: 183
+            [1]
+              position: 2
+              offset: 22800
+            [2]
+              position: 3
+              offset: 41920
+            [3]
+              position: 4
+              offset: 58350
+            [4]
+              position: 5
+              offset: 72135
+            [5]
+              position: 6
+              offset: 91408
+            [6]
+              position: 7
+              offset: 104685
+            [7]
+              position: 8
+              offset: 115413
+            [8]
+              position: 9
+              offset: 132198
+            [9]
+              position: 10
+              offset: 143965
+            [10]
+              position: 11
+              offset: 159903
+            [11]
+              position: 12
+              offset: 174630
+        [9]
+          id: "Ht14QfK8Hqz7OFqFUz7aDImhpHI-"
+          sectors: 267205
+          offsetlist:
+            size 12 count 12 offset 0
+            [0]
+              position: 1
+              offset: 150
+            [1]
+              position: 2
+              offset: 22757
+            [2]
+              position: 3
+              offset: 41875
+            [3]
+              position: 4
+              offset: 58297
+            [4]
+              position: 5
+              offset: 72092
+            [5]
+              position: 6
+              offset: 91365
+            [6]
+              position: 7
+              offset: 104642
+            [7]
+              position: 8
+              offset: 115360
+            [8]
+              position: 9
+              offset: 132152
+            [9]
+              position: 10
+              offset: 143922
+            [10]
+              position: 11
+              offset: 159860
+            [11]
+              position: 12
+              offset: 174587
+        [10]
+          id: "I5l9cCSFccLKFEKS.7wqSZAorPU-"
+          sectors: 267257
+          offsetlist:
+            size 12 count 12 offset 0
+            [0]
+              position: 1
+              offset: 150
+            [1]
+              position: 2
+              offset: 22767
+            [2]
+              position: 3
+              offset: 41887
+            [3]
+              position: 4
+              offset: 58317
+            [4]
+              position: 5
+              offset: 72102
+            [5]
+              position: 6
+              offset: 91375
+            [6]
+              position: 7
+              offset: 104652
+            [7]
+              position: 8
+              offset: 115380
+            [8]
+              position: 9
+              offset: 132165
+            [9]
+              position: 10
+              offset: 143932
+            [10]
+              position: 11
+              offset: 159870
+            [11]
+              position: 12
+              offset: 174597
+        [11]
+          id: "JeF6n9BaVHVeDET4R9iUXpoF0bM-"
+          sectors: 267237
+          offsetlist:
+            size 12 count 12 offset 0
+            [0]
+              position: 1
+              offset: 193
+            [1]
+              position: 2
+              offset: 22778
+            [2]
+              position: 3
+              offset: 41898
+            [3]
+              position: 4
+              offset: 58328
+            [4]
+              position: 5
+              offset: 72110
+            [5]
+              position: 6
+              offset: 91385
+            [6]
+              position: 7
+              offset: 104660
+            [7]
+              position: 8
+              offset: 115395
+            [8]
+              position: 9
+              offset: 132185
+            [9]
+              position: 10
+              offset: 143943
+            [10]
+              position: 11
+              offset: 159878
+            [11]
+              position: 12
+              offset: 174608
+        [12]
+          id: "Lh2JvlGYfrRslj5hlEBfbUNWLaY-"
+          sectors: 267400
+          offsetlist:
+            size 12 count 12 offset 0
+            [0]
+              position: 1
+              offset: 150
+            [1]
+              position: 2
+              offset: 22737
+            [2]
+              position: 3
+              offset: 41850
+            [3]
+              position: 4
+              offset: 58275
+            [4]
+              position: 5
+              offset: 72050
+            [5]
+              position: 6
+              offset: 91337
+            [6]
+              position: 7
+              offset: 104625
+            [7]
+              position: 8
+              offset: 115337
+            [8]
+              position: 9
+              offset: 132112
+            [9]
+              position: 10
+              offset: 143900
+            [10]
+              position: 11
+              offset: 159850
+            [11]
+              position: 12
+              offset: 174562
+        [13]
+          id: "MjIUJNF9_.RN9VyMo2pVnoiQCXQ-"
+          sectors: 267195
+          offsetlist:
+            size 12 count 12 offset 0
+            [0]
+              position: 1
+              offset: 150
+            [1]
+              position: 2
+              offset: 22735
+            [2]
+              position: 3
+              offset: 41855
+            [3]
+              position: 4
+              offset: 58285
+            [4]
+              position: 5
+              offset: 72068
+            [5]
+              position: 6
+              offset: 91343
+            [6]
+              position: 7
+              offset: 104618
+            [7]
+              position: 8
+              offset: 115353
+            [8]
+              position: 9
+              offset: 132143
+            [9]
+              position: 10
+              offset: 143900
+            [10]
+              position: 11
+              offset: 159835
+            [11]
+              position: 12
+              offset: 174565
+        [14]
+          id: "NJr9U1sKs4jfX0fSc5Hgea__b4k-"
+          sectors: 267232
+          offsetlist:
+            size 12 count 12 offset 0
+            [0]
+              position: 1
+              offset: 182
+            [1]
+              position: 2
+              offset: 22765
+            [2]
+              position: 3
+              offset: 41882
+            [3]
+              position: 4
+              offset: 58312
+            [4]
+              position: 5
+              offset: 72100
+            [5]
+              position: 6
+              offset: 91372
+            [6]
+              position: 7
+              offset: 104650
+            [7]
+              position: 8
+              offset: 115375
+            [8]
+              position: 9
+              offset: 132167
+            [9]
+              position: 10
+              offset: 143930
+            [10]
+              position: 11
+              offset: 159867
+            [11]
+              position: 12
+              offset: 174595
+        [15]
+          id: "NnVrDEGbm6fiAcn2RxXb.1SsVZM-"
+          sectors: 267200
+          offsetlist:
+            size 12 count 12 offset 0
+            [0]
+              position: 1
+              offset: 150
+            [1]
+              position: 2
+              offset: 22733
+            [2]
+              position: 3
+              offset: 41850
+            [3]
+              position: 4
+              offset: 58273
+            [4]
+              position: 5
+              offset: 72068
+            [5]
+              position: 6
+              offset: 91340
+            [6]
+              position: 7
+              offset: 104618
+            [7]
+              position: 8
+              offset: 115348
+            [8]
+              position: 9
+              offset: 132128
+            [9]
+              position: 10
+              offset: 143898
+            [10]
+              position: 11
+              offset: 159835
+            [11]
+              position: 12
+              offset: 174563
+        [16]
+          id: "OXXfcM7NxQBhSR7XOxR.HLOrDOg-"
+          sectors: 267238
+          offsetlist:
+            size 12 count 12 offset 0
+            [0]
+              position: 1
+              offset: 150
+            [1]
+              position: 2
+              offset: 22778
+            [2]
+              position: 3
+              offset: 41898
+            [3]
+              position: 4
+              offset: 58328
+            [4]
+              position: 5
+              offset: 72110
+            [5]
+              position: 6
+              offset: 91385
+            [6]
+              position: 7
+              offset: 104660
+            [7]
+              position: 8
+              offset: 115395
+            [8]
+              position: 9
+              offset: 132185
+            [9]
+              position: 10
+              offset: 143943
+            [10]
+              position: 11
+              offset: 159878
+            [11]
+              position: 12
+              offset: 174608
+        [17]
+          id: "Owm_g8FxQE8z6sNKI.pZV7ia92w-"
+          sectors: 267447
+          offsetlist:
+            size 12 count 12 offset 0
+            [0]
+              position: 1
+              offset: 187
+            [1]
+              position: 2
+              offset: 22807
+            [2]
+              position: 3
+              offset: 41924
+            [3]
+              position: 4
+              offset: 58374
+            [4]
+              position: 5
+              offset: 72142
+            [5]
+              position: 6
+              offset: 91414
+            [6]
+              position: 7
+              offset: 104689
+            [7]
+              position: 8
+              offset: 115439
+            [8]
+              position: 9
+              offset: 132229
+            [9]
+              position: 10
+              offset: 143972
+            [10]
+              position: 11
+              offset: 159907
+            [11]
+              position: 12
+              offset: 174634
+        [18]
+          id: "QAMq9tguM.iN6lhqHpeCuxufY6M-"
+          sectors: 267219
+          offsetlist:
+            size 12 count 12 offset 0
+            [0]
+              position: 1
+              offset: 150
+            [1]
+              position: 2
+              offset: 22737
+            [2]
+              position: 3
+              offset: 41859
+            [3]
+              position: 4
+              offset: 58291
+            [4]
+              position: 5
+              offset: 72076
+            [5]
+              position: 6
+              offset: 91353
+            [6]
+              position: 7
+              offset: 104630
+            [7]
+              position: 8
+              offset: 115367
+            [8]
+              position: 9
+              offset: 132159
+            [9]
+              position: 10
+              offset: 143918
+            [10]
+              position: 11
+              offset: 159855
+            [11]
+              position: 12
+              offset: 174587
+        [19]
+          id: "UqexMfnVax2iSjBwg9TmOb5lnN8-"
+          sectors: 267388
+          offsetlist:
+            size 12 count 12 offset 0
+            [0]
+              position: 1
+              offset: 193
+            [1]
+              position: 2
+              offset: 22778
+            [2]
+              position: 3
+              offset: 41898
+            [3]
+              position: 4
+              offset: 58328
+            [4]
+              position: 5
+              offset: 72110
+            [5]
+              position: 6
+              offset: 91385
+            [6]
+              position: 7
+              offset: 104660
+            [7]
+              position: 8
+              offset: 115395
+            [8]
+              position: 9
+              offset: 132185
+            [9]
+              position: 10
+              offset: 143943
+            [10]
+              position: 11
+              offset: 159878
+            [11]
+              position: 12
+              offset: 174608
+        [20]
+          id: "WP4fx9yZR1HWttRLO_XBhmB9yR4-"
+          sectors: 267395
+          offsetlist:
+            size 12 count 12 offset 0
+            [0]
+              position: 1
+              offset: 182
+            [1]
+              position: 2
+              offset: 22797
+            [2]
+              position: 3
+              offset: 41917
+            [3]
+              position: 4
+              offset: 58355
+            [4]
+              position: 5
+              offset: 72145
+            [5]
+              position: 6
+              offset: 91420
+            [6]
+              position: 7
+              offset: 104695
+            [7]
+              position: 8
+              offset: 115427
+            [8]
+              position: 9
+              offset: 132217
+            [9]
+              position: 10
+              offset: 143970
+            [10]
+              position: 11
+              offset: 159910
+            [11]
+              position: 12
+              offset: 174632
+        [21]
+          id: "WU1s6Q8gGevVArUfOJqsbbiOQCk-"
+          sectors: 267200
+          offsetlist:
+            size 12 count 12 offset 0
+            [0]
+              position: 1
+              offset: 150
+            [1]
+              position: 2
+              offset: 22733
+            [2]
+              position: 3
+              offset: 41850
+            [3]
+              position: 4
+              offset: 58280
+            [4]
+              position: 5
+              offset: 72068
+            [5]
+              position: 6
+              offset: 91340
+            [6]
+              position: 7
+              offset: 104618
+            [7]
+              position: 8
+              offset: 115343
+            [8]
+              position: 9
+              offset: 132135
+            [9]
+              position: 10
+              offset: 143898
+            [10]
+              position: 11
+              offset: 159835
+            [11]
+              position: 12
+              offset: 174563
+        [22]
+          id: "XB1iaQGWlaYkJfcUX.SXtlEFSW8-"
+          sectors: 267257
+          offsetlist:
+            size 12 count 12 offset 0
+            [0]
+              position: 1
+              offset: 150
+            [1]
+              position: 2
+              offset: 22735
+            [2]
+              position: 3
+              offset: 41860
+            [3]
+              position: 4
+              offset: 58352
+            [4]
+              position: 5
+              offset: 72072
+            [5]
+              position: 6
+              offset: 91347
+            [6]
+              position: 7
+              offset: 104625
+            [7]
+              position: 8
+              offset: 115422
+            [8]
+              position: 9
+              offset: 132215
+            [9]
+              position: 10
+              offset: 143982
+            [10]
+              position: 11
+              offset: 159845
+            [11]
+              position: 12
+              offset: 174572
+        [23]
+          id: "aJ0q68LpWI7X6LRW2VIlu.0BmF4-"
+          sectors: 266895
+          offsetlist:
+            size 12 count 12 offset 0
+            [0]
+              position: 1
+              offset: 150
+            [1]
+              position: 2
+              offset: 22735
+            [2]
+              position: 3
+              offset: 41855
+            [3]
+              position: 4
+              offset: 58285
+            [4]
+              position: 5
+              offset: 72067
+            [5]
+              position: 6
+              offset: 91342
+            [6]
+              position: 7
+              offset: 104542
+            [7]
+              position: 8
+              offset: 115277
+            [8]
+              position: 9
+              offset: 131992
+            [9]
+              position: 10
+              offset: 143750
+            [10]
+              position: 11
+              offset: 159610
+            [11]
+              position: 12
+              offset: 174265
+        [24]
+          id: "bDCCdX8vZbnGiGD4tcN8aGNdkZc-"
+          sectors: 267125
+          offsetlist:
+            size 12 count 12 offset 0
+            [0]
+              position: 1
+              offset: 150
+            [1]
+              position: 2
+              offset: 22717
+            [2]
+              position: 3
+              offset: 41837
+            [3]
+              position: 4
+              offset: 58273
+            [4]
+              position: 5
+              offset: 72053
+            [5]
+              position: 6
+              offset: 91327
+            [6]
+              position: 7
+              offset: 104601
+            [7]
+              position: 8
+              offset: 115341
+            [8]
+              position: 9
+              offset: 132131
+            [9]
+              position: 10
+              offset: 143885
+            [10]
+              position: 11
+              offset: 159823
+            [11]
+              position: 12
+              offset: 174551
+        [25]
+          id: "c3qPQsVWGsSqoLDfhpscbSUE1Rg-"
+          sectors: 267192
+          offsetlist:
+            size 12 count 12 offset 0
+            [0]
+              position: 1
+              offset: 150
+            [1]
+              position: 2
+              offset: 22732
+            [2]
+              position: 3
+              offset: 41852
+            [3]
+              position: 4
+              offset: 58282
+            [4]
+              position: 5
+              offset: 72067
+            [5]
+              position: 6
+              offset: 91340
+            [6]
+              position: 7
+              offset: 104617
+            [7]
+              position: 8
+              offset: 115345
+            [8]
+              position: 9
+              offset: 132137
+            [9]
+              position: 10
+              offset: 143897
+            [10]
+              position: 11
+              offset: 159835
+            [11]
+              position: 12
+              offset: 174562
+        [26]
+          id: "eSYc6AlHqIoJuRcf47DZ9RQbxfQ-"
+          sectors: 267237
+          offsetlist:
+            size 12 count 12 offset 0
+            [0]
+              position: 1
+              offset: 192
+            [1]
+              position: 2
+              offset: 22777
+            [2]
+              position: 3
+              offset: 41897
+            [3]
+              position: 4
+              offset: 58327
+            [4]
+              position: 5
+              offset: 72110
+            [5]
+              position: 6
+              offset: 91385
+            [6]
+              position: 7
+              offset: 104660
+            [7]
+              position: 8
+              offset: 115395
+            [8]
+              position: 9
+              offset: 132185
+            [9]
+              position: 10
+              offset: 143942
+            [10]
+              position: 11
+              offset: 159877
+            [11]
+              position: 12
+              offset: 174607
+        [27]
+          id: "h0DTNiCRBpsde_8EHLrVRn7Ivjs-"
+          sectors: 266866
+          offsetlist:
+            size 12 count 12 offset 0
+            [0]
+              position: 1
+              offset: 150
+            [1]
+              position: 2
+              offset: 22678
+            [2]
+              position: 3
+              offset: 41790
+            [3]
+              position: 4
+              offset: 58261
+            [4]
+              position: 5
+              offset: 72057
+            [5]
+              position: 6
+              offset: 91328
+            [6]
+              position: 7
+              offset: 104422
+            [7]
+              position: 8
+              offset: 115286
+            [8]
+              position: 9
+              offset: 132146
+            [9]
+              position: 10
+              offset: 143989
+            [10]
+              position: 11
+              offset: 159895
+            [11]
+              position: 12
+              offset: 174456
+        [28]
+          id: "i7egWcRUZEWeaRITy0Gw07JuZuc-"
+          sectors: 267257
+          offsetlist:
+            size 12 count 12 offset 0
+            [0]
+              position: 1
+              offset: 182
+            [1]
+              position: 2
+              offset: 22800
+            [2]
+              position: 3
+              offset: 41920
+            [3]
+              position: 4
+              offset: 58350
+            [4]
+              position: 5
+              offset: 72135
+            [5]
+              position: 6
+              offset: 91407
+            [6]
+              position: 7
+              offset: 104685
+            [7]
+              position: 8
+              offset: 115412
+            [8]
+              position: 9
+              offset: 132197
+            [9]
+              position: 10
+              offset: 143965
+            [10]
+              position: 11
+              offset: 159902
+            [11]
+              position: 12
+              offset: 174630
+        [29]
+          id: "kbg76ZV00VdU5VKJTObxBoiojpg-"
+          sectors: 267225
+          offsetlist:
+            size 12 count 12 offset 0
+            [0]
+              position: 1
+              offset: 150
+            [1]
+              position: 2
+              offset: 22732
+            [2]
+              position: 3
+              offset: 41850
+            [3]
+              position: 4
+              offset: 58297
+            [4]
+              position: 5
+              offset: 72067
+            [5]
+              position: 6
+              offset: 91340
+            [6]
+              position: 7
+              offset: 104617
+            [7]
+              position: 8
+              offset: 115360
+            [8]
+              position: 9
+              offset: 132152
+            [9]
+              position: 10
+              offset: 143902
+            [10]
+              position: 11
+              offset: 159835
+            [11]
+              position: 12
+              offset: 174562
+        [30]
+          id: "nZ8Sp2EEJ6CGyQ.Tct1_cCl8Ig4-"
+          sectors: 266904
+          offsetlist:
+            size 12 count 12 offset 0
+            [0]
+              position: 1
+              offset: 150
+            [1]
+              position: 2
+              offset: 22764
+            [2]
+              position: 3
+              offset: 41875
+            [3]
+              position: 4
+              offset: 58322
+            [4]
+              position: 5
+              offset: 72063
+            [5]
+              position: 6
+              offset: 91317
+            [6]
+              position: 7
+              offset: 104405
+            [7]
+              position: 8
+              offset: 115154
+            [8]
+              position: 9
+              offset: 131943
+            [9]
+              position: 10
+              offset: 143667
+            [10]
+              position: 11
+              offset: 159563
+            [11]
+              position: 12
+              offset: 174172
+        [31]
+          id: "x31oxKTjImYK3BJhX9SxxustXLY-"
+          sectors: 267225
+          offsetlist:
+            size 12 count 12 offset 0
+            [0]
+              position: 1
+              offset: 182
+            [1]
+              position: 2
+              offset: 22765
+            [2]
+              position: 3
+              offset: 41885
+            [3]
+              position: 4
+              offset: 58315
+            [4]
+              position: 5
+              offset: 72100
+            [5]
+              position: 6
+              offset: 91372
+            [6]
+              position: 7
+              offset: 104650
+            [7]
+              position: 8
+              offset: 115377
+            [8]
+              position: 9
+              offset: 132170
+            [9]
+              position: 10
+              offset: 143930
+            [10]
+              position: 11
+              offset: 159867
+            [11]
+              position: 12
+              offset: 174595
+      tracklist:
+        size 12 count 12 offset 0
+        [0]
+          position: 1
+          title: "Smells Like Teen Spirit"
+          recording:
+            id: "5fb524f1-8cc8-4c04-a921-e34c0a911ea7"
+            title: "Smells Like Teen Spirit"
+            length: 301133
+            disambiguation: ""
+            artistcredit:
+              namecreditlist:
+                size 1 count 1 offset 0
+                [0]
+                  joinphrase: ""
+                  name: "Nirvana"
+                  artist:
+                    id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+                    type: "Group"
+                    name: "Nirvana"
+                    sortname: "Nirvana"
+                    gender: ""
+                    country: "US"
+                    disambiguation: "1980s–1990s US grunge band"
+          length: 301133
+          artistcredit:
+            namecreditlist:
+              size 1 count 1 offset 0
+              [0]
+                joinphrase: ""
+                name: "Nirvana"
+                artist:
+                  id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+                  type: "Group"
+                  name: "Nirvana"
+                  sortname: "Nirvana"
+                  gender: ""
+                  country: "US"
+                  disambiguation: "1980s–1990s US grunge band"
+          number: "1"
+        [1]
+          position: 2
+          title: "In Bloom"
+          recording:
+            id: "593e9317-a327-4a31-b796-416c62dcf49d"
+            title: "In Bloom"
+            length: 255000
+            disambiguation: "Nevermind version"
+            artistcredit:
+              namecreditlist:
+                size 1 count 1 offset 0
+                [0]
+                  joinphrase: ""
+                  name: "Nirvana"
+                  artist:
+                    id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+                    type: "Group"
+                    name: "Nirvana"
+                    sortname: "Nirvana"
+                    gender: ""
+                    country: "US"
+                    disambiguation: "1980s–1990s US grunge band"
+          length: 254933
+          artistcredit:
+            namecreditlist:
+              size 1 count 1 offset 0
+              [0]
+                joinphrase: ""
+                name: "Nirvana"
+                artist:
+                  id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+                  type: "Group"
+                  name: "Nirvana"
+                  sortname: "Nirvana"
+                  gender: ""
+                  country: "US"
+                  disambiguation: "1980s–1990s US grunge band"
+          number: "2"
+        [2]
+          position: 3
+          title: "Come as You Are"
+          recording:
+            id: "70ac6733-068f-4613-b06b-bea17cfbcc30"
+            title: "Come as You Are"
+            length: 219026
+            disambiguation: "original studio mix"
+            artistcredit:
+              namecreditlist:
+                size 1 count 1 offset 0
+                [0]
+                  joinphrase: ""
+                  name: "Nirvana"
+                  artist:
+                    id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+                    type: "Group"
+                    name: "Nirvana"
+                    sortname: "Nirvana"
+                    gender: ""
+                    country: "US"
+                    disambiguation: "1980s–1990s US grunge band"
+          length: 219066
+          artistcredit:
+            namecreditlist:
+              size 1 count 1 offset 0
+              [0]
+                joinphrase: ""
+                name: "Nirvana"
+                artist:
+                  id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+                  type: "Group"
+                  name: "Nirvana"
+                  sortname: "Nirvana"
+                  gender: ""
+                  country: "US"
+                  disambiguation: "1980s–1990s US grunge band"
+          number: "3"
+        [3]
+          position: 4
+          title: "Breed"
+          recording:
+            id: "0cf9f95f-70e7-4f2e-8075-5d8ba38dd4a3"
+            title: "Breed"
+            length: 183840
+            disambiguation: ""
+            artistcredit:
+              namecreditlist:
+                size 1 count 1 offset 0
+                [0]
+                  joinphrase: ""
+                  name: "Nirvana"
+                  artist:
+                    id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+                    type: "Group"
+                    name: "Nirvana"
+                    sortname: "Nirvana"
+                    gender: ""
+                    country: "US"
+                    disambiguation: "1980s–1990s US grunge band"
+          length: 183760
+          artistcredit:
+            namecreditlist:
+              size 1 count 1 offset 0
+              [0]
+                joinphrase: ""
+                name: "Nirvana"
+                artist:
+                  id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+                  type: "Group"
+                  name: "Nirvana"
+                  sortname: "Nirvana"
+                  gender: ""
+                  country: "US"
+                  disambiguation: "1980s–1990s US grunge band"
+          number: "4"
+        [4]
+          position: 5
+          title: "Lithium"
+          recording:
+            id: "3fac712c-4196-4865-8c1a-94231a7da309"
+            title: "Lithium"
+            length: 257040
+            disambiguation: ""
+            artistcredit:
+              namecreditlist:
+                size 1 count 1 offset 0
+                [0]
+                  joinphrase: ""
+                  name: "Nirvana"
+                  artist:
+                    id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+                    type: "Group"
+                    name: "Nirvana"
+                    sortname: "Nirvana"
+                    gender: ""
+                    country: "US"
+                    disambiguation: "1980s–1990s US grunge band"
+          length: 257000
+          artistcredit:
+            namecreditlist:
+              size 1 count 1 offset 0
+              [0]
+                joinphrase: ""
+                name: "Nirvana"
+                artist:
+                  id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+                  type: "Group"
+                  name: "Nirvana"
+                  sortname: "Nirvana"
+                  gender: ""
+                  country: "US"
+                  disambiguation: "1980s–1990s US grunge band"
+          number: "5"
+        [5]
+          position: 6
+          title: "Polly"
+          recording:
+            id: "d088ed9e-1921-4568-ae75-fba8b15ed206"
+            title: "Polly"
+            length: 177000
+            disambiguation: ""
+            artistcredit:
+              namecreditlist:
+                size 1 count 1 offset 0
+                [0]
+                  joinphrase: ""
+                  name: "Nirvana"
+                  artist:
+                    id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+                    type: "Group"
+                    name: "Nirvana"
+                    sortname: "Nirvana"
+                    gender: ""
+                    country: "US"
+                    disambiguation: "1980s–1990s US grunge band"
+          length: 177000
+          artistcredit:
+            namecreditlist:
+              size 1 count 1 offset 0
+              [0]
+                joinphrase: ""
+                name: "Nirvana"
+                artist:
+                  id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+                  type: "Group"
+                  name: "Nirvana"
+                  sortname: "Nirvana"
+                  gender: ""
+                  country: "US"
+                  disambiguation: "1980s–1990s US grunge band"
+          number: "6"
+        [6]
+          position: 7
+          title: "Territorial Pissings"
+          recording:
+            id: "dbaa10b1-d46a-4960-8b50-4e2d80c8113c"
+            title: "Territorial Pissings"
+            length: 143000
+            disambiguation: ""
+            artistcredit:
+              namecreditlist:
+                size 1 count 1 offset 0
+                [0]
+                  joinphrase: ""
+                  name: "Nirvana"
+                  artist:
+                    id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+                    type: "Group"
+                    name: "Nirvana"
+                    sortname: "Nirvana"
+                    gender: ""
+                    country: "US"
+                    disambiguation: "1980s–1990s US grunge band"
+          length: 143133
+          artistcredit:
+            namecreditlist:
+              size 1 count 1 offset 0
+              [0]
+                joinphrase: ""
+                name: "Nirvana"
+                artist:
+                  id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+                  type: "Group"
+                  name: "Nirvana"
+                  sortname: "Nirvana"
+                  gender: ""
+                  country: "US"
+                  disambiguation: "1980s–1990s US grunge band"
+          number: "7"
+        [7]
+          position: 8
+          title: "Drain You"
+          recording:
+            id: "11cc49bd-f531-4cdd-9b59-e1f59b06c1d7"
+            title: "Drain You"
+            length: 223880
+            disambiguation: ""
+            artistcredit:
+              namecreditlist:
+                size 1 count 1 offset 0
+                [0]
+                  joinphrase: ""
+                  name: "Nirvana"
+                  artist:
+                    id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+                    type: "Group"
+                    name: "Nirvana"
+                    sortname: "Nirvana"
+                    gender: ""
+                    country: "US"
+                    disambiguation: "1980s–1990s US grunge band"
+          length: 223866
+          artistcredit:
+            namecreditlist:
+              size 1 count 1 offset 0
+              [0]
+                joinphrase: ""
+                name: "Nirvana"
+                artist:
+                  id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+                  type: "Group"
+                  name: "Nirvana"
+                  sortname: "Nirvana"
+                  gender: ""
+                  country: "US"
+                  disambiguation: "1980s–1990s US grunge band"
+          number: "8"
+        [8]
+          position: 9
+          title: "Lounge Act"
+          recording:
+            id: "aef0677b-93b4-4c66-be74-10120d0e6f5a"
+            title: "Lounge Act"
+            length: 156800
+            disambiguation: ""
+            artistcredit:
+              namecreditlist:
+                size 1 count 1 offset 0
+                [0]
+                  joinphrase: ""
+                  name: "Nirvana"
+                  artist:
+                    id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+                    type: "Group"
+                    name: "Nirvana"
+                    sortname: "Nirvana"
+                    gender: ""
+                    country: "US"
+                    disambiguation: "1980s–1990s US grunge band"
+          length: 156773
+          artistcredit:
+            namecreditlist:
+              size 1 count 1 offset 0
+              [0]
+                joinphrase: ""
+                name: "Nirvana"
+                artist:
+                  id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+                  type: "Group"
+                  name: "Nirvana"
+                  sortname: "Nirvana"
+                  gender: ""
+                  country: "US"
+                  disambiguation: "1980s–1990s US grunge band"
+          number: "9"
+        [9]
+          position: 10
+          title: "Stay Away"
+          recording:
+            id: "8bf26383-8b9b-4252-9cb3-0efa4d3f47f1"
+            title: "Stay Away"
+            length: 212466
+            disambiguation: ""
+            artistcredit:
+              namecreditlist:
+                size 1 count 1 offset 0
+                [0]
+                  joinphrase: ""
+                  name: "Nirvana"
+                  artist:
+                    id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+                    type: "Group"
+                    name: "Nirvana"
+                    sortname: "Nirvana"
+                    gender: ""
+                    country: "US"
+                    disambiguation: "1980s–1990s US grunge band"
+          length: 212466
+          artistcredit:
+            namecreditlist:
+              size 1 count 1 offset 0
+              [0]
+                joinphrase: ""
+                name: "Nirvana"
+                artist:
+                  id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+                  type: "Group"
+                  name: "Nirvana"
+                  sortname: "Nirvana"
+                  gender: ""
+                  country: "US"
+                  disambiguation: "1980s–1990s US grunge band"
+          number: "10"
+        [10]
+          position: 11
+          title: "On a Plain"
+          recording:
+            id: "ea61d42b-9a76-47fd-bcf7-df911640c309"
+            title: "On a Plain"
+            length: 196373
+            disambiguation: ""
+            artistcredit:
+              namecreditlist:
+                size 1 count 1 offset 0
+                [0]
+                  joinphrase: ""
+                  name: "Nirvana"
+                  artist:
+                    id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+                    type: "Group"
+                    name: "Nirvana"
+                    sortname: "Nirvana"
+                    gender: ""
+                    country: "US"
+                    disambiguation: "1980s–1990s US grunge band"
+          length: 196400
+          artistcredit:
+            namecreditlist:
+              size 1 count 1 offset 0
+              [0]
+                joinphrase: ""
+                name: "Nirvana"
+                artist:
+                  id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+                  type: "Group"
+                  name: "Nirvana"
+                  sortname: "Nirvana"
+                  gender: ""
+                  country: "US"
+                  disambiguation: "1980s–1990s US grunge band"
+          number: "11"
+        [11]
+          position: 12
+          title: "Something in the Way / Endless, Nameless"
+          recording:
+            id: "d506a8b2-4ba9-49b9-941f-40d1295ebd29"
+            title: "Something in the Way / Endless, Nameless"
+            length: 1235066
+            disambiguation: ""
+            artistcredit:
+              namecreditlist:
+                size 1 count 1 offset 0
+                [0]
+                  joinphrase: ""
+                  name: "Nirvana"
+                  artist:
+                    id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+                    type: "Group"
+                    name: "Nirvana"
+                    sortname: "Nirvana"
+                    gender: ""
+                    country: "US"
+                    disambiguation: "1980s–1990s US grunge band"
+          length: 1235066
+          artistcredit:
+            namecreditlist:
+              size 1 count 1 offset 0
+              [0]
+                joinphrase: ""
+                name: "Nirvana"
+                artist:
+                  id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+                  type: "Group"
+                  name: "Nirvana"
+                  sortname: "Nirvana"
+                  gender: ""
+                  country: "US"
+                  disambiguation: "1980s–1990s US grunge band"
+          number: "12"
+  relationlistlist:
+    size 1 count 1 offset 0
+    [0]
+      size 2 count 2 offset 0
+      targettype: "url"
+      [0]
+        type: "amazon asin"
+        target: "https://www.amazon.com/gp/product/B000003TA4"
+        direction: "forward"
+        begin: ""
+        end: ""
+        ended: ""
+      [1]
+        type: "discogs"
+        target: "https://www.discogs.com/release/700259"
+        direction: "forward"
+        begin: ""
+        end: ""
+        ended: ""

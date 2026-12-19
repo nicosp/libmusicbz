@@ -1,0 +1,11 @@
+/* SPDX-License-Identifier: LGPL-2.1-or-later */
+/** @file version.h: libmusicbz's version, as it was built. */
+#ifndef MUSICBZ_VERSION_H
+#define MUSICBZ_VERSION_H
+
+#define MBZ_VERSION_STRING "@VERSION@"
+#define MBZ_VERSION_MAJOR @MAJOR@
+#define MBZ_VERSION_MINOR @MINOR@
+#define MBZ_VERSION_MICRO @MICRO@
+
+#endif

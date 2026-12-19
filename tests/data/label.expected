@@ -1,0 +1,34 @@
+xmlns: ""
+xmlnsext: ""
+generator: ""
+created: ""
+label:
+  id: "0fadc2ce-f7de-4e27-bbe6-612b317e716b"
+  type: "Imprint"
+  name: "Geffen"
+  sortname: "Geffen"
+  labelcode: 7266
+  disambiguation: ""
+  country: "US"
+  lifespan:
+    begin: "1980"
+    end: ""
+    ended: ""
+  aliaslist:
+    size 2 count 2 offset 0
+    [0]
+      locale: "en"
+      text: "Geffen"
+      sortname: "Geffen"
+      type: "Label name"
+      primary: "primary"
+      begindate: ""
+      enddate: ""
+    [1]
+      locale: "en"
+      text: "Geffen Records"
+      sortname: "Geffen Records"
+      type: "Label name"
+      primary: ""
+      begindate: ""
+      enddate: ""

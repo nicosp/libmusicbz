@@ -1,0 +1,827 @@
+xmlns: ""
+xmlnsext: ""
+generator: ""
+created: ""
+artist:
+  id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+  type: "Group"
+  name: "Nirvana"
+  sortname: "Nirvana"
+  gender: ""
+  country: "US"
+  disambiguation: "1980s–1990s US grunge band"
+  lifespan:
+    begin: "1987"
+    end: "1994-04-05"
+    ended: "true"
+  aliaslist:
+    size 3 count 3 offset 0
+    [0]
+      locale: "en"
+      text: "Nirvana"
+      sortname: "Nirvana"
+      type: "Artist name"
+      primary: "primary"
+      begindate: ""
+      enddate: ""
+    [1]
+      locale: ""
+      text: "Nirvana US"
+      sortname: "Nirvana US"
+      type: ""
+      primary: ""
+      begindate: ""
+      enddate: ""
+    [2]
+      locale: "ja"
+      text: "ニルヴァーナ"
+      sortname: "ニルヴァーナ"
+      type: "Artist name"
+      primary: "primary"
+      begindate: ""
+      enddate: ""
+  releasegrouplist:
+    size 25 count 25 offset 0
+    [0]
+      id: "f1afec0b-26dd-3db5-9aa1-c91229a74a24"
+      primarytype: "Album"
+      title: "Bleach"
+      disambiguation: ""
+      firstreleasedate: "1989-06-15"
+      taglist:
+        size 15 count 15 offset 0
+        [0]
+          count: 1
+          name: "alternative pop"
+        [1]
+          count: 8
+          name: "alternative rock"
+        [2]
+          count: 1
+          name: "alternative/indie rock"
+        [3]
+          count: 22
+          name: "grunge"
+        [4]
+          count: 1
+          name: "hardcore punk"
+        [5]
+          count: 2
+          name: "indie rock"
+        [6]
+          count: 6
+          name: "noise rock"
+        [7]
+          count: 1
+          name: "pigfuck"
+        [8]
+          count: 1
+          name: "pop"
+        [9]
+          count: 3
+          name: "post-hardcore"
+        [10]
+          count: 1
+          name: "punk"
+        [11]
+          count: 1
+          name: "punk rock"
+        [12]
+          count: 12
+          name: "rock"
+        [13]
+          count: 5
+          name: "sludge metal"
+        [14]
+          count: 1
+          name: "trance"
+    [1]
+      id: "1b022e01-4da6-387b-8658-8678046e4cef"
+      primarytype: "Album"
+      title: "Nevermind"
+      disambiguation: ""
+      firstreleasedate: "1991-09-24"
+      taglist:
+        size 7 count 7 offset 0
+        [0]
+          count: 24
+          name: "alternative rock"
+        [1]
+          count: 1
+          name: "alternative/indie"
+        [2]
+          count: 52
+          name: "grunge"
+        [3]
+          count: 3
+          name: "punk rock"
+        [4]
+          count: 1
+          name: "punk/hardcore"
+        [5]
+          count: 7
+          name: "rock"
+        [6]
+          count: 1
+          name: "seattle sound"
+    [2]
+      id: "2a0981fb-9593-3019-864b-ce934d97a16e"
+      primarytype: "Album"
+      title: "In Utero"
+      disambiguation: ""
+      firstreleasedate: "1993-09-21"
+      taglist:
+        size 11 count 11 offset 0
+        [0]
+          count: 12
+          name: "alternative rock"
+        [1]
+          count: 1
+          name: "alternative/indie"
+        [2]
+          count: 29
+          name: "grunge"
+        [3]
+          count: 1
+          name: "industrial/noise"
+        [4]
+          count: 8
+          name: "noise rock"
+        [5]
+          count: 1
+          name: "pigfuck"
+        [6]
+          count: 3
+          name: "post-hardcore"
+        [7]
+          count: 1
+          name: "punk"
+        [8]
+          count: 11
+          name: "rock"
+        [9]
+          count: 1
+          name: "seattle sound"
+        [10]
+          count: 2
+          name: "slacker rock"
+    [3]
+      id: "01cf1391-141b-3c87-8650-45ade6e59070"
+      primarytype: "Album"
+      title: "Incesticide"
+      disambiguation: ""
+      firstreleasedate: "1992-12-14"
+      taglist:
+        size 8 count 8 offset 0
+        [0]
+          count: 1
+          name: "alternative pop/rock"
+        [1]
+          count: 2
+          name: "alternative rock"
+        [2]
+          count: 10
+          name: "grunge"
+        [3]
+          count: 2
+          name: "noise rock"
+        [4]
+          count: 2
+          name: "pigfuck"
+        [5]
+          count: 2
+          name: "post-hardcore"
+        [6]
+          count: 2
+          name: "punk rock"
+        [7]
+          count: 6
+          name: "rock"
+      secondarytypelist:
+        size 1 count 1 offset 0
+        [0]
+          secondarytype: "Compilation"
+    [4]
+      id: "5ab32af4-c62e-3cbf-aa8c-c761581d3b94"
+      primarytype: "Album"
+      title: "Nirvana"
+      disambiguation: ""
+      firstreleasedate: "2002-10-18"
+      taglist:
+        size 6 count 6 offset 0
+        [0]
+          count: 1
+          name: "alternative"
+        [1]
+          count: 3
+          name: "alternative rock"
+        [2]
+          count: 16
+          name: "grunge"
+        [3]
+          count: 1
+          name: "offizielle charts"
+        [4]
+          count: 1
+          name: "rerip grunge"
+        [5]
+          count: 9
+          name: "rock"
+      secondarytypelist:
+        size 1 count 1 offset 0
+        [0]
+          secondarytype: "Compilation"
+    [5]
+      id: "d4d28ec1-220a-327c-93c5-ae006be43598"
+      primarytype: "Album"
+      title: "With the Lights Out"
+      disambiguation: ""
+      firstreleasedate: "2004-11-23"
+      taglist:
+        size 14 count 14 offset 0
+        [0]
+          count: 1
+          name: "acoustic"
+        [1]
+          count: 1
+          name: "acoustic rock"
+        [2]
+          count: 4
+          name: "alternative rock"
+        [3]
+          count: 1
+          name: "folk rock"
+        [4]
+          count: 5
+          name: "grunge"
+        [5]
+          count: 1
+          name: "lo-fi"
+        [6]
+          count: 2
+          name: "noise rock"
+        [7]
+          count: 1
+          name: "pigfuck"
+        [8]
+          count: 1
+          name: "post-hardcore"
+        [9]
+          count: 2
+          name: "punk"
+        [10]
+          count: 2
+          name: "punk rock"
+        [11]
+          count: 5
+          name: "rock"
+        [12]
+          count: 1
+          name: "sludge metal"
+        [13]
+          count: 1
+          name: "stoner rock"
+      secondarytypelist:
+        size 1 count 1 offset 0
+        [0]
+          secondarytype: "Compilation"
+    [6]
+      id: "e9674d41-d94b-344a-89f5-734736853d5f"
+      primarytype: "Album"
+      title: "Sliver: The Best of the Box"
+      disambiguation: ""
+      firstreleasedate: "2005-10-31"
+      taglist:
+        size 3 count 3 offset 0
+        [0]
+          count: 1
+          name: "alternative rock"
+        [1]
+          count: 3
+          name: "grunge"
+        [2]
+          count: 4
+          name: "rock"
+      secondarytypelist:
+        size 1 count 1 offset 0
+        [0]
+          secondarytype: "Compilation"
+    [7]
+      id: "7a554237-a719-49a0-a755-7021cebf6875"
+      primarytype: "Album"
+      title: "In Bloom Collection"
+      disambiguation: ""
+      firstreleasedate: "2009"
+      secondarytypelist:
+        size 1 count 1 offset 0
+        [0]
+          secondarytype: "Compilation"
+    [8]
+      id: "95563c6a-92e5-456c-9f86-6fe2ff1d148e"
+      primarytype: "Album"
+      title: "Incesticide / In Utero"
+      disambiguation: ""
+      firstreleasedate: "2009"
+      taglist:
+        size 4 count 4 offset 0
+        [0]
+          count: 1
+          name: "alternative rock"
+        [1]
+          count: 2
+          name: "grunge"
+        [2]
+          count: 1
+          name: "pop rock"
+        [3]
+          count: 2
+          name: "rock"
+      secondarytypelist:
+        size 1 count 1 offset 0
+        [0]
+          secondarytype: "Compilation"
+    [9]
+      id: "5cc5dc44-8860-462e-8aa5-2cf9b71af237"
+      primarytype: "Album"
+      title: "Icon"
+      disambiguation: ""
+      firstreleasedate: "2010-08-31"
+      taglist:
+        size 1 count 1 offset 0
+        [0]
+          count: 4
+          name: "grunge"
+      secondarytypelist:
+        size 1 count 1 offset 0
+        [0]
+          secondarytype: "Compilation"
+    [10]
+      id: "55fca0ec-17ed-4860-b700-ef366574aa42"
+      primarytype: "Album"
+      title: "Live! Tonight! Sold Out!!"
+      disambiguation: ""
+      firstreleasedate: "1994-11-15"
+      taglist:
+        size 2 count 2 offset 0
+        [0]
+          count: 2
+          name: "grunge"
+        [1]
+          count: 1
+          name: "rock"
+      secondarytypelist:
+        size 2 count 2 offset 0
+        [0]
+          secondarytype: "Compilation"
+        [1]
+          secondarytype: "Live"
+    [11]
+      id: "249e7835-5c39-3a10-b15b-e2d3470fb40c"
+      primarytype: "Album"
+      title: "From the Muddy Banks of the Wishkah"
+      disambiguation: ""
+      firstreleasedate: "1996-09-30"
+      taglist:
+        size 4 count 4 offset 0
+        [0]
+          count: 1
+          name: "alternative rock"
+        [1]
+          count: 14
+          name: "grunge"
+        [2]
+          count: 1
+          name: "live"
+        [3]
+          count: 1
+          name: "rock"
+      secondarytypelist:
+        size 2 count 2 offset 0
+        [0]
+          secondarytype: "Compilation"
+        [1]
+          secondarytype: "Live"
+    [12]
+      id: "74db48aa-2383-399a-a272-eccf73d7e23c"
+      primarytype: "Album"
+      title: "1993-01-23: Hollywood Rock Festival, Praça da Apoteose, Rio de Janeiro, Brazil"
+      disambiguation: ""
+      firstreleasedate: "1993-01-23"
+      taglist:
+        size 2 count 2 offset 0
+        [0]
+          count: 2
+          name: "grunge"
+        [1]
+          count: 2
+          name: "rock"
+      secondarytypelist:
+        size 1 count 1 offset 0
+        [0]
+          secondarytype: "Live"
+    [13]
+      id: "fb3770f6-83fb-32b7-85c4-1f522a92287e"
+      primarytype: "Album"
+      title: "MTV Unplugged in New York"
+      disambiguation: ""
+      firstreleasedate: "1994-10-31"
+      taglist:
+        size 6 count 6 offset 0
+        [0]
+          count: 9
+          name: "acoustic"
+        [1]
+          count: 5
+          name: "acoustic rock"
+        [2]
+          count: 7
+          name: "alternative rock"
+        [3]
+          count: 10
+          name: "folk rock"
+        [4]
+          count: 16
+          name: "grunge"
+        [5]
+          count: 5
+          name: "rock"
+      secondarytypelist:
+        size 1 count 1 offset 0
+        [0]
+          secondarytype: "Live"
+    [14]
+      id: "48f5d526-0fa6-4ca6-ac59-9b2cf9ef464f"
+      primarytype: "Album"
+      title: "Live at Reading"
+      disambiguation: ""
+      firstreleasedate: "2009-10-30"
+      taglist:
+        size 7 count 7 offset 0
+        [0]
+          count: 1
+          name: "alternative pop/rock"
+        [1]
+          count: 1
+          name: "alternative/indie rock"
+        [2]
+          count: 3
+          name: "grunge"
+        [3]
+          count: 1
+          name: "noise rock"
+        [4]
+          count: 1
+          name: "pop/rock"
+        [5]
+          count: 1
+          name: "punk rock"
+        [6]
+          count: 2
+          name: "rock"
+      secondarytypelist:
+        size 1 count 1 offset 0
+        [0]
+          secondarytype: "Live"
+    [15]
+      id: "e0372c5a-1750-46ec-8f1b-4b76df1fe8e7"
+      primarytype: "Album"
+      title: "Live at the Paramount"
+      disambiguation: ""
+      firstreleasedate: "2011-09-26"
+      taglist:
+        size 5 count 5 offset 0
+        [0]
+          count: 2
+          name: "grunge"
+        [1]
+          count: 1
+          name: "noise rock"
+        [2]
+          count: 1
+          name: "post-hardcore"
+        [3]
+          count: 1
+          name: "punk rock"
+        [4]
+          count: 2
+          name: "rock"
+      secondarytypelist:
+        size 1 count 1 offset 0
+        [0]
+          secondarytype: "Live"
+    [16]
+      id: "c171986d-83d9-4659-9644-ce9dc2b30836"
+      primarytype: "Album"
+      title: "Live and Loud"
+      disambiguation: ""
+      firstreleasedate: "2013-09-23"
+      taglist:
+        size 5 count 5 offset 0
+        [0]
+          count: 1
+          name: "alternative rock"
+        [1]
+          count: 2
+          name: "grunge"
+        [2]
+          count: 1
+          name: "noise rock"
+        [3]
+          count: 1
+          name: "post-hardcore"
+        [4]
+          count: 2
+          name: "rock"
+      secondarytypelist:
+        size 1 count 1 offset 0
+        [0]
+          secondarytype: "Live"
+    [17]
+      id: "eb3ffc95-ea38-4dcc-8dd9-c06ce5763232"
+      primarytype: "Album"
+      title: "No Recess"
+      disambiguation: ""
+      firstreleasedate: "2024-10-11"
+      secondarytypelist:
+        size 1 count 1 offset 0
+        [0]
+          secondarytype: "Live"
+    [18]
+      id: "6a84cfc7-3319-4301-bcab-a32b0bf5fb80"
+      primarytype: "Album"
+      title: "Live in Amsterdam 25.11.91"
+      disambiguation: ""
+      firstreleasedate: ""
+      secondarytypelist:
+        size 1 count 1 offset 0
+        [0]
+          secondarytype: "Live"
+    [19]
+      id: "f4704ade-d0d8-3015-a9f9-a4972df288fc"
+      primarytype: "EP"
+      title: "Blew"
+      disambiguation: ""
+      firstreleasedate: "1989-12"
+      taglist:
+        size 4 count 4 offset 0
+        [0]
+          count: 2
+          name: "alternative rock"
+        [1]
+          count: 4
+          name: "grunge"
+        [2]
+          count: 2
+          name: "pigfuck"
+        [3]
+          count: 2
+          name: "rock"
+    [20]
+      id: "4fcc5ec2-d177-396b-b810-9439031b3c3a"
+      primarytype: "EP"
+      title: "Hormoaning: Exclusive Australian '92 Tour EP"
+      disambiguation: ""
+      firstreleasedate: "1992-01-27"
+      taglist:
+        size 8 count 8 offset 0
+        [0]
+          count: 1
+          name: "1992"
+        [1]
+          count: 1
+          name: "alternative pop/rock"
+        [2]
+          count: 1
+          name: "alternative/indie rock"
+        [3]
+          count: 5
+          name: "grunge"
+        [4]
+          count: 1
+          name: "noise rock"
+        [5]
+          count: 1
+          name: "pop/rock"
+        [6]
+          count: 2
+          name: "punk rock"
+        [7]
+          count: 1
+          name: "rock"
+    [21]
+      id: "04f53329-d0d0-3b0d-856a-1e2cbcde0e69"
+      primarytype: "Single"
+      title: "Love Buzz"
+      disambiguation: ""
+      firstreleasedate: "1988-11"
+      taglist:
+        size 6 count 6 offset 0
+        [0]
+          count: 3
+          name: "grunge"
+        [1]
+          count: 1
+          name: "heavy psych"
+        [2]
+          count: 1
+          name: "noise rock"
+        [3]
+          count: 1
+          name: "pigfuck"
+        [4]
+          count: 1
+          name: "punk rock"
+        [5]
+          count: 2
+          name: "rock"
+    [22]
+      id: "c01d417b-0e34-3723-9ebe-87de4620080c"
+      primarytype: "Single"
+      title: "Sliver"
+      disambiguation: ""
+      firstreleasedate: "1990-09"
+      taglist:
+        size 4 count 4 offset 0
+        [0]
+          count: 3
+          name: "grunge"
+        [1]
+          count: 1
+          name: "power pop"
+        [2]
+          count: 1
+          name: "rock"
+        [3]
+          count: 1
+          name: "slacker rock"
+    [23]
+      id: "8c22577f-aaea-3973-9d27-20731751e088"
+      primarytype: "Single"
+      title: "Candy / Molly’s Lips"
+      disambiguation: ""
+      firstreleasedate: "1991-01"
+      taglist:
+        size 5 count 5 offset 0
+        [0]
+          count: 2
+          name: "alternative rock"
+        [1]
+          count: 3
+          name: "grunge"
+        [2]
+          count: 1
+          name: "noise pop"
+        [3]
+          count: 1
+          name: "punk rock"
+        [4]
+          count: 2
+          name: "rock"
+    [24]
+      id: "40f18565-ab15-3a93-8a9a-4ed6be9a112e"
+      primarytype: "Single"
+      title: "Here She Comes Now / Venus in Furs"
+      disambiguation: ""
+      firstreleasedate: "1991-06"
+      taglist:
+        size 7 count 7 offset 0
+        [0]
+          count: 1
+          name: "alternative rock"
+        [1]
+          count: 1
+          name: "experimental rock"
+        [2]
+          count: 1
+          name: "free improvisation"
+        [3]
+          count: 1
+          name: "grunge"
+        [4]
+          count: 1
+          name: "noise rock"
+        [5]
+          count: 1
+          name: "pigfuck"
+        [6]
+          count: 2
+          name: "rock"
+  taglist:
+    size 38 count 38 offset 0
+    [0]
+      count: 5
+      name: "90s"
+    [1]
+      count: 8
+      name: "acoustic rock"
+    [2]
+      count: 1
+      name: "alternative"
+    [3]
+      count: 1
+      name: "alternative metal"
+    [4]
+      count: 1
+      name: "alternative pop"
+    [5]
+      count: 31
+      name: "alternative rock"
+    [6]
+      count: 1
+      name: "alternative/indie rock"
+    [7]
+      count: 1
+      name: "ambient"
+    [8]
+      count: 8
+      name: "american"
+    [9]
+      count: 1
+      name: "conscious hip hop"
+    [10]
+      count: 1
+      name: "diy"
+    [11]
+      count: 1
+      name: "electronic"
+    [12]
+      count: 1
+      name: "estados unidos"
+    [13]
+      count: 1
+      name: "ethereal"
+    [14]
+      count: 1
+      name: "ethnic"
+    [15]
+      count: 1
+      name: "experimental"
+    [16]
+      count: 70
+      name: "grunge"
+    [17]
+      count: 1
+      name: "grunge rock"
+    [18]
+      count: 1
+      name: "hard rock"
+    [19]
+      count: 1
+      name: "hip hop"
+    [20]
+      count: 1
+      name: "instrumental beats"
+    [21]
+      count: 1
+      name: "instrumental hip hop"
+    [22]
+      count: 1
+      name: "meditative"
+    [23]
+      count: 1
+      name: "new age"
+    [24]
+      count: 12
+      name: "noise rock"
+    [25]
+      count: 1
+      name: "pigfuck"
+    [26]
+      count: 1
+      name: "pop"
+    [27]
+      count: 1
+      name: "post-hardcore"
+    [28]
+      count: 1
+      name: "psychedelic pop"
+    [29]
+      count: 1
+      name: "psytrance"
+    [30]
+      count: 2
+      name: "punk"
+    [31]
+      count: 1
+      name: "punk rock"
+    [32]
+      count: 26
+      name: "rock"
+    [33]
+      count: 7
+      name: "seattle"
+    [34]
+      count: 3
+      name: "sludge metal"
+    [35]
+      count: 1
+      name: "underground hip hop"
+    [36]
+      count: 1
+      name: "united states"
+    [37]
+      count: 2
+      name: "usa"
+  rating:
+    votescount: 48
+    rating: 4.55

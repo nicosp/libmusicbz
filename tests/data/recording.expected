@@ -1,0 +1,3936 @@
+xmlns: ""
+xmlnsext: ""
+generator: ""
+created: ""
+recording:
+  id: "5fb524f1-8cc8-4c04-a921-e34c0a911ea7"
+  title: "Smells Like Teen Spirit"
+  length: 301133
+  disambiguation: ""
+  artistcredit:
+    namecreditlist:
+      size 1 count 1 offset 0
+      [0]
+        joinphrase: ""
+        name: "Nirvana"
+        artist:
+          id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+          type: "Group"
+          name: "Nirvana"
+          sortname: "Nirvana"
+          gender: ""
+          country: "US"
+          disambiguation: "1980s–1990s US grunge band"
+          taglist:
+            size 38 count 38 offset 0
+            [0]
+              count: 5
+              name: "90s"
+            [1]
+              count: 8
+              name: "acoustic rock"
+            [2]
+              count: 1
+              name: "alternative"
+            [3]
+              count: 1
+              name: "alternative metal"
+            [4]
+              count: 1
+              name: "alternative pop"
+            [5]
+              count: 31
+              name: "alternative rock"
+            [6]
+              count: 1
+              name: "alternative/indie rock"
+            [7]
+              count: 1
+              name: "ambient"
+            [8]
+              count: 8
+              name: "american"
+            [9]
+              count: 1
+              name: "conscious hip hop"
+            [10]
+              count: 1
+              name: "diy"
+            [11]
+              count: 1
+              name: "electronic"
+            [12]
+              count: 1
+              name: "estados unidos"
+            [13]
+              count: 1
+              name: "ethereal"
+            [14]
+              count: 1
+              name: "ethnic"
+            [15]
+              count: 1
+              name: "experimental"
+            [16]
+              count: 70
+              name: "grunge"
+            [17]
+              count: 1
+              name: "grunge rock"
+            [18]
+              count: 1
+              name: "hard rock"
+            [19]
+              count: 1
+              name: "hip hop"
+            [20]
+              count: 1
+              name: "instrumental beats"
+            [21]
+              count: 1
+              name: "instrumental hip hop"
+            [22]
+              count: 1
+              name: "meditative"
+            [23]
+              count: 1
+              name: "new age"
+            [24]
+              count: 12
+              name: "noise rock"
+            [25]
+              count: 1
+              name: "pigfuck"
+            [26]
+              count: 1
+              name: "pop"
+            [27]
+              count: 1
+              name: "post-hardcore"
+            [28]
+              count: 1
+              name: "psychedelic pop"
+            [29]
+              count: 1
+              name: "psytrance"
+            [30]
+              count: 2
+              name: "punk"
+            [31]
+              count: 1
+              name: "punk rock"
+            [32]
+              count: 26
+              name: "rock"
+            [33]
+              count: 7
+              name: "seattle"
+            [34]
+              count: 3
+              name: "sludge metal"
+            [35]
+              count: 1
+              name: "underground hip hop"
+            [36]
+              count: 1
+              name: "united states"
+            [37]
+              count: 2
+              name: "usa"
+  releaselist:
+    size 25 count 25 offset 0
+    [0]
+      id: "e1c5d5fa-b1cb-388b-9027-055aa29a382b"
+      title: "Smells Like Teen Spirit"
+      status: "Official"
+      quality: "normal"
+      disambiguation: ""
+      packaging: "Slipcase"
+      textrepresentation:
+        language: "eng"
+        script: "Latn"
+      artistcredit:
+        namecreditlist:
+          size 1 count 1 offset 0
+          [0]
+            joinphrase: ""
+            name: "Nirvana"
+            artist:
+              id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+              type: "Group"
+              name: "Nirvana"
+              sortname: "Nirvana"
+              gender: ""
+              country: "US"
+              disambiguation: "1980s–1990s US grunge band"
+              taglist:
+                size 38 count 38 offset 0
+                [0]
+                  count: 5
+                  name: "90s"
+                [1]
+                  count: 8
+                  name: "acoustic rock"
+                [2]
+                  count: 1
+                  name: "alternative"
+                [3]
+                  count: 1
+                  name: "alternative metal"
+                [4]
+                  count: 1
+                  name: "alternative pop"
+                [5]
+                  count: 31
+                  name: "alternative rock"
+                [6]
+                  count: 1
+                  name: "alternative/indie rock"
+                [7]
+                  count: 1
+                  name: "ambient"
+                [8]
+                  count: 8
+                  name: "american"
+                [9]
+                  count: 1
+                  name: "conscious hip hop"
+                [10]
+                  count: 1
+                  name: "diy"
+                [11]
+                  count: 1
+                  name: "electronic"
+                [12]
+                  count: 1
+                  name: "estados unidos"
+                [13]
+                  count: 1
+                  name: "ethereal"
+                [14]
+                  count: 1
+                  name: "ethnic"
+                [15]
+                  count: 1
+                  name: "experimental"
+                [16]
+                  count: 70
+                  name: "grunge"
+                [17]
+                  count: 1
+                  name: "grunge rock"
+                [18]
+                  count: 1
+                  name: "hard rock"
+                [19]
+                  count: 1
+                  name: "hip hop"
+                [20]
+                  count: 1
+                  name: "instrumental beats"
+                [21]
+                  count: 1
+                  name: "instrumental hip hop"
+                [22]
+                  count: 1
+                  name: "meditative"
+                [23]
+                  count: 1
+                  name: "new age"
+                [24]
+                  count: 12
+                  name: "noise rock"
+                [25]
+                  count: 1
+                  name: "pigfuck"
+                [26]
+                  count: 1
+                  name: "pop"
+                [27]
+                  count: 1
+                  name: "post-hardcore"
+                [28]
+                  count: 1
+                  name: "psychedelic pop"
+                [29]
+                  count: 1
+                  name: "psytrance"
+                [30]
+                  count: 2
+                  name: "punk"
+                [31]
+                  count: 1
+                  name: "punk rock"
+                [32]
+                  count: 26
+                  name: "rock"
+                [33]
+                  count: 7
+                  name: "seattle"
+                [34]
+                  count: 3
+                  name: "sludge metal"
+                [35]
+                  count: 1
+                  name: "underground hip hop"
+                [36]
+                  count: 1
+                  name: "united states"
+                [37]
+                  count: 2
+                  name: "usa"
+      date: "1991-09-10"
+      country: "US"
+      barcode: "720641905044"
+      asin: ""
+    [1]
+      id: "f922ec87-4758-421d-a839-3193455345ff"
+      title: "Nevermind"
+      status: "Promotion"
+      quality: "normal"
+      disambiguation: ""
+      packaging: "Cardboard/Paper Sleeve"
+      textrepresentation:
+        language: "eng"
+        script: "Latn"
+      artistcredit:
+        namecreditlist:
+          size 1 count 1 offset 0
+          [0]
+            joinphrase: ""
+            name: "Nirvana"
+            artist:
+              id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+              type: "Group"
+              name: "Nirvana"
+              sortname: "Nirvana"
+              gender: ""
+              country: "US"
+              disambiguation: "1980s–1990s US grunge band"
+              taglist:
+                size 38 count 38 offset 0
+                [0]
+                  count: 5
+                  name: "90s"
+                [1]
+                  count: 8
+                  name: "acoustic rock"
+                [2]
+                  count: 1
+                  name: "alternative"
+                [3]
+                  count: 1
+                  name: "alternative metal"
+                [4]
+                  count: 1
+                  name: "alternative pop"
+                [5]
+                  count: 31
+                  name: "alternative rock"
+                [6]
+                  count: 1
+                  name: "alternative/indie rock"
+                [7]
+                  count: 1
+                  name: "ambient"
+                [8]
+                  count: 8
+                  name: "american"
+                [9]
+                  count: 1
+                  name: "conscious hip hop"
+                [10]
+                  count: 1
+                  name: "diy"
+                [11]
+                  count: 1
+                  name: "electronic"
+                [12]
+                  count: 1
+                  name: "estados unidos"
+                [13]
+                  count: 1
+                  name: "ethereal"
+                [14]
+                  count: 1
+                  name: "ethnic"
+                [15]
+                  count: 1
+                  name: "experimental"
+                [16]
+                  count: 70
+                  name: "grunge"
+                [17]
+                  count: 1
+                  name: "grunge rock"
+                [18]
+                  count: 1
+                  name: "hard rock"
+                [19]
+                  count: 1
+                  name: "hip hop"
+                [20]
+                  count: 1
+                  name: "instrumental beats"
+                [21]
+                  count: 1
+                  name: "instrumental hip hop"
+                [22]
+                  count: 1
+                  name: "meditative"
+                [23]
+                  count: 1
+                  name: "new age"
+                [24]
+                  count: 12
+                  name: "noise rock"
+                [25]
+                  count: 1
+                  name: "pigfuck"
+                [26]
+                  count: 1
+                  name: "pop"
+                [27]
+                  count: 1
+                  name: "post-hardcore"
+                [28]
+                  count: 1
+                  name: "psychedelic pop"
+                [29]
+                  count: 1
+                  name: "psytrance"
+                [30]
+                  count: 2
+                  name: "punk"
+                [31]
+                  count: 1
+                  name: "punk rock"
+                [32]
+                  count: 26
+                  name: "rock"
+                [33]
+                  count: 7
+                  name: "seattle"
+                [34]
+                  count: 3
+                  name: "sludge metal"
+                [35]
+                  count: 1
+                  name: "underground hip hop"
+                [36]
+                  count: 1
+                  name: "united states"
+                [37]
+                  count: 2
+                  name: "usa"
+      date: "1991-09-24"
+      country: "US"
+      barcode: "720642442517"
+      asin: ""
+    [2]
+      id: "a146429a-cedc-3ab0-9e41-1aaf5f6cdc2d"
+      title: "Nevermind"
+      status: "Official"
+      quality: "normal"
+      disambiguation: ""
+      packaging: "Jewel Case"
+      textrepresentation:
+        language: "eng"
+        script: "Latn"
+      artistcredit:
+        namecreditlist:
+          size 1 count 1 offset 0
+          [0]
+            joinphrase: ""
+            name: "Nirvana"
+            artist:
+              id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+              type: "Group"
+              name: "Nirvana"
+              sortname: "Nirvana"
+              gender: ""
+              country: "US"
+              disambiguation: "1980s–1990s US grunge band"
+              taglist:
+                size 38 count 38 offset 0
+                [0]
+                  count: 5
+                  name: "90s"
+                [1]
+                  count: 8
+                  name: "acoustic rock"
+                [2]
+                  count: 1
+                  name: "alternative"
+                [3]
+                  count: 1
+                  name: "alternative metal"
+                [4]
+                  count: 1
+                  name: "alternative pop"
+                [5]
+                  count: 31
+                  name: "alternative rock"
+                [6]
+                  count: 1
+                  name: "alternative/indie rock"
+                [7]
+                  count: 1
+                  name: "ambient"
+                [8]
+                  count: 8
+                  name: "american"
+                [9]
+                  count: 1
+                  name: "conscious hip hop"
+                [10]
+                  count: 1
+                  name: "diy"
+                [11]
+                  count: 1
+                  name: "electronic"
+                [12]
+                  count: 1
+                  name: "estados unidos"
+                [13]
+                  count: 1
+                  name: "ethereal"
+                [14]
+                  count: 1
+                  name: "ethnic"
+                [15]
+                  count: 1
+                  name: "experimental"
+                [16]
+                  count: 70
+                  name: "grunge"
+                [17]
+                  count: 1
+                  name: "grunge rock"
+                [18]
+                  count: 1
+                  name: "hard rock"
+                [19]
+                  count: 1
+                  name: "hip hop"
+                [20]
+                  count: 1
+                  name: "instrumental beats"
+                [21]
+                  count: 1
+                  name: "instrumental hip hop"
+                [22]
+                  count: 1
+                  name: "meditative"
+                [23]
+                  count: 1
+                  name: "new age"
+                [24]
+                  count: 12
+                  name: "noise rock"
+                [25]
+                  count: 1
+                  name: "pigfuck"
+                [26]
+                  count: 1
+                  name: "pop"
+                [27]
+                  count: 1
+                  name: "post-hardcore"
+                [28]
+                  count: 1
+                  name: "psychedelic pop"
+                [29]
+                  count: 1
+                  name: "psytrance"
+                [30]
+                  count: 2
+                  name: "punk"
+                [31]
+                  count: 1
+                  name: "punk rock"
+                [32]
+                  count: 26
+                  name: "rock"
+                [33]
+                  count: 7
+                  name: "seattle"
+                [34]
+                  count: 3
+                  name: "sludge metal"
+                [35]
+                  count: 1
+                  name: "underground hip hop"
+                [36]
+                  count: 1
+                  name: "united states"
+                [37]
+                  count: 2
+                  name: "usa"
+      date: "1991-09-24"
+      country: "US"
+      barcode: "720642442524"
+      asin: ""
+    [3]
+      id: "006cb56d-6eff-4b7d-853f-ecd2db97f3b2"
+      title: "Nevermind"
+      status: "Official"
+      quality: "normal"
+      disambiguation: ""
+      packaging: ""
+      textrepresentation:
+        language: "eng"
+        script: "Latn"
+      artistcredit:
+        namecreditlist:
+          size 1 count 1 offset 0
+          [0]
+            joinphrase: ""
+            name: "Nirvana"
+            artist:
+              id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+              type: "Group"
+              name: "Nirvana"
+              sortname: "Nirvana"
+              gender: ""
+              country: "US"
+              disambiguation: "1980s–1990s US grunge band"
+              taglist:
+                size 38 count 38 offset 0
+                [0]
+                  count: 5
+                  name: "90s"
+                [1]
+                  count: 8
+                  name: "acoustic rock"
+                [2]
+                  count: 1
+                  name: "alternative"
+                [3]
+                  count: 1
+                  name: "alternative metal"
+                [4]
+                  count: 1
+                  name: "alternative pop"
+                [5]
+                  count: 31
+                  name: "alternative rock"
+                [6]
+                  count: 1
+                  name: "alternative/indie rock"
+                [7]
+                  count: 1
+                  name: "ambient"
+                [8]
+                  count: 8
+                  name: "american"
+                [9]
+                  count: 1
+                  name: "conscious hip hop"
+                [10]
+                  count: 1
+                  name: "diy"
+                [11]
+                  count: 1
+                  name: "electronic"
+                [12]
+                  count: 1
+                  name: "estados unidos"
+                [13]
+                  count: 1
+                  name: "ethereal"
+                [14]
+                  count: 1
+                  name: "ethnic"
+                [15]
+                  count: 1
+                  name: "experimental"
+                [16]
+                  count: 70
+                  name: "grunge"
+                [17]
+                  count: 1
+                  name: "grunge rock"
+                [18]
+                  count: 1
+                  name: "hard rock"
+                [19]
+                  count: 1
+                  name: "hip hop"
+                [20]
+                  count: 1
+                  name: "instrumental beats"
+                [21]
+                  count: 1
+                  name: "instrumental hip hop"
+                [22]
+                  count: 1
+                  name: "meditative"
+                [23]
+                  count: 1
+                  name: "new age"
+                [24]
+                  count: 12
+                  name: "noise rock"
+                [25]
+                  count: 1
+                  name: "pigfuck"
+                [26]
+                  count: 1
+                  name: "pop"
+                [27]
+                  count: 1
+                  name: "post-hardcore"
+                [28]
+                  count: 1
+                  name: "psychedelic pop"
+                [29]
+                  count: 1
+                  name: "psytrance"
+                [30]
+                  count: 2
+                  name: "punk"
+                [31]
+                  count: 1
+                  name: "punk rock"
+                [32]
+                  count: 26
+                  name: "rock"
+                [33]
+                  count: 7
+                  name: "seattle"
+                [34]
+                  count: 3
+                  name: "sludge metal"
+                [35]
+                  count: 1
+                  name: "underground hip hop"
+                [36]
+                  count: 1
+                  name: "united states"
+                [37]
+                  count: 2
+                  name: "usa"
+      date: "1991-09-24"
+      country: "US"
+      barcode: "720642442517"
+      asin: ""
+    [4]
+      id: "3c19711b-b9df-495b-a610-634b1fc48763"
+      title: "Nevermind"
+      status: "Official"
+      quality: "normal"
+      disambiguation: ""
+      packaging: "Jewel Case"
+      textrepresentation:
+        language: "eng"
+        script: "Latn"
+      artistcredit:
+        namecreditlist:
+          size 1 count 1 offset 0
+          [0]
+            joinphrase: ""
+            name: "Nirvana"
+            artist:
+              id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+              type: "Group"
+              name: "Nirvana"
+              sortname: "Nirvana"
+              gender: ""
+              country: "US"
+              disambiguation: "1980s–1990s US grunge band"
+              taglist:
+                size 38 count 38 offset 0
+                [0]
+                  count: 5
+                  name: "90s"
+                [1]
+                  count: 8
+                  name: "acoustic rock"
+                [2]
+                  count: 1
+                  name: "alternative"
+                [3]
+                  count: 1
+                  name: "alternative metal"
+                [4]
+                  count: 1
+                  name: "alternative pop"
+                [5]
+                  count: 31
+                  name: "alternative rock"
+                [6]
+                  count: 1
+                  name: "alternative/indie rock"
+                [7]
+                  count: 1
+                  name: "ambient"
+                [8]
+                  count: 8
+                  name: "american"
+                [9]
+                  count: 1
+                  name: "conscious hip hop"
+                [10]
+                  count: 1
+                  name: "diy"
+                [11]
+                  count: 1
+                  name: "electronic"
+                [12]
+                  count: 1
+                  name: "estados unidos"
+                [13]
+                  count: 1
+                  name: "ethereal"
+                [14]
+                  count: 1
+                  name: "ethnic"
+                [15]
+                  count: 1
+                  name: "experimental"
+                [16]
+                  count: 70
+                  name: "grunge"
+                [17]
+                  count: 1
+                  name: "grunge rock"
+                [18]
+                  count: 1
+                  name: "hard rock"
+                [19]
+                  count: 1
+                  name: "hip hop"
+                [20]
+                  count: 1
+                  name: "instrumental beats"
+                [21]
+                  count: 1
+                  name: "instrumental hip hop"
+                [22]
+                  count: 1
+                  name: "meditative"
+                [23]
+                  count: 1
+                  name: "new age"
+                [24]
+                  count: 12
+                  name: "noise rock"
+                [25]
+                  count: 1
+                  name: "pigfuck"
+                [26]
+                  count: 1
+                  name: "pop"
+                [27]
+                  count: 1
+                  name: "post-hardcore"
+                [28]
+                  count: 1
+                  name: "psychedelic pop"
+                [29]
+                  count: 1
+                  name: "psytrance"
+                [30]
+                  count: 2
+                  name: "punk"
+                [31]
+                  count: 1
+                  name: "punk rock"
+                [32]
+                  count: 26
+                  name: "rock"
+                [33]
+                  count: 7
+                  name: "seattle"
+                [34]
+                  count: 3
+                  name: "sludge metal"
+                [35]
+                  count: 1
+                  name: "underground hip hop"
+                [36]
+                  count: 1
+                  name: "united states"
+                [37]
+                  count: 2
+                  name: "usa"
+      date: "1991-09-24"
+      country: "XE"
+      barcode: "720642442524"
+      asin: ""
+    [5]
+      id: "c12262e2-7185-4942-87ee-da27ddd45ddf"
+      title: "Nevermind"
+      status: "Official"
+      quality: "normal"
+      disambiguation: "First press error, no Endless Nameless"
+      packaging: "Jewel Case"
+      textrepresentation:
+        language: "eng"
+        script: "Latn"
+      artistcredit:
+        namecreditlist:
+          size 1 count 1 offset 0
+          [0]
+            joinphrase: ""
+            name: "Nirvana"
+            artist:
+              id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+              type: "Group"
+              name: "Nirvana"
+              sortname: "Nirvana"
+              gender: ""
+              country: "US"
+              disambiguation: "1980s–1990s US grunge band"
+              taglist:
+                size 38 count 38 offset 0
+                [0]
+                  count: 5
+                  name: "90s"
+                [1]
+                  count: 8
+                  name: "acoustic rock"
+                [2]
+                  count: 1
+                  name: "alternative"
+                [3]
+                  count: 1
+                  name: "alternative metal"
+                [4]
+                  count: 1
+                  name: "alternative pop"
+                [5]
+                  count: 31
+                  name: "alternative rock"
+                [6]
+                  count: 1
+                  name: "alternative/indie rock"
+                [7]
+                  count: 1
+                  name: "ambient"
+                [8]
+                  count: 8
+                  name: "american"
+                [9]
+                  count: 1
+                  name: "conscious hip hop"
+                [10]
+                  count: 1
+                  name: "diy"
+                [11]
+                  count: 1
+                  name: "electronic"
+                [12]
+                  count: 1
+                  name: "estados unidos"
+                [13]
+                  count: 1
+                  name: "ethereal"
+                [14]
+                  count: 1
+                  name: "ethnic"
+                [15]
+                  count: 1
+                  name: "experimental"
+                [16]
+                  count: 70
+                  name: "grunge"
+                [17]
+                  count: 1
+                  name: "grunge rock"
+                [18]
+                  count: 1
+                  name: "hard rock"
+                [19]
+                  count: 1
+                  name: "hip hop"
+                [20]
+                  count: 1
+                  name: "instrumental beats"
+                [21]
+                  count: 1
+                  name: "instrumental hip hop"
+                [22]
+                  count: 1
+                  name: "meditative"
+                [23]
+                  count: 1
+                  name: "new age"
+                [24]
+                  count: 12
+                  name: "noise rock"
+                [25]
+                  count: 1
+                  name: "pigfuck"
+                [26]
+                  count: 1
+                  name: "pop"
+                [27]
+                  count: 1
+                  name: "post-hardcore"
+                [28]
+                  count: 1
+                  name: "psychedelic pop"
+                [29]
+                  count: 1
+                  name: "psytrance"
+                [30]
+                  count: 2
+                  name: "punk"
+                [31]
+                  count: 1
+                  name: "punk rock"
+                [32]
+                  count: 26
+                  name: "rock"
+                [33]
+                  count: 7
+                  name: "seattle"
+                [34]
+                  count: 3
+                  name: "sludge metal"
+                [35]
+                  count: 1
+                  name: "underground hip hop"
+                [36]
+                  count: 1
+                  name: "united states"
+                [37]
+                  count: 2
+                  name: "usa"
+      date: "1991-09-24"
+      country: "US"
+      barcode: "720642442524"
+      asin: ""
+    [6]
+      id: "8e061dc4-790e-4587-ba53-011e7852f88d"
+      title: "Nevermind"
+      status: "Official"
+      quality: "normal"
+      disambiguation: ""
+      packaging: "Jewel Case"
+      textrepresentation:
+        language: "eng"
+        script: "Latn"
+      artistcredit:
+        namecreditlist:
+          size 1 count 1 offset 0
+          [0]
+            joinphrase: ""
+            name: "Nirvana"
+            artist:
+              id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+              type: "Group"
+              name: "Nirvana"
+              sortname: "Nirvana"
+              gender: ""
+              country: "US"
+              disambiguation: "1980s–1990s US grunge band"
+              taglist:
+                size 38 count 38 offset 0
+                [0]
+                  count: 5
+                  name: "90s"
+                [1]
+                  count: 8
+                  name: "acoustic rock"
+                [2]
+                  count: 1
+                  name: "alternative"
+                [3]
+                  count: 1
+                  name: "alternative metal"
+                [4]
+                  count: 1
+                  name: "alternative pop"
+                [5]
+                  count: 31
+                  name: "alternative rock"
+                [6]
+                  count: 1
+                  name: "alternative/indie rock"
+                [7]
+                  count: 1
+                  name: "ambient"
+                [8]
+                  count: 8
+                  name: "american"
+                [9]
+                  count: 1
+                  name: "conscious hip hop"
+                [10]
+                  count: 1
+                  name: "diy"
+                [11]
+                  count: 1
+                  name: "electronic"
+                [12]
+                  count: 1
+                  name: "estados unidos"
+                [13]
+                  count: 1
+                  name: "ethereal"
+                [14]
+                  count: 1
+                  name: "ethnic"
+                [15]
+                  count: 1
+                  name: "experimental"
+                [16]
+                  count: 70
+                  name: "grunge"
+                [17]
+                  count: 1
+                  name: "grunge rock"
+                [18]
+                  count: 1
+                  name: "hard rock"
+                [19]
+                  count: 1
+                  name: "hip hop"
+                [20]
+                  count: 1
+                  name: "instrumental beats"
+                [21]
+                  count: 1
+                  name: "instrumental hip hop"
+                [22]
+                  count: 1
+                  name: "meditative"
+                [23]
+                  count: 1
+                  name: "new age"
+                [24]
+                  count: 12
+                  name: "noise rock"
+                [25]
+                  count: 1
+                  name: "pigfuck"
+                [26]
+                  count: 1
+                  name: "pop"
+                [27]
+                  count: 1
+                  name: "post-hardcore"
+                [28]
+                  count: 1
+                  name: "psychedelic pop"
+                [29]
+                  count: 1
+                  name: "psytrance"
+                [30]
+                  count: 2
+                  name: "punk"
+                [31]
+                  count: 1
+                  name: "punk rock"
+                [32]
+                  count: 26
+                  name: "rock"
+                [33]
+                  count: 7
+                  name: "seattle"
+                [34]
+                  count: 3
+                  name: "sludge metal"
+                [35]
+                  count: 1
+                  name: "underground hip hop"
+                [36]
+                  count: 1
+                  name: "united states"
+                [37]
+                  count: 2
+                  name: "usa"
+      date: "1991-09-24"
+      country: "US"
+      barcode: "0720642442524"
+      asin: ""
+    [7]
+      id: "eccae410-7577-4daa-b602-92d305828331"
+      title: "Nevermind"
+      status: "Official"
+      quality: "normal"
+      disambiguation: ""
+      packaging: "Jewel Case"
+      textrepresentation:
+        language: "eng"
+        script: "Latn"
+      artistcredit:
+        namecreditlist:
+          size 1 count 1 offset 0
+          [0]
+            joinphrase: ""
+            name: "Nirvana"
+            artist:
+              id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+              type: "Group"
+              name: "Nirvana"
+              sortname: "Nirvana"
+              gender: ""
+              country: "US"
+              disambiguation: "1980s–1990s US grunge band"
+              taglist:
+                size 38 count 38 offset 0
+                [0]
+                  count: 5
+                  name: "90s"
+                [1]
+                  count: 8
+                  name: "acoustic rock"
+                [2]
+                  count: 1
+                  name: "alternative"
+                [3]
+                  count: 1
+                  name: "alternative metal"
+                [4]
+                  count: 1
+                  name: "alternative pop"
+                [5]
+                  count: 31
+                  name: "alternative rock"
+                [6]
+                  count: 1
+                  name: "alternative/indie rock"
+                [7]
+                  count: 1
+                  name: "ambient"
+                [8]
+                  count: 8
+                  name: "american"
+                [9]
+                  count: 1
+                  name: "conscious hip hop"
+                [10]
+                  count: 1
+                  name: "diy"
+                [11]
+                  count: 1
+                  name: "electronic"
+                [12]
+                  count: 1
+                  name: "estados unidos"
+                [13]
+                  count: 1
+                  name: "ethereal"
+                [14]
+                  count: 1
+                  name: "ethnic"
+                [15]
+                  count: 1
+                  name: "experimental"
+                [16]
+                  count: 70
+                  name: "grunge"
+                [17]
+                  count: 1
+                  name: "grunge rock"
+                [18]
+                  count: 1
+                  name: "hard rock"
+                [19]
+                  count: 1
+                  name: "hip hop"
+                [20]
+                  count: 1
+                  name: "instrumental beats"
+                [21]
+                  count: 1
+                  name: "instrumental hip hop"
+                [22]
+                  count: 1
+                  name: "meditative"
+                [23]
+                  count: 1
+                  name: "new age"
+                [24]
+                  count: 12
+                  name: "noise rock"
+                [25]
+                  count: 1
+                  name: "pigfuck"
+                [26]
+                  count: 1
+                  name: "pop"
+                [27]
+                  count: 1
+                  name: "post-hardcore"
+                [28]
+                  count: 1
+                  name: "psychedelic pop"
+                [29]
+                  count: 1
+                  name: "psytrance"
+                [30]
+                  count: 2
+                  name: "punk"
+                [31]
+                  count: 1
+                  name: "punk rock"
+                [32]
+                  count: 26
+                  name: "rock"
+                [33]
+                  count: 7
+                  name: "seattle"
+                [34]
+                  count: 3
+                  name: "sludge metal"
+                [35]
+                  count: 1
+                  name: "underground hip hop"
+                [36]
+                  count: 1
+                  name: "united states"
+                [37]
+                  count: 2
+                  name: "usa"
+      date: "1991-09-24"
+      country: "AU"
+      barcode: "720642442524"
+      asin: ""
+    [8]
+      id: "1a86752d-278c-4640-a455-b6a73d349a89"
+      title: "Nevermind"
+      status: "Official"
+      quality: "normal"
+      disambiguation: ""
+      packaging: "Jewel Case"
+      textrepresentation:
+        language: "eng"
+        script: "Latn"
+      artistcredit:
+        namecreditlist:
+          size 1 count 1 offset 0
+          [0]
+            joinphrase: ""
+            name: "Nirvana"
+            artist:
+              id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+              type: "Group"
+              name: "Nirvana"
+              sortname: "Nirvana"
+              gender: ""
+              country: "US"
+              disambiguation: "1980s–1990s US grunge band"
+              taglist:
+                size 38 count 38 offset 0
+                [0]
+                  count: 5
+                  name: "90s"
+                [1]
+                  count: 8
+                  name: "acoustic rock"
+                [2]
+                  count: 1
+                  name: "alternative"
+                [3]
+                  count: 1
+                  name: "alternative metal"
+                [4]
+                  count: 1
+                  name: "alternative pop"
+                [5]
+                  count: 31
+                  name: "alternative rock"
+                [6]
+                  count: 1
+                  name: "alternative/indie rock"
+                [7]
+                  count: 1
+                  name: "ambient"
+                [8]
+                  count: 8
+                  name: "american"
+                [9]
+                  count: 1
+                  name: "conscious hip hop"
+                [10]
+                  count: 1
+                  name: "diy"
+                [11]
+                  count: 1
+                  name: "electronic"
+                [12]
+                  count: 1
+                  name: "estados unidos"
+                [13]
+                  count: 1
+                  name: "ethereal"
+                [14]
+                  count: 1
+                  name: "ethnic"
+                [15]
+                  count: 1
+                  name: "experimental"
+                [16]
+                  count: 70
+                  name: "grunge"
+                [17]
+                  count: 1
+                  name: "grunge rock"
+                [18]
+                  count: 1
+                  name: "hard rock"
+                [19]
+                  count: 1
+                  name: "hip hop"
+                [20]
+                  count: 1
+                  name: "instrumental beats"
+                [21]
+                  count: 1
+                  name: "instrumental hip hop"
+                [22]
+                  count: 1
+                  name: "meditative"
+                [23]
+                  count: 1
+                  name: "new age"
+                [24]
+                  count: 12
+                  name: "noise rock"
+                [25]
+                  count: 1
+                  name: "pigfuck"
+                [26]
+                  count: 1
+                  name: "pop"
+                [27]
+                  count: 1
+                  name: "post-hardcore"
+                [28]
+                  count: 1
+                  name: "psychedelic pop"
+                [29]
+                  count: 1
+                  name: "psytrance"
+                [30]
+                  count: 2
+                  name: "punk"
+                [31]
+                  count: 1
+                  name: "punk rock"
+                [32]
+                  count: 26
+                  name: "rock"
+                [33]
+                  count: 7
+                  name: "seattle"
+                [34]
+                  count: 3
+                  name: "sludge metal"
+                [35]
+                  count: 1
+                  name: "underground hip hop"
+                [36]
+                  count: 1
+                  name: "united states"
+                [37]
+                  count: 2
+                  name: "usa"
+      date: "1991-09"
+      country: "AU"
+      barcode: "720642442524"
+      asin: ""
+    [9]
+      id: "f8cf1736-f25b-4fdc-bd6c-96ead7eb2f1d"
+      title: "Nevermind"
+      status: "Official"
+      quality: "normal"
+      disambiguation: ""
+      packaging: "Jewel Case"
+      textrepresentation:
+        language: "eng"
+        script: "Latn"
+      artistcredit:
+        namecreditlist:
+          size 1 count 1 offset 0
+          [0]
+            joinphrase: ""
+            name: "Nirvana"
+            artist:
+              id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+              type: "Group"
+              name: "Nirvana"
+              sortname: "Nirvana"
+              gender: ""
+              country: "US"
+              disambiguation: "1980s–1990s US grunge band"
+              taglist:
+                size 38 count 38 offset 0
+                [0]
+                  count: 5
+                  name: "90s"
+                [1]
+                  count: 8
+                  name: "acoustic rock"
+                [2]
+                  count: 1
+                  name: "alternative"
+                [3]
+                  count: 1
+                  name: "alternative metal"
+                [4]
+                  count: 1
+                  name: "alternative pop"
+                [5]
+                  count: 31
+                  name: "alternative rock"
+                [6]
+                  count: 1
+                  name: "alternative/indie rock"
+                [7]
+                  count: 1
+                  name: "ambient"
+                [8]
+                  count: 8
+                  name: "american"
+                [9]
+                  count: 1
+                  name: "conscious hip hop"
+                [10]
+                  count: 1
+                  name: "diy"
+                [11]
+                  count: 1
+                  name: "electronic"
+                [12]
+                  count: 1
+                  name: "estados unidos"
+                [13]
+                  count: 1
+                  name: "ethereal"
+                [14]
+                  count: 1
+                  name: "ethnic"
+                [15]
+                  count: 1
+                  name: "experimental"
+                [16]
+                  count: 70
+                  name: "grunge"
+                [17]
+                  count: 1
+                  name: "grunge rock"
+                [18]
+                  count: 1
+                  name: "hard rock"
+                [19]
+                  count: 1
+                  name: "hip hop"
+                [20]
+                  count: 1
+                  name: "instrumental beats"
+                [21]
+                  count: 1
+                  name: "instrumental hip hop"
+                [22]
+                  count: 1
+                  name: "meditative"
+                [23]
+                  count: 1
+                  name: "new age"
+                [24]
+                  count: 12
+                  name: "noise rock"
+                [25]
+                  count: 1
+                  name: "pigfuck"
+                [26]
+                  count: 1
+                  name: "pop"
+                [27]
+                  count: 1
+                  name: "post-hardcore"
+                [28]
+                  count: 1
+                  name: "psychedelic pop"
+                [29]
+                  count: 1
+                  name: "psytrance"
+                [30]
+                  count: 2
+                  name: "punk"
+                [31]
+                  count: 1
+                  name: "punk rock"
+                [32]
+                  count: 26
+                  name: "rock"
+                [33]
+                  count: 7
+                  name: "seattle"
+                [34]
+                  count: 3
+                  name: "sludge metal"
+                [35]
+                  count: 1
+                  name: "underground hip hop"
+                [36]
+                  count: 1
+                  name: "united states"
+                [37]
+                  count: 2
+                  name: "usa"
+      date: "1991-11-07"
+      country: "JP"
+      barcode: "4988067002709"
+      asin: ""
+    [10]
+      id: "52129eb2-0f6e-4cc2-b082-83da3a34cf82"
+      title: "Smells Like Teen Spirit"
+      status: "Official"
+      quality: "normal"
+      disambiguation: ""
+      packaging: ""
+      textrepresentation:
+        language: "eng"
+        script: "Latn"
+      artistcredit:
+        namecreditlist:
+          size 1 count 1 offset 0
+          [0]
+            joinphrase: ""
+            name: "Nirvana"
+            artist:
+              id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+              type: "Group"
+              name: "Nirvana"
+              sortname: "Nirvana"
+              gender: ""
+              country: "US"
+              disambiguation: "1980s–1990s US grunge band"
+              taglist:
+                size 38 count 38 offset 0
+                [0]
+                  count: 5
+                  name: "90s"
+                [1]
+                  count: 8
+                  name: "acoustic rock"
+                [2]
+                  count: 1
+                  name: "alternative"
+                [3]
+                  count: 1
+                  name: "alternative metal"
+                [4]
+                  count: 1
+                  name: "alternative pop"
+                [5]
+                  count: 31
+                  name: "alternative rock"
+                [6]
+                  count: 1
+                  name: "alternative/indie rock"
+                [7]
+                  count: 1
+                  name: "ambient"
+                [8]
+                  count: 8
+                  name: "american"
+                [9]
+                  count: 1
+                  name: "conscious hip hop"
+                [10]
+                  count: 1
+                  name: "diy"
+                [11]
+                  count: 1
+                  name: "electronic"
+                [12]
+                  count: 1
+                  name: "estados unidos"
+                [13]
+                  count: 1
+                  name: "ethereal"
+                [14]
+                  count: 1
+                  name: "ethnic"
+                [15]
+                  count: 1
+                  name: "experimental"
+                [16]
+                  count: 70
+                  name: "grunge"
+                [17]
+                  count: 1
+                  name: "grunge rock"
+                [18]
+                  count: 1
+                  name: "hard rock"
+                [19]
+                  count: 1
+                  name: "hip hop"
+                [20]
+                  count: 1
+                  name: "instrumental beats"
+                [21]
+                  count: 1
+                  name: "instrumental hip hop"
+                [22]
+                  count: 1
+                  name: "meditative"
+                [23]
+                  count: 1
+                  name: "new age"
+                [24]
+                  count: 12
+                  name: "noise rock"
+                [25]
+                  count: 1
+                  name: "pigfuck"
+                [26]
+                  count: 1
+                  name: "pop"
+                [27]
+                  count: 1
+                  name: "post-hardcore"
+                [28]
+                  count: 1
+                  name: "psychedelic pop"
+                [29]
+                  count: 1
+                  name: "psytrance"
+                [30]
+                  count: 2
+                  name: "punk"
+                [31]
+                  count: 1
+                  name: "punk rock"
+                [32]
+                  count: 26
+                  name: "rock"
+                [33]
+                  count: 7
+                  name: "seattle"
+                [34]
+                  count: 3
+                  name: "sludge metal"
+                [35]
+                  count: 1
+                  name: "underground hip hop"
+                [36]
+                  count: 1
+                  name: "united states"
+                [37]
+                  count: 2
+                  name: "usa"
+      date: "1991-11-18"
+      country: "GB"
+      barcode: "5021509000563"
+      asin: ""
+    [11]
+      id: "1cf8a7f1-735a-4416-88ae-da9360b2871f"
+      title: "Earphoria"
+      status: "Promotion"
+      quality: "normal"
+      disambiguation: ""
+      packaging: "Jewel Case"
+      textrepresentation:
+        language: "eng"
+        script: "Latn"
+      artistcredit:
+        namecreditlist:
+          size 1 count 1 offset 0
+          [0]
+            joinphrase: ""
+            name: "Various Artists"
+            artist:
+              id: "89ad4ac3-39f7-470e-963a-56509c546377"
+              type: "Other"
+              name: "Various Artists"
+              sortname: "Various Artists"
+              gender: ""
+              country: ""
+              disambiguation: "add compilations to this artist"
+              taglist:
+                size 3 count 3 offset 0
+                [0]
+                  count: 9
+                  name: "compilation"
+                [1]
+                  count: 12
+                  name: "special purpose"
+                [2]
+                  count: 72
+                  name: "special purpose artist"
+      date: "1991"
+      country: "US"
+      barcode: ""
+      asin: ""
+    [12]
+      id: "c4682a8e-0213-4173-a604-81b882f074e3"
+      title: "Nevermind"
+      status: "Official"
+      quality: "normal"
+      disambiguation: "First press error, no "Endless, Nameless""
+      packaging: "Jewel Case"
+      textrepresentation:
+        language: "eng"
+        script: "Latn"
+      artistcredit:
+        namecreditlist:
+          size 1 count 1 offset 0
+          [0]
+            joinphrase: ""
+            name: "Nirvana"
+            artist:
+              id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+              type: "Group"
+              name: "Nirvana"
+              sortname: "Nirvana"
+              gender: ""
+              country: "US"
+              disambiguation: "1980s–1990s US grunge band"
+              taglist:
+                size 38 count 38 offset 0
+                [0]
+                  count: 5
+                  name: "90s"
+                [1]
+                  count: 8
+                  name: "acoustic rock"
+                [2]
+                  count: 1
+                  name: "alternative"
+                [3]
+                  count: 1
+                  name: "alternative metal"
+                [4]
+                  count: 1
+                  name: "alternative pop"
+                [5]
+                  count: 31
+                  name: "alternative rock"
+                [6]
+                  count: 1
+                  name: "alternative/indie rock"
+                [7]
+                  count: 1
+                  name: "ambient"
+                [8]
+                  count: 8
+                  name: "american"
+                [9]
+                  count: 1
+                  name: "conscious hip hop"
+                [10]
+                  count: 1
+                  name: "diy"
+                [11]
+                  count: 1
+                  name: "electronic"
+                [12]
+                  count: 1
+                  name: "estados unidos"
+                [13]
+                  count: 1
+                  name: "ethereal"
+                [14]
+                  count: 1
+                  name: "ethnic"
+                [15]
+                  count: 1
+                  name: "experimental"
+                [16]
+                  count: 70
+                  name: "grunge"
+                [17]
+                  count: 1
+                  name: "grunge rock"
+                [18]
+                  count: 1
+                  name: "hard rock"
+                [19]
+                  count: 1
+                  name: "hip hop"
+                [20]
+                  count: 1
+                  name: "instrumental beats"
+                [21]
+                  count: 1
+                  name: "instrumental hip hop"
+                [22]
+                  count: 1
+                  name: "meditative"
+                [23]
+                  count: 1
+                  name: "new age"
+                [24]
+                  count: 12
+                  name: "noise rock"
+                [25]
+                  count: 1
+                  name: "pigfuck"
+                [26]
+                  count: 1
+                  name: "pop"
+                [27]
+                  count: 1
+                  name: "post-hardcore"
+                [28]
+                  count: 1
+                  name: "psychedelic pop"
+                [29]
+                  count: 1
+                  name: "psytrance"
+                [30]
+                  count: 2
+                  name: "punk"
+                [31]
+                  count: 1
+                  name: "punk rock"
+                [32]
+                  count: 26
+                  name: "rock"
+                [33]
+                  count: 7
+                  name: "seattle"
+                [34]
+                  count: 3
+                  name: "sludge metal"
+                [35]
+                  count: 1
+                  name: "underground hip hop"
+                [36]
+                  count: 1
+                  name: "united states"
+                [37]
+                  count: 2
+                  name: "usa"
+      date: "1991"
+      country: "XE"
+      barcode: "720642442524"
+      asin: ""
+    [13]
+      id: "9546f873-a3d1-4d37-8d32-5e6b6623fa26"
+      title: "Nevermind"
+      status: "Official"
+      quality: "normal"
+      disambiguation: ""
+      packaging: ""
+      textrepresentation:
+        language: "eng"
+        script: ""
+      artistcredit:
+        namecreditlist:
+          size 1 count 1 offset 0
+          [0]
+            joinphrase: ""
+            name: "Nirvana"
+            artist:
+              id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+              type: "Group"
+              name: "Nirvana"
+              sortname: "Nirvana"
+              gender: ""
+              country: "US"
+              disambiguation: "1980s–1990s US grunge band"
+              taglist:
+                size 38 count 38 offset 0
+                [0]
+                  count: 5
+                  name: "90s"
+                [1]
+                  count: 8
+                  name: "acoustic rock"
+                [2]
+                  count: 1
+                  name: "alternative"
+                [3]
+                  count: 1
+                  name: "alternative metal"
+                [4]
+                  count: 1
+                  name: "alternative pop"
+                [5]
+                  count: 31
+                  name: "alternative rock"
+                [6]
+                  count: 1
+                  name: "alternative/indie rock"
+                [7]
+                  count: 1
+                  name: "ambient"
+                [8]
+                  count: 8
+                  name: "american"
+                [9]
+                  count: 1
+                  name: "conscious hip hop"
+                [10]
+                  count: 1
+                  name: "diy"
+                [11]
+                  count: 1
+                  name: "electronic"
+                [12]
+                  count: 1
+                  name: "estados unidos"
+                [13]
+                  count: 1
+                  name: "ethereal"
+                [14]
+                  count: 1
+                  name: "ethnic"
+                [15]
+                  count: 1
+                  name: "experimental"
+                [16]
+                  count: 70
+                  name: "grunge"
+                [17]
+                  count: 1
+                  name: "grunge rock"
+                [18]
+                  count: 1
+                  name: "hard rock"
+                [19]
+                  count: 1
+                  name: "hip hop"
+                [20]
+                  count: 1
+                  name: "instrumental beats"
+                [21]
+                  count: 1
+                  name: "instrumental hip hop"
+                [22]
+                  count: 1
+                  name: "meditative"
+                [23]
+                  count: 1
+                  name: "new age"
+                [24]
+                  count: 12
+                  name: "noise rock"
+                [25]
+                  count: 1
+                  name: "pigfuck"
+                [26]
+                  count: 1
+                  name: "pop"
+                [27]
+                  count: 1
+                  name: "post-hardcore"
+                [28]
+                  count: 1
+                  name: "psychedelic pop"
+                [29]
+                  count: 1
+                  name: "psytrance"
+                [30]
+                  count: 2
+                  name: "punk"
+                [31]
+                  count: 1
+                  name: "punk rock"
+                [32]
+                  count: 26
+                  name: "rock"
+                [33]
+                  count: 7
+                  name: "seattle"
+                [34]
+                  count: 3
+                  name: "sludge metal"
+                [35]
+                  count: 1
+                  name: "underground hip hop"
+                [36]
+                  count: 1
+                  name: "united states"
+                [37]
+                  count: 2
+                  name: "usa"
+      date: "1991"
+      country: "US"
+      barcode: "720642442548"
+      asin: ""
+    [14]
+      id: "88b363cb-86b2-431f-84b4-525d4aa7aa62"
+      title: "Nevermind"
+      status: "Official"
+      quality: "normal"
+      disambiguation: ""
+      packaging: "Jewel Case"
+      textrepresentation:
+        language: "eng"
+        script: "Latn"
+      artistcredit:
+        namecreditlist:
+          size 1 count 1 offset 0
+          [0]
+            joinphrase: ""
+            name: "Nirvana"
+            artist:
+              id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+              type: "Group"
+              name: "Nirvana"
+              sortname: "Nirvana"
+              gender: ""
+              country: "US"
+              disambiguation: "1980s–1990s US grunge band"
+              taglist:
+                size 38 count 38 offset 0
+                [0]
+                  count: 5
+                  name: "90s"
+                [1]
+                  count: 8
+                  name: "acoustic rock"
+                [2]
+                  count: 1
+                  name: "alternative"
+                [3]
+                  count: 1
+                  name: "alternative metal"
+                [4]
+                  count: 1
+                  name: "alternative pop"
+                [5]
+                  count: 31
+                  name: "alternative rock"
+                [6]
+                  count: 1
+                  name: "alternative/indie rock"
+                [7]
+                  count: 1
+                  name: "ambient"
+                [8]
+                  count: 8
+                  name: "american"
+                [9]
+                  count: 1
+                  name: "conscious hip hop"
+                [10]
+                  count: 1
+                  name: "diy"
+                [11]
+                  count: 1
+                  name: "electronic"
+                [12]
+                  count: 1
+                  name: "estados unidos"
+                [13]
+                  count: 1
+                  name: "ethereal"
+                [14]
+                  count: 1
+                  name: "ethnic"
+                [15]
+                  count: 1
+                  name: "experimental"
+                [16]
+                  count: 70
+                  name: "grunge"
+                [17]
+                  count: 1
+                  name: "grunge rock"
+                [18]
+                  count: 1
+                  name: "hard rock"
+                [19]
+                  count: 1
+                  name: "hip hop"
+                [20]
+                  count: 1
+                  name: "instrumental beats"
+                [21]
+                  count: 1
+                  name: "instrumental hip hop"
+                [22]
+                  count: 1
+                  name: "meditative"
+                [23]
+                  count: 1
+                  name: "new age"
+                [24]
+                  count: 12
+                  name: "noise rock"
+                [25]
+                  count: 1
+                  name: "pigfuck"
+                [26]
+                  count: 1
+                  name: "pop"
+                [27]
+                  count: 1
+                  name: "post-hardcore"
+                [28]
+                  count: 1
+                  name: "psychedelic pop"
+                [29]
+                  count: 1
+                  name: "psytrance"
+                [30]
+                  count: 2
+                  name: "punk"
+                [31]
+                  count: 1
+                  name: "punk rock"
+                [32]
+                  count: 26
+                  name: "rock"
+                [33]
+                  count: 7
+                  name: "seattle"
+                [34]
+                  count: 3
+                  name: "sludge metal"
+                [35]
+                  count: 1
+                  name: "underground hip hop"
+                [36]
+                  count: 1
+                  name: "united states"
+                [37]
+                  count: 2
+                  name: "usa"
+      date: "1991"
+      country: "DE"
+      barcode: "720642442524"
+      asin: ""
+    [15]
+      id: "704a8006-4ec5-424c-afe2-f4561c4dd79c"
+      title: "Nevermind"
+      status: "Official"
+      quality: "normal"
+      disambiguation: ""
+      packaging: "Cardboard/Paper Sleeve"
+      textrepresentation:
+        language: "eng"
+        script: "Latn"
+      artistcredit:
+        namecreditlist:
+          size 1 count 1 offset 0
+          [0]
+            joinphrase: ""
+            name: "Nirvana"
+            artist:
+              id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+              type: "Group"
+              name: "Nirvana"
+              sortname: "Nirvana"
+              gender: ""
+              country: "US"
+              disambiguation: "1980s–1990s US grunge band"
+              taglist:
+                size 38 count 38 offset 0
+                [0]
+                  count: 5
+                  name: "90s"
+                [1]
+                  count: 8
+                  name: "acoustic rock"
+                [2]
+                  count: 1
+                  name: "alternative"
+                [3]
+                  count: 1
+                  name: "alternative metal"
+                [4]
+                  count: 1
+                  name: "alternative pop"
+                [5]
+                  count: 31
+                  name: "alternative rock"
+                [6]
+                  count: 1
+                  name: "alternative/indie rock"
+                [7]
+                  count: 1
+                  name: "ambient"
+                [8]
+                  count: 8
+                  name: "american"
+                [9]
+                  count: 1
+                  name: "conscious hip hop"
+                [10]
+                  count: 1
+                  name: "diy"
+                [11]
+                  count: 1
+                  name: "electronic"
+                [12]
+                  count: 1
+                  name: "estados unidos"
+                [13]
+                  count: 1
+                  name: "ethereal"
+                [14]
+                  count: 1
+                  name: "ethnic"
+                [15]
+                  count: 1
+                  name: "experimental"
+                [16]
+                  count: 70
+                  name: "grunge"
+                [17]
+                  count: 1
+                  name: "grunge rock"
+                [18]
+                  count: 1
+                  name: "hard rock"
+                [19]
+                  count: 1
+                  name: "hip hop"
+                [20]
+                  count: 1
+                  name: "instrumental beats"
+                [21]
+                  count: 1
+                  name: "instrumental hip hop"
+                [22]
+                  count: 1
+                  name: "meditative"
+                [23]
+                  count: 1
+                  name: "new age"
+                [24]
+                  count: 12
+                  name: "noise rock"
+                [25]
+                  count: 1
+                  name: "pigfuck"
+                [26]
+                  count: 1
+                  name: "pop"
+                [27]
+                  count: 1
+                  name: "post-hardcore"
+                [28]
+                  count: 1
+                  name: "psychedelic pop"
+                [29]
+                  count: 1
+                  name: "psytrance"
+                [30]
+                  count: 2
+                  name: "punk"
+                [31]
+                  count: 1
+                  name: "punk rock"
+                [32]
+                  count: 26
+                  name: "rock"
+                [33]
+                  count: 7
+                  name: "seattle"
+                [34]
+                  count: 3
+                  name: "sludge metal"
+                [35]
+                  count: 1
+                  name: "underground hip hop"
+                [36]
+                  count: 1
+                  name: "united states"
+                [37]
+                  count: 2
+                  name: "usa"
+      date: "1991"
+      country: "XE"
+      barcode: "720642442517"
+      asin: ""
+    [16]
+      id: "347666eb-86f7-488a-a427-895f6f7ac203"
+      title: "Nevermind"
+      status: "Official"
+      quality: "normal"
+      disambiguation: "club edition"
+      packaging: "Jewel Case"
+      textrepresentation:
+        language: "eng"
+        script: "Latn"
+      artistcredit:
+        namecreditlist:
+          size 1 count 1 offset 0
+          [0]
+            joinphrase: ""
+            name: "Nirvana"
+            artist:
+              id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+              type: "Group"
+              name: "Nirvana"
+              sortname: "Nirvana"
+              gender: ""
+              country: "US"
+              disambiguation: "1980s–1990s US grunge band"
+              taglist:
+                size 38 count 38 offset 0
+                [0]
+                  count: 5
+                  name: "90s"
+                [1]
+                  count: 8
+                  name: "acoustic rock"
+                [2]
+                  count: 1
+                  name: "alternative"
+                [3]
+                  count: 1
+                  name: "alternative metal"
+                [4]
+                  count: 1
+                  name: "alternative pop"
+                [5]
+                  count: 31
+                  name: "alternative rock"
+                [6]
+                  count: 1
+                  name: "alternative/indie rock"
+                [7]
+                  count: 1
+                  name: "ambient"
+                [8]
+                  count: 8
+                  name: "american"
+                [9]
+                  count: 1
+                  name: "conscious hip hop"
+                [10]
+                  count: 1
+                  name: "diy"
+                [11]
+                  count: 1
+                  name: "electronic"
+                [12]
+                  count: 1
+                  name: "estados unidos"
+                [13]
+                  count: 1
+                  name: "ethereal"
+                [14]
+                  count: 1
+                  name: "ethnic"
+                [15]
+                  count: 1
+                  name: "experimental"
+                [16]
+                  count: 70
+                  name: "grunge"
+                [17]
+                  count: 1
+                  name: "grunge rock"
+                [18]
+                  count: 1
+                  name: "hard rock"
+                [19]
+                  count: 1
+                  name: "hip hop"
+                [20]
+                  count: 1
+                  name: "instrumental beats"
+                [21]
+                  count: 1
+                  name: "instrumental hip hop"
+                [22]
+                  count: 1
+                  name: "meditative"
+                [23]
+                  count: 1
+                  name: "new age"
+                [24]
+                  count: 12
+                  name: "noise rock"
+                [25]
+                  count: 1
+                  name: "pigfuck"
+                [26]
+                  count: 1
+                  name: "pop"
+                [27]
+                  count: 1
+                  name: "post-hardcore"
+                [28]
+                  count: 1
+                  name: "psychedelic pop"
+                [29]
+                  count: 1
+                  name: "psytrance"
+                [30]
+                  count: 2
+                  name: "punk"
+                [31]
+                  count: 1
+                  name: "punk rock"
+                [32]
+                  count: 26
+                  name: "rock"
+                [33]
+                  count: 7
+                  name: "seattle"
+                [34]
+                  count: 3
+                  name: "sludge metal"
+                [35]
+                  count: 1
+                  name: "underground hip hop"
+                [36]
+                  count: 1
+                  name: "united states"
+                [37]
+                  count: 2
+                  name: "usa"
+      date: "1991"
+      country: "US"
+      barcode: ""
+      asin: ""
+    [17]
+      id: "350a8190-2c4b-4010-9bd2-437857325ac5"
+      title: "Nevermind"
+      status: "Official"
+      quality: "normal"
+      disambiguation: "Club Edition"
+      packaging: "Jewel Case"
+      textrepresentation:
+        language: "eng"
+        script: "Latn"
+      artistcredit:
+        namecreditlist:
+          size 1 count 1 offset 0
+          [0]
+            joinphrase: ""
+            name: "Nirvana"
+            artist:
+              id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+              type: "Group"
+              name: "Nirvana"
+              sortname: "Nirvana"
+              gender: ""
+              country: "US"
+              disambiguation: "1980s–1990s US grunge band"
+              taglist:
+                size 38 count 38 offset 0
+                [0]
+                  count: 5
+                  name: "90s"
+                [1]
+                  count: 8
+                  name: "acoustic rock"
+                [2]
+                  count: 1
+                  name: "alternative"
+                [3]
+                  count: 1
+                  name: "alternative metal"
+                [4]
+                  count: 1
+                  name: "alternative pop"
+                [5]
+                  count: 31
+                  name: "alternative rock"
+                [6]
+                  count: 1
+                  name: "alternative/indie rock"
+                [7]
+                  count: 1
+                  name: "ambient"
+                [8]
+                  count: 8
+                  name: "american"
+                [9]
+                  count: 1
+                  name: "conscious hip hop"
+                [10]
+                  count: 1
+                  name: "diy"
+                [11]
+                  count: 1
+                  name: "electronic"
+                [12]
+                  count: 1
+                  name: "estados unidos"
+                [13]
+                  count: 1
+                  name: "ethereal"
+                [14]
+                  count: 1
+                  name: "ethnic"
+                [15]
+                  count: 1
+                  name: "experimental"
+                [16]
+                  count: 70
+                  name: "grunge"
+                [17]
+                  count: 1
+                  name: "grunge rock"
+                [18]
+                  count: 1
+                  name: "hard rock"
+                [19]
+                  count: 1
+                  name: "hip hop"
+                [20]
+                  count: 1
+                  name: "instrumental beats"
+                [21]
+                  count: 1
+                  name: "instrumental hip hop"
+                [22]
+                  count: 1
+                  name: "meditative"
+                [23]
+                  count: 1
+                  name: "new age"
+                [24]
+                  count: 12
+                  name: "noise rock"
+                [25]
+                  count: 1
+                  name: "pigfuck"
+                [26]
+                  count: 1
+                  name: "pop"
+                [27]
+                  count: 1
+                  name: "post-hardcore"
+                [28]
+                  count: 1
+                  name: "psychedelic pop"
+                [29]
+                  count: 1
+                  name: "psytrance"
+                [30]
+                  count: 2
+                  name: "punk"
+                [31]
+                  count: 1
+                  name: "punk rock"
+                [32]
+                  count: 26
+                  name: "rock"
+                [33]
+                  count: 7
+                  name: "seattle"
+                [34]
+                  count: 3
+                  name: "sludge metal"
+                [35]
+                  count: 1
+                  name: "underground hip hop"
+                [36]
+                  count: 1
+                  name: "united states"
+                [37]
+                  count: 2
+                  name: "usa"
+      date: "1991"
+      country: "CA"
+      barcode: "77749749200602"
+      asin: ""
+    [18]
+      id: "3723c24b-a5a7-3295-b8ab-409a0650efac"
+      title: "Nevermind"
+      status: "Official"
+      quality: "normal"
+      disambiguation: ""
+      packaging: ""
+      textrepresentation:
+        language: "eng"
+        script: "Latn"
+      artistcredit:
+        namecreditlist:
+          size 1 count 1 offset 0
+          [0]
+            joinphrase: ""
+            name: "Nirvana"
+            artist:
+              id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+              type: "Group"
+              name: "Nirvana"
+              sortname: "Nirvana"
+              gender: ""
+              country: "US"
+              disambiguation: "1980s–1990s US grunge band"
+              taglist:
+                size 38 count 38 offset 0
+                [0]
+                  count: 5
+                  name: "90s"
+                [1]
+                  count: 8
+                  name: "acoustic rock"
+                [2]
+                  count: 1
+                  name: "alternative"
+                [3]
+                  count: 1
+                  name: "alternative metal"
+                [4]
+                  count: 1
+                  name: "alternative pop"
+                [5]
+                  count: 31
+                  name: "alternative rock"
+                [6]
+                  count: 1
+                  name: "alternative/indie rock"
+                [7]
+                  count: 1
+                  name: "ambient"
+                [8]
+                  count: 8
+                  name: "american"
+                [9]
+                  count: 1
+                  name: "conscious hip hop"
+                [10]
+                  count: 1
+                  name: "diy"
+                [11]
+                  count: 1
+                  name: "electronic"
+                [12]
+                  count: 1
+                  name: "estados unidos"
+                [13]
+                  count: 1
+                  name: "ethereal"
+                [14]
+                  count: 1
+                  name: "ethnic"
+                [15]
+                  count: 1
+                  name: "experimental"
+                [16]
+                  count: 70
+                  name: "grunge"
+                [17]
+                  count: 1
+                  name: "grunge rock"
+                [18]
+                  count: 1
+                  name: "hard rock"
+                [19]
+                  count: 1
+                  name: "hip hop"
+                [20]
+                  count: 1
+                  name: "instrumental beats"
+                [21]
+                  count: 1
+                  name: "instrumental hip hop"
+                [22]
+                  count: 1
+                  name: "meditative"
+                [23]
+                  count: 1
+                  name: "new age"
+                [24]
+                  count: 12
+                  name: "noise rock"
+                [25]
+                  count: 1
+                  name: "pigfuck"
+                [26]
+                  count: 1
+                  name: "pop"
+                [27]
+                  count: 1
+                  name: "post-hardcore"
+                [28]
+                  count: 1
+                  name: "psychedelic pop"
+                [29]
+                  count: 1
+                  name: "psytrance"
+                [30]
+                  count: 2
+                  name: "punk"
+                [31]
+                  count: 1
+                  name: "punk rock"
+                [32]
+                  count: 26
+                  name: "rock"
+                [33]
+                  count: 7
+                  name: "seattle"
+                [34]
+                  count: 3
+                  name: "sludge metal"
+                [35]
+                  count: 1
+                  name: "underground hip hop"
+                [36]
+                  count: 1
+                  name: "united states"
+                [37]
+                  count: 2
+                  name: "usa"
+      date: "1991"
+      country: "GB"
+      barcode: "0720642442517"
+      asin: ""
+    [19]
+      id: "4cbf7629-4695-3885-9aca-a639e62ba4ab"
+      title: "Nevermind"
+      status: "Official"
+      quality: "normal"
+      disambiguation: "columbia house edition"
+      packaging: ""
+      textrepresentation:
+        language: "eng"
+        script: "Latn"
+      artistcredit:
+        namecreditlist:
+          size 1 count 1 offset 0
+          [0]
+            joinphrase: ""
+            name: "Nirvana"
+            artist:
+              id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+              type: "Group"
+              name: "Nirvana"
+              sortname: "Nirvana"
+              gender: ""
+              country: "US"
+              disambiguation: "1980s–1990s US grunge band"
+              taglist:
+                size 38 count 38 offset 0
+                [0]
+                  count: 5
+                  name: "90s"
+                [1]
+                  count: 8
+                  name: "acoustic rock"
+                [2]
+                  count: 1
+                  name: "alternative"
+                [3]
+                  count: 1
+                  name: "alternative metal"
+                [4]
+                  count: 1
+                  name: "alternative pop"
+                [5]
+                  count: 31
+                  name: "alternative rock"
+                [6]
+                  count: 1
+                  name: "alternative/indie rock"
+                [7]
+                  count: 1
+                  name: "ambient"
+                [8]
+                  count: 8
+                  name: "american"
+                [9]
+                  count: 1
+                  name: "conscious hip hop"
+                [10]
+                  count: 1
+                  name: "diy"
+                [11]
+                  count: 1
+                  name: "electronic"
+                [12]
+                  count: 1
+                  name: "estados unidos"
+                [13]
+                  count: 1
+                  name: "ethereal"
+                [14]
+                  count: 1
+                  name: "ethnic"
+                [15]
+                  count: 1
+                  name: "experimental"
+                [16]
+                  count: 70
+                  name: "grunge"
+                [17]
+                  count: 1
+                  name: "grunge rock"
+                [18]
+                  count: 1
+                  name: "hard rock"
+                [19]
+                  count: 1
+                  name: "hip hop"
+                [20]
+                  count: 1
+                  name: "instrumental beats"
+                [21]
+                  count: 1
+                  name: "instrumental hip hop"
+                [22]
+                  count: 1
+                  name: "meditative"
+                [23]
+                  count: 1
+                  name: "new age"
+                [24]
+                  count: 12
+                  name: "noise rock"
+                [25]
+                  count: 1
+                  name: "pigfuck"
+                [26]
+                  count: 1
+                  name: "pop"
+                [27]
+                  count: 1
+                  name: "post-hardcore"
+                [28]
+                  count: 1
+                  name: "psychedelic pop"
+                [29]
+                  count: 1
+                  name: "psytrance"
+                [30]
+                  count: 2
+                  name: "punk"
+                [31]
+                  count: 1
+                  name: "punk rock"
+                [32]
+                  count: 26
+                  name: "rock"
+                [33]
+                  count: 7
+                  name: "seattle"
+                [34]
+                  count: 3
+                  name: "sludge metal"
+                [35]
+                  count: 1
+                  name: "underground hip hop"
+                [36]
+                  count: 1
+                  name: "united states"
+                [37]
+                  count: 2
+                  name: "usa"
+      date: "1991"
+      country: "CA"
+      barcode: "777497492006"
+      asin: ""
+    [20]
+      id: "474c4801-3b48-47dd-aee6-3163176b5f64"
+      title: "Nevermind"
+      status: "Official"
+      quality: "normal"
+      disambiguation: "Sonopress Pressing - no DCS opposite the matrix code"
+      packaging: "Jewel Case"
+      textrepresentation:
+        language: "eng"
+        script: "Latn"
+      artistcredit:
+        namecreditlist:
+          size 1 count 1 offset 0
+          [0]
+            joinphrase: ""
+            name: "Nirvana"
+            artist:
+              id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+              type: "Group"
+              name: "Nirvana"
+              sortname: "Nirvana"
+              gender: ""
+              country: "US"
+              disambiguation: "1980s–1990s US grunge band"
+              taglist:
+                size 38 count 38 offset 0
+                [0]
+                  count: 5
+                  name: "90s"
+                [1]
+                  count: 8
+                  name: "acoustic rock"
+                [2]
+                  count: 1
+                  name: "alternative"
+                [3]
+                  count: 1
+                  name: "alternative metal"
+                [4]
+                  count: 1
+                  name: "alternative pop"
+                [5]
+                  count: 31
+                  name: "alternative rock"
+                [6]
+                  count: 1
+                  name: "alternative/indie rock"
+                [7]
+                  count: 1
+                  name: "ambient"
+                [8]
+                  count: 8
+                  name: "american"
+                [9]
+                  count: 1
+                  name: "conscious hip hop"
+                [10]
+                  count: 1
+                  name: "diy"
+                [11]
+                  count: 1
+                  name: "electronic"
+                [12]
+                  count: 1
+                  name: "estados unidos"
+                [13]
+                  count: 1
+                  name: "ethereal"
+                [14]
+                  count: 1
+                  name: "ethnic"
+                [15]
+                  count: 1
+                  name: "experimental"
+                [16]
+                  count: 70
+                  name: "grunge"
+                [17]
+                  count: 1
+                  name: "grunge rock"
+                [18]
+                  count: 1
+                  name: "hard rock"
+                [19]
+                  count: 1
+                  name: "hip hop"
+                [20]
+                  count: 1
+                  name: "instrumental beats"
+                [21]
+                  count: 1
+                  name: "instrumental hip hop"
+                [22]
+                  count: 1
+                  name: "meditative"
+                [23]
+                  count: 1
+                  name: "new age"
+                [24]
+                  count: 12
+                  name: "noise rock"
+                [25]
+                  count: 1
+                  name: "pigfuck"
+                [26]
+                  count: 1
+                  name: "pop"
+                [27]
+                  count: 1
+                  name: "post-hardcore"
+                [28]
+                  count: 1
+                  name: "psychedelic pop"
+                [29]
+                  count: 1
+                  name: "psytrance"
+                [30]
+                  count: 2
+                  name: "punk"
+                [31]
+                  count: 1
+                  name: "punk rock"
+                [32]
+                  count: 26
+                  name: "rock"
+                [33]
+                  count: 7
+                  name: "seattle"
+                [34]
+                  count: 3
+                  name: "sludge metal"
+                [35]
+                  count: 1
+                  name: "underground hip hop"
+                [36]
+                  count: 1
+                  name: "united states"
+                [37]
+                  count: 2
+                  name: "usa"
+      date: "1991"
+      country: "XE"
+      barcode: "720642442524"
+      asin: ""
+    [21]
+      id: "201d5e28-2de4-4e6f-830a-d55c98e57641"
+      title: "Nevermind"
+      status: "Official"
+      quality: "normal"
+      disambiguation: ""
+      packaging: "Cassette Case"
+      textrepresentation:
+        language: "eng"
+        script: "Latn"
+      artistcredit:
+        namecreditlist:
+          size 1 count 1 offset 0
+          [0]
+            joinphrase: ""
+            name: "Nirvana"
+            artist:
+              id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+              type: "Group"
+              name: "Nirvana"
+              sortname: "Nirvana"
+              gender: ""
+              country: "US"
+              disambiguation: "1980s–1990s US grunge band"
+              taglist:
+                size 38 count 38 offset 0
+                [0]
+                  count: 5
+                  name: "90s"
+                [1]
+                  count: 8
+                  name: "acoustic rock"
+                [2]
+                  count: 1
+                  name: "alternative"
+                [3]
+                  count: 1
+                  name: "alternative metal"
+                [4]
+                  count: 1
+                  name: "alternative pop"
+                [5]
+                  count: 31
+                  name: "alternative rock"
+                [6]
+                  count: 1
+                  name: "alternative/indie rock"
+                [7]
+                  count: 1
+                  name: "ambient"
+                [8]
+                  count: 8
+                  name: "american"
+                [9]
+                  count: 1
+                  name: "conscious hip hop"
+                [10]
+                  count: 1
+                  name: "diy"
+                [11]
+                  count: 1
+                  name: "electronic"
+                [12]
+                  count: 1
+                  name: "estados unidos"
+                [13]
+                  count: 1
+                  name: "ethereal"
+                [14]
+                  count: 1
+                  name: "ethnic"
+                [15]
+                  count: 1
+                  name: "experimental"
+                [16]
+                  count: 70
+                  name: "grunge"
+                [17]
+                  count: 1
+                  name: "grunge rock"
+                [18]
+                  count: 1
+                  name: "hard rock"
+                [19]
+                  count: 1
+                  name: "hip hop"
+                [20]
+                  count: 1
+                  name: "instrumental beats"
+                [21]
+                  count: 1
+                  name: "instrumental hip hop"
+                [22]
+                  count: 1
+                  name: "meditative"
+                [23]
+                  count: 1
+                  name: "new age"
+                [24]
+                  count: 12
+                  name: "noise rock"
+                [25]
+                  count: 1
+                  name: "pigfuck"
+                [26]
+                  count: 1
+                  name: "pop"
+                [27]
+                  count: 1
+                  name: "post-hardcore"
+                [28]
+                  count: 1
+                  name: "psychedelic pop"
+                [29]
+                  count: 1
+                  name: "psytrance"
+                [30]
+                  count: 2
+                  name: "punk"
+                [31]
+                  count: 1
+                  name: "punk rock"
+                [32]
+                  count: 26
+                  name: "rock"
+                [33]
+                  count: 7
+                  name: "seattle"
+                [34]
+                  count: 3
+                  name: "sludge metal"
+                [35]
+                  count: 1
+                  name: "underground hip hop"
+                [36]
+                  count: 1
+                  name: "united states"
+                [37]
+                  count: 2
+                  name: "usa"
+      date: "1991"
+      country: "SA"
+      barcode: "720642442548"
+      asin: ""
+    [22]
+      id: "cc7041b8-383f-3b4c-86df-7f27dda2778b"
+      title: "Smells Like Teen Spirit"
+      status: "Official"
+      quality: "normal"
+      disambiguation: ""
+      packaging: ""
+      textrepresentation:
+        language: "eng"
+        script: "Latn"
+      artistcredit:
+        namecreditlist:
+          size 1 count 1 offset 0
+          [0]
+            joinphrase: ""
+            name: "Nirvana"
+            artist:
+              id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+              type: "Group"
+              name: "Nirvana"
+              sortname: "Nirvana"
+              gender: ""
+              country: "US"
+              disambiguation: "1980s–1990s US grunge band"
+              taglist:
+                size 38 count 38 offset 0
+                [0]
+                  count: 5
+                  name: "90s"
+                [1]
+                  count: 8
+                  name: "acoustic rock"
+                [2]
+                  count: 1
+                  name: "alternative"
+                [3]
+                  count: 1
+                  name: "alternative metal"
+                [4]
+                  count: 1
+                  name: "alternative pop"
+                [5]
+                  count: 31
+                  name: "alternative rock"
+                [6]
+                  count: 1
+                  name: "alternative/indie rock"
+                [7]
+                  count: 1
+                  name: "ambient"
+                [8]
+                  count: 8
+                  name: "american"
+                [9]
+                  count: 1
+                  name: "conscious hip hop"
+                [10]
+                  count: 1
+                  name: "diy"
+                [11]
+                  count: 1
+                  name: "electronic"
+                [12]
+                  count: 1
+                  name: "estados unidos"
+                [13]
+                  count: 1
+                  name: "ethereal"
+                [14]
+                  count: 1
+                  name: "ethnic"
+                [15]
+                  count: 1
+                  name: "experimental"
+                [16]
+                  count: 70
+                  name: "grunge"
+                [17]
+                  count: 1
+                  name: "grunge rock"
+                [18]
+                  count: 1
+                  name: "hard rock"
+                [19]
+                  count: 1
+                  name: "hip hop"
+                [20]
+                  count: 1
+                  name: "instrumental beats"
+                [21]
+                  count: 1
+                  name: "instrumental hip hop"
+                [22]
+                  count: 1
+                  name: "meditative"
+                [23]
+                  count: 1
+                  name: "new age"
+                [24]
+                  count: 12
+                  name: "noise rock"
+                [25]
+                  count: 1
+                  name: "pigfuck"
+                [26]
+                  count: 1
+                  name: "pop"
+                [27]
+                  count: 1
+                  name: "post-hardcore"
+                [28]
+                  count: 1
+                  name: "psychedelic pop"
+                [29]
+                  count: 1
+                  name: "psytrance"
+                [30]
+                  count: 2
+                  name: "punk"
+                [31]
+                  count: 1
+                  name: "punk rock"
+                [32]
+                  count: 26
+                  name: "rock"
+                [33]
+                  count: 7
+                  name: "seattle"
+                [34]
+                  count: 3
+                  name: "sludge metal"
+                [35]
+                  count: 1
+                  name: "underground hip hop"
+                [36]
+                  count: 1
+                  name: "united states"
+                [37]
+                  count: 2
+                  name: "usa"
+      date: "1991"
+      country: "GB"
+      barcode: "5021509000501"
+      asin: ""
+    [23]
+      id: "321cf134-6053-444a-82a1-9bc182c56df1"
+      title: "Smells Like Teen Spirit"
+      status: "Official"
+      quality: "normal"
+      disambiguation: ""
+      packaging: "Cardboard/Paper Sleeve"
+      textrepresentation:
+        language: "eng"
+        script: "Latn"
+      artistcredit:
+        namecreditlist:
+          size 1 count 1 offset 0
+          [0]
+            joinphrase: ""
+            name: "Nirvana"
+            artist:
+              id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+              type: "Group"
+              name: "Nirvana"
+              sortname: "Nirvana"
+              gender: ""
+              country: "US"
+              disambiguation: "1980s–1990s US grunge band"
+              taglist:
+                size 38 count 38 offset 0
+                [0]
+                  count: 5
+                  name: "90s"
+                [1]
+                  count: 8
+                  name: "acoustic rock"
+                [2]
+                  count: 1
+                  name: "alternative"
+                [3]
+                  count: 1
+                  name: "alternative metal"
+                [4]
+                  count: 1
+                  name: "alternative pop"
+                [5]
+                  count: 31
+                  name: "alternative rock"
+                [6]
+                  count: 1
+                  name: "alternative/indie rock"
+                [7]
+                  count: 1
+                  name: "ambient"
+                [8]
+                  count: 8
+                  name: "american"
+                [9]
+                  count: 1
+                  name: "conscious hip hop"
+                [10]
+                  count: 1
+                  name: "diy"
+                [11]
+                  count: 1
+                  name: "electronic"
+                [12]
+                  count: 1
+                  name: "estados unidos"
+                [13]
+                  count: 1
+                  name: "ethereal"
+                [14]
+                  count: 1
+                  name: "ethnic"
+                [15]
+                  count: 1
+                  name: "experimental"
+                [16]
+                  count: 70
+                  name: "grunge"
+                [17]
+                  count: 1
+                  name: "grunge rock"
+                [18]
+                  count: 1
+                  name: "hard rock"
+                [19]
+                  count: 1
+                  name: "hip hop"
+                [20]
+                  count: 1
+                  name: "instrumental beats"
+                [21]
+                  count: 1
+                  name: "instrumental hip hop"
+                [22]
+                  count: 1
+                  name: "meditative"
+                [23]
+                  count: 1
+                  name: "new age"
+                [24]
+                  count: 12
+                  name: "noise rock"
+                [25]
+                  count: 1
+                  name: "pigfuck"
+                [26]
+                  count: 1
+                  name: "pop"
+                [27]
+                  count: 1
+                  name: "post-hardcore"
+                [28]
+                  count: 1
+                  name: "psychedelic pop"
+                [29]
+                  count: 1
+                  name: "psytrance"
+                [30]
+                  count: 2
+                  name: "punk"
+                [31]
+                  count: 1
+                  name: "punk rock"
+                [32]
+                  count: 26
+                  name: "rock"
+                [33]
+                  count: 7
+                  name: "seattle"
+                [34]
+                  count: 3
+                  name: "sludge metal"
+                [35]
+                  count: 1
+                  name: "underground hip hop"
+                [36]
+                  count: 1
+                  name: "united states"
+                [37]
+                  count: 2
+                  name: "usa"
+      date: "1991"
+      country: "NL"
+      barcode: "720641905075"
+      asin: ""
+    [24]
+      id: "3a5b8ac3-a20b-3e73-8eb6-de1bf97ef35e"
+      title: "Smells Like Teen Spirit"
+      status: "Official"
+      quality: "normal"
+      disambiguation: ""
+      packaging: ""
+      textrepresentation:
+        language: "eng"
+        script: "Latn"
+      artistcredit:
+        namecreditlist:
+          size 1 count 1 offset 0
+          [0]
+            joinphrase: ""
+            name: "Nirvana"
+            artist:
+              id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+              type: "Group"
+              name: "Nirvana"
+              sortname: "Nirvana"
+              gender: ""
+              country: "US"
+              disambiguation: "1980s–1990s US grunge band"
+              taglist:
+                size 38 count 38 offset 0
+                [0]
+                  count: 5
+                  name: "90s"
+                [1]
+                  count: 8
+                  name: "acoustic rock"
+                [2]
+                  count: 1
+                  name: "alternative"
+                [3]
+                  count: 1
+                  name: "alternative metal"
+                [4]
+                  count: 1
+                  name: "alternative pop"
+                [5]
+                  count: 31
+                  name: "alternative rock"
+                [6]
+                  count: 1
+                  name: "alternative/indie rock"
+                [7]
+                  count: 1
+                  name: "ambient"
+                [8]
+                  count: 8
+                  name: "american"
+                [9]
+                  count: 1
+                  name: "conscious hip hop"
+                [10]
+                  count: 1
+                  name: "diy"
+                [11]
+                  count: 1
+                  name: "electronic"
+                [12]
+                  count: 1
+                  name: "estados unidos"
+                [13]
+                  count: 1
+                  name: "ethereal"
+                [14]
+                  count: 1
+                  name: "ethnic"
+                [15]
+                  count: 1
+                  name: "experimental"
+                [16]
+                  count: 70
+                  name: "grunge"
+                [17]
+                  count: 1
+                  name: "grunge rock"
+                [18]
+                  count: 1
+                  name: "hard rock"
+                [19]
+                  count: 1
+                  name: "hip hop"
+                [20]
+                  count: 1
+                  name: "instrumental beats"
+                [21]
+                  count: 1
+                  name: "instrumental hip hop"
+                [22]
+                  count: 1
+                  name: "meditative"
+                [23]
+                  count: 1
+                  name: "new age"
+                [24]
+                  count: 12
+                  name: "noise rock"
+                [25]
+                  count: 1
+                  name: "pigfuck"
+                [26]
+                  count: 1
+                  name: "pop"
+                [27]
+                  count: 1
+                  name: "post-hardcore"
+                [28]
+                  count: 1
+                  name: "psychedelic pop"
+                [29]
+                  count: 1
+                  name: "psytrance"
+                [30]
+                  count: 2
+                  name: "punk"
+                [31]
+                  count: 1
+                  name: "punk rock"
+                [32]
+                  count: 26
+                  name: "rock"
+                [33]
+                  count: 7
+                  name: "seattle"
+                [34]
+                  count: 3
+                  name: "sludge metal"
+                [35]
+                  count: 1
+                  name: "underground hip hop"
+                [36]
+                  count: 1
+                  name: "united states"
+                [37]
+                  count: 2
+                  name: "usa"
+      date: "1991"
+      country: "US"
+      barcode: ""
+      asin: ""
+  isrclist:
+    size 1 count 1 offset 0
+    [0]
+      id: "USGF19942501"
+  relationlistlist:
+    size 2 count 2 offset 0
+    [0]
+      size 13 count 13 offset 0
+      targettype: "artist"
+      [0]
+        type: "engineer"
+        target: "221921a3-51fd-4a6e-8e24-f81510f43915"
+        direction: "backward"
+        attributelist:
+          size 1 count 1 offset 0
+          [0]
+            text: "assistant"
+        begin: ""
+        end: ""
+        ended: ""
+        artist:
+          id: "221921a3-51fd-4a6e-8e24-f81510f43915"
+          type: "Person"
+          name: "James Johnson"
+          sortname: "Johnson, James"
+          gender: ""
+          country: ""
+          disambiguation: "engineer"
+      [1]
+        type: "engineer"
+        target: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+        direction: "backward"
+        begin: ""
+        end: ""
+        ended: ""
+        artist:
+          id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+          type: "Group"
+          name: "Nirvana"
+          sortname: "Nirvana"
+          gender: ""
+          country: "US"
+          disambiguation: "1980s–1990s US grunge band"
+      [2]
+        type: "engineer"
+        target: "f340fcdd-79f4-4e0a-82b4-acfc8b922f4e"
+        direction: "backward"
+        attributelist:
+          size 1 count 1 offset 0
+          [0]
+            text: "assistant"
+        begin: ""
+        end: ""
+        ended: ""
+        artist:
+          id: "f340fcdd-79f4-4e0a-82b4-acfc8b922f4e"
+          type: "Person"
+          name: "Jeff Sheehan"
+          sortname: "Sheehan, Jeff"
+          gender: ""
+          country: "US"
+          disambiguation: ""
+      [3]
+        type: "engineer"
+        target: "ba30915c-4d33-43c5-8c37-ead0b8061517"
+        direction: "backward"
+        begin: ""
+        end: ""
+        ended: ""
+        artist:
+          id: "ba30915c-4d33-43c5-8c37-ead0b8061517"
+          type: "Person"
+          name: "Butch Vig"
+          sortname: "Vig, Butch"
+          gender: ""
+          country: "US"
+          disambiguation: ""
+      [4]
+        type: "instrument"
+        target: "3c9b356d-d1db-4f4e-a7a3-2d00c1d70255"
+        direction: "backward"
+        attributelist:
+          size 1 count 1 offset 0
+          [0]
+            text: "guitar"
+        begin: "1991-05"
+        end: "1991-05"
+        ended: "true"
+        artist:
+          id: "3c9b356d-d1db-4f4e-a7a3-2d00c1d70255"
+          type: "Person"
+          name: "Kurt Cobain"
+          sortname: "Cobain, Kurt"
+          gender: ""
+          country: "US"
+          disambiguation: "lead singer and guitarist for Nirvana"
+      [5]
+        type: "instrument"
+        target: "4d5f891d-9bce-45ae-ad86-912dd27252fa"
+        direction: "backward"
+        attributelist:
+          size 1 count 1 offset 0
+          [0]
+            text: "drums (drum set)"
+        begin: "1991-05"
+        end: "1991-05"
+        ended: "true"
+        artist:
+          id: "4d5f891d-9bce-45ae-ad86-912dd27252fa"
+          type: "Person"
+          name: "Dave Grohl"
+          sortname: "Grohl, Dave"
+          gender: ""
+          country: "US"
+          disambiguation: ""
+      [6]
+        type: "instrument"
+        target: "ac05e29f-0561-4445-bb26-5562d2389531"
+        direction: "backward"
+        attributelist:
+          size 1 count 1 offset 0
+          [0]
+            text: "bass guitar"
+        begin: "1991-05"
+        end: "1991-05"
+        ended: "true"
+        artist:
+          id: "ac05e29f-0561-4445-bb26-5562d2389531"
+          type: "Person"
+          name: "Krist Novoselic"
+          sortname: "Novoselic, Krist"
+          gender: ""
+          country: "US"
+          disambiguation: ""
+      [7]
+        type: "mix"
+        target: "05f87a3d-df77-42a0-b004-f1990b609dd5"
+        direction: "backward"
+        begin: ""
+        end: ""
+        ended: ""
+        artist:
+          id: "05f87a3d-df77-42a0-b004-f1990b609dd5"
+          type: "Person"
+          name: "Andy Wallace"
+          sortname: "Wallace, Andy"
+          gender: ""
+          country: "US"
+          disambiguation: "engineer"
+      [8]
+        type: "producer"
+        target: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+        direction: "backward"
+        begin: ""
+        end: ""
+        ended: ""
+        artist:
+          id: "5b11f4ce-a62d-471e-81fc-a69a8278c7da"
+          type: "Group"
+          name: "Nirvana"
+          sortname: "Nirvana"
+          gender: ""
+          country: "US"
+          disambiguation: "1980s–1990s US grunge band"
+      [9]
+        type: "producer"
+        target: "ba30915c-4d33-43c5-8c37-ead0b8061517"
+        direction: "backward"
+        begin: ""
+        end: ""
+        ended: ""
+        artist:
+          id: "ba30915c-4d33-43c5-8c37-ead0b8061517"
+          type: "Person"
+          name: "Butch Vig"
+          sortname: "Vig, Butch"
+          gender: ""
+          country: "US"
+          disambiguation: ""
+      [10]
+        type: "vocal"
+        target: "3c9b356d-d1db-4f4e-a7a3-2d00c1d70255"
+        direction: "backward"
+        attributelist:
+          size 1 count 1 offset 0
+          [0]
+            text: "lead vocals"
+        begin: "1991-05"
+        end: "1991-05"
+        ended: "true"
+        artist:
+          id: "3c9b356d-d1db-4f4e-a7a3-2d00c1d70255"
+          type: "Person"
+          name: "Kurt Cobain"
+          sortname: "Cobain, Kurt"
+          gender: ""
+          country: "US"
+          disambiguation: "lead singer and guitarist for Nirvana"
+      [11]
+        type: "vocal"
+        target: "4d5f891d-9bce-45ae-ad86-912dd27252fa"
+        direction: "backward"
+        attributelist:
+          size 1 count 1 offset 0
+          [0]
+            text: "background vocals"
+        begin: "1991-05"
+        end: "1991-05"
+        ended: "true"
+        artist:
+          id: "4d5f891d-9bce-45ae-ad86-912dd27252fa"
+          type: "Person"
+          name: "Dave Grohl"
+          sortname: "Grohl, Dave"
+          gender: ""
+          country: "US"
+          disambiguation: ""
+      [12]
+        type: "vocal"
+        target: "ac05e29f-0561-4445-bb26-5562d2389531"
+        direction: "backward"
+        attributelist:
+          size 1 count 1 offset 0
+          [0]
+            text: "background vocals"
+        begin: "1991-05"
+        end: "1991-05"
+        ended: "true"
+        artist:
+          id: "ac05e29f-0561-4445-bb26-5562d2389531"
+          type: "Person"
+          name: "Krist Novoselic"
+          sortname: "Novoselic, Krist"
+          gender: ""
+          country: "US"
+          disambiguation: ""
+    [1]
+      size 1 count 1 offset 0
+      targettype: "work"
+      [0]
+        type: "performance"
+        target: "9840e142-269d-3fa3-9805-041a9235c18a"
+        direction: "forward"
+        begin: "1991-05"
+        end: "1991-05"
+        ended: "true"
+        work:
+          id: "9840e142-269d-3fa3-9805-041a9235c18a"
+          type: "Song"
+          title: "Smells Like Teen Spirit"
+          iswclist:
+            size 1 count 1 offset 0
+            [0]
+              iswc: "T-070.243.691-6"
+          disambiguation: ""
+          language: "eng"
+  taglist:
+    size 13 count 13 offset 0
+    [0]
+      count: 1
+      name: "alternative"
+    [1]
+      count: 1
+      name: "alternative pop/rock"
+    [2]
+      count: 7
+      name: "alternative rock"
+    [3]
+      count: 1
+      name: "anthemic"
+    [4]
+      count: 1
+      name: "apathetic"
+    [5]
+      count: 1
+      name: "cryptic"
+    [6]
+      count: 1
+      name: "energetic"
+    [7]
+      count: 25
+      name: "grunge"
+    [8]
+      count: 1
+      name: "pop"
+    [9]
+      count: 1
+      name: "punk rock"
+    [10]
+      count: 1
+      name: "rebellious"
+    [11]
+      count: 5
+      name: "rock"
+    [12]
+      count: 1
+      name: "sarcastic"
+  rating:
+    votescount: 41
+    rating: 4.25
