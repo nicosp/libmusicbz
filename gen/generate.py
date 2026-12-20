@@ -309,7 +309,9 @@ def gen_compat():
  * for a program written for it to build with libmusicbz.  Only what
  * libmusicbz has: lookups and searches, not the collections' changes.
  * MBZ_QUERY_THROTTLED and MBZ_QUERY_CANCELLED are eQuery_FetchError here,
- * as libmusicbrainz5 has no others. */
+ * as libmusicbrainz5 has no others.  A request libmusicbz did not send,
+ * as too soon, has HTTP code 503 here, as if MusicBrainz had answered it,
+ * so that a program's retry on 503 goes on working. */
 #ifndef MUSICBZ_MB5_COMPAT_H
 #define MUSICBZ_MB5_COMPAT_H
 
@@ -462,7 +464,12 @@ static inline tQueryResult mb5_query_get_lastresult(Mb5Query q)
 
 static inline int mb5_query_get_lasthttpcode(Mb5Query q)
 {
-    return mbz_query_get_lasthttpcode((const mbz_query *) q);
+    const mbz_query *query = (const mbz_query *) q;
+    int code = mbz_query_get_lasthttpcode(query);
+    if (code == 0 &&
+        mbz_query_get_lastresult(query) == MBZ_QUERY_THROTTLED)
+        return 503;
+    return code;
 }
 
 static inline int mb5_query_get_lasterrormessage(Mb5Query q, char *str,

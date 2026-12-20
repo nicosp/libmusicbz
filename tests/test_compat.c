@@ -61,7 +61,9 @@ int main(void)
     /* MusicBrainz's pace: the next request at once is not sent. */
     CHECK(!mb5_query_lookup_discid(q, "d"));
     CHECK_INT(mb5_query_get_lastresult(q), eQuery_FetchError);
-    CHECK_INT(mb5_query_get_lasthttpcode(q), 0);
+    /* No HTTP code in libmusicbz's own, 503 in libmusicbrainz5's. */
+    CHECK_INT(mbz_query_get_lasthttpcode((const mbz_query *)q), 0);
+    CHECK_INT(mb5_query_get_lasthttpcode(q), 503);
     now += 1000;
 
     status = 503;

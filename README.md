@@ -71,10 +71,10 @@ While it waits it asks `cancel(data)` every 100 ms, and fails with
 The time is the process's for each server, shared by every query and every
 thread. With `mb5_compat.h`, `MBZ_QUERY_THROTTLED` and
 `MBZ_QUERY_CANCELLED` are `eQuery_FetchError`, as libmusicbrainz5 has no
-others. A 429 or 503 answer has its HTTP code there too, so a retry on
-`mb5_query_get_lasthttpcode()` (as cyanrip's) goes on working, as long as
-it waits for `mbz_query_get_wait()`: a request libmusicbz did not send has
-no HTTP code (0).
+others. A request libmusicbz did not send has HTTP code 503 there, as if
+MusicBrainz had answered it, and a 429 or 503 answer its own code, so a
+program's retry on `mb5_query_get_lasthttpcode()` (as cyanrip's) goes on
+working unchanged.
 
 ## How it differs from libmusicbrainz5
 
