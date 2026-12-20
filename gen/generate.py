@@ -527,6 +527,8 @@ def compat_class(name, cpp_of, props, is_list, item=None):
                 '{\n    return mbz_%s_get_offset((const %s *) o);\n}\n'
                 % (name, t)]
     for p in props:
+        if (name, p[0]) in spec.MBZ_ONLY:
+            continue
         kind, ct = getter_type(p)
         f = '%s_get_%s' % (ln, p[0])
         g = 'mbz_%s_get_%s' % (name, p[0])
@@ -613,6 +615,8 @@ def dump_fn(name, mb5name, props, item):
                 'mb5_%s_size(o), mb5_%s_get_count(o), mb5_%s_get_offset(o));'
                 % (mb5name, mb5name, mb5name)]
     for p in props:
+        if (name, p[0]) in spec.MBZ_ONLY:
+            continue
         kind, ct = getter_type(p)
         g = 'mb5_%s_get_%s' % (mb5name, p[0])
         if kind == 'str':

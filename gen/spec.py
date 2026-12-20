@@ -68,6 +68,12 @@ def extras():
             O('userrating', 'userrating', 'user-rating')]
 
 
+# The properties libmusicbrainz5 has no getter for, libmusicbz's own: not
+# in mb5_compat.h (nor in its dump). A track's MBID, which MusicBrainz
+# gives and Picard writes as MUSICBRAINZ_RELEASETRACKID.
+MBZ_ONLY = {('track', 'id')}
+
+
 # (lower name, C++ name, properties).  The C++ name is libmusicbrainz5's,
 # whose mb5_ functions mb5_compat.h maps.
 CLASSES = [
@@ -220,7 +226,7 @@ CLASSES = [
     ('track', 'Track', [
         I('position'), S('title'), O('recording', 'recording'),
         I('length'), ('artistcredit', 'credit', 'artist-credit', None),
-        S('number')]),
+        S('number'), S('id')]),
     ('userrating', 'UserRating', [I('userrating', 'value')]),
     ('usertag', 'UserTag', [S('name')]),
     ('work', 'Work', [

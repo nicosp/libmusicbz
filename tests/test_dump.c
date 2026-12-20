@@ -73,8 +73,8 @@ int main(int argc, char **argv)
         fprintf(stderr, "%s: cannot read\n", path);
         return 1;
     }
-    mbz_node *meta =
-        mbz_metadata_from_answer(argv[arg + 2], argv[arg + 3], NULL, json);
+    mbz_metadata *meta =
+        mbz_metadata_parse(argv[arg + 2], argv[arg + 3], NULL, json);
     free(json);
     if (!meta) {
         fprintf(stderr, "%s: not parsed\n", path);

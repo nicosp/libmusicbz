@@ -33,7 +33,12 @@ mbz_query_delete(q);
   gives is `const`: it belongs to the object it came from.
 - Queries: `mbz_query_query()` for any lookup, browse or search,
   `mbz_query_lookup_discid()` and `mbz_query_lookup_release()`, with a
-  user name and password and a proxy.
+  user name and password and a proxy. The server is a host name and a
+  port, or a URL (`https://mb.example:8443/mirror`).
+- `mbz_metadata_parse()`: the metadata of an answer's JSON fetched or
+  saved by other means, as a query would make it.
+- What libmusicbrainz5 has no getter for: `mbz_track_get_id()`, a track's
+  MBID (MUSICBRAINZ_RELEASETRACKID).
 - `<musicbz/mb5_compat.h>`: libmusicbrainz5's own names, `Mb5` handle
   types and `tQueryResult`, so that a program written for it builds with
   libmusicbz unchanged, but for the next point.
@@ -105,8 +110,12 @@ The interface itself:
 - `mbz_query_get_version()` gives `libmusicbz-v<version>`, and the user
   agent sent is the caller's (its `name-version` made `name/version`) then
   `libmusicbz/v<version>`.
-- MusicBrainz's servers are always reached on port 80 or, given port 443,
-  with HTTPS.
+- A server given as a host name is reached on its port with HTTP, or
+  with HTTPS on port 443, as libmusicbrainz5 does. One given as a URL is
+  reached as the URL says.
+- `mbz_track_get_id()`, `mbz_metadata_parse()`, `mbz_query_set_interval()`
+  and `mbz_query_set_retry()` are libmusicbz's own: `mb5_compat.h` has no
+  `mb5_` names for them.
 
 ## Building
 

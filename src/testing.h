@@ -2,7 +2,7 @@
  *
  * What the tests reach inside libmusicbz for (they link its objects):
  * canned answers in place of libcurl, a clock they move and a sleep that
- * moves it, and the parse of an answer alone. None of it is exported.
+ * moves it. None of it is exported.
  */
 #ifndef MUSICBZ_TESTING_H
 #define MUSICBZ_TESTING_H
@@ -28,10 +28,5 @@ void mbz_test_set_clock(long long (*clock)(void));
 void mbz_test_set_sleep(void (*sleep)(long long ms));
 /* Every server's next time forgotten. */
 void mbz_test_forget_servers(void);
-
-/* The metadata of answer @text to a request of @entity, @id, @resource,
-   as mbz_query_query() makes it; NULL if it is not a JSON object. */
-mbz_node *mbz_metadata_from_answer(const char *entity, const char *id,
-                                   const char *resource, const char *text);
 
 #endif

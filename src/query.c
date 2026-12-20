@@ -34,8 +34,10 @@
 
 struct mbz_query {
     char *user_agent;
-    char *server;
+    char *server; /* the host */
     int port;
+    bool https;
+    char *path; /* what the web service is under: "" or "/...", no '/' last */
     char *user_name;
     char *password;
     char *proxy_host;
@@ -403,12 +405,12 @@ static char *request_url(const mbz_query *query, const char *entity,
 
     buf b = {0};
     char head[64];
-    snprintf(head, sizeof(head), "%s://",
-             query->port == 443 ? "https" : "http");
-    adds(&b, head);
+    adds(&b, query->https ? "https://" : "http://");
     adds(&b, query->server);
-    snprintf(head, sizeof(head), ":%d/ws/2/", query->port);
+    snprintf(head, sizeof(head), ":%d", query->port);
     adds(&b, head);
+    adds(&b, query->path);
+    adds(&b, "/ws/2/");
     adds(&b, entity ? entity : "");
     if (id && *id) {
         adds(&b, "/");
@@ -701,9 +703,11 @@ static mbz_node *metadata_from_json(const char *entity, const char *id,
 }
 
 /* For the tests: the metadata of answer @text, as a query would make it. */
-mbz_node *mbz_metadata_from_answer(const char *entity, const char *id,
-                                   const char *resource, const char *text)
+mbz_metadata *mbz_metadata_parse(const char *entity, const char *id,
+                                 const char *resource, const char *text)
 {
+    if (!text)
+        return NULL;
     cJSON *json = cJSON_Parse(text);
     if (!cJSON_IsObject(json)) {
         cJSON_Delete(json);
@@ -711,7 +715,7 @@ mbz_node *mbz_metadata_from_answer(const char *entity, const char *id,
     }
     mbz_node *meta = metadata_from_json(entity, id, resource, json);
     cJSON_Delete(json);
-    return meta;
+    return (mbz_metadata *)meta;
 }
 
 mbz_metadata *mbz_query_query(mbz_query *query, const char *entity,
@@ -809,6 +813,75 @@ static char *user_agent(const char *ua)
     return b.s;
 }
 
+/* @n bytes of @s, as a string of its own. */
+static char *copy_part(const char *s, size_t n)
+{
+    char *copy = malloc(n + 1);
+    if (copy) {
+        memcpy(copy, s, n);
+        copy[n] = '\0';
+    }
+    return copy;
+}
+
+/* The query's host, port, scheme and path, from @server, a host name or
+   a URL; false if it is a URL libmusicbz cannot use (or without memory).
+ */
+static bool set_server(mbz_query *query, const char *server, int port)
+{
+    const char *rest = server ? strstr(server, "://") : NULL;
+    if (!rest) {
+        query->server = mbz_strdup(server ? server : "musicbrainz.org");
+        query->port = port ? port : 80;
+        query->https = query->port == 443;
+        query->path = mbz_strdup("");
+        return query->server && query->path;
+    }
+    size_t scheme = (size_t)(rest - server);
+    if (scheme == 5 && mbz_ascii_ncasecmp(server, "https", 5) == 0)
+        query->https = true;
+    else if (scheme != 4 || mbz_ascii_ncasecmp(server, "http", 4) != 0)
+        return false;
+    rest += 3;
+    /* The host, an IPv6 address in its brackets; then a port, if any. */
+    size_t host = strcspn(rest, "/?#");
+    const char *end = rest + host;
+    const char *colon = NULL;
+    for (const char *c = rest; c < end; c++)
+        if (*c == ']')
+            colon = NULL;
+        else if (*c == ':')
+            colon = c;
+    query->port = query->https ? 443 : 80;
+    if (colon) {
+        long n = 0;
+        if (colon + 1 == end)
+            return false;
+        for (const char *c = colon + 1; c < end; c++) {
+            if (*c < '0' || *c > '9' || n > 65535)
+                return false;
+            n = n * 10 + (*c - '0');
+        }
+        if (n < 1 || n > 65535)
+            return false;
+        query->port = (int)n;
+        host = (size_t)(colon - rest);
+    }
+    if (host == 0 || memchr(rest, '@', host) || *end == '?' || *end == '#')
+        return false;
+    if (*rest == '[' ? rest[host - 1] != ']' : memchr(rest, ':', host) != NULL)
+        return false;
+    /* The path, without its last '/'s. */
+    size_t path = strlen(end);
+    while (path > 0 && end[path - 1] == '/')
+        path--;
+    if (memchr(end, '?', path) || memchr(end, '#', path))
+        return false;
+    query->server = copy_part(rest, host);
+    query->path = copy_part(end, path);
+    return query->server && query->path;
+}
+
 mbz_query *mbz_query_new(const char *ua, const char *server, int port)
 {
     if (curl_global_init(CURL_GLOBAL_DEFAULT) != CURLE_OK)
@@ -816,12 +889,11 @@ mbz_query *mbz_query_new(const char *ua, const char *server, int port)
     mbz_query *query = calloc(1, sizeof(*query));
     if (query) {
         query->user_agent = user_agent(ua);
-        query->server = mbz_strdup(server ? server : "musicbrainz.org");
-        query->port = port ? port : 80;
         query->interval_ms = -1;
         query->last_error = mbz_strdup("");
     }
-    if (!query || !query->user_agent || !query->server || !query->last_error) {
+    if (!query || !query->user_agent || !set_server(query, server, port) ||
+        !query->last_error) {
         mbz_query_delete(query);
         if (!query)
             curl_global_cleanup();
@@ -836,6 +908,7 @@ void mbz_query_delete(mbz_query *query)
         return;
     free(query->user_agent);
     free(query->server);
+    free(query->path);
     free(query->user_name);
     free(query->password);
     free(query->proxy_host);
@@ -863,6 +936,7 @@ mbz_query *mbz_query_clone(const mbz_query *query)
         return NULL;
     }
     copy->port = query->port;
+    copy->https = query->https;
     copy->proxy_port = query->proxy_port;
     copy->interval_ms = query->interval_ms;
     copy->attempts = query->attempts;
@@ -873,6 +947,7 @@ mbz_query *mbz_query_clone(const mbz_query *query)
     copy->last_http_code = query->last_http_code;
     if (!copy_into(&copy->user_agent, query->user_agent) ||
         !copy_into(&copy->server, query->server) ||
+        !copy_into(&copy->path, query->path) ||
         !copy_into(&copy->user_name, query->user_name) ||
         !copy_into(&copy->password, query->password) ||
         !copy_into(&copy->proxy_host, query->proxy_host) ||

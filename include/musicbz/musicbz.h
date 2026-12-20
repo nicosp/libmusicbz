@@ -81,7 +81,16 @@ typedef bool (*mbz_cancel_callback)(void *data);
  * A query of @p server (NULL: "musicbrainz.org") on @p port (0: 80;
  * 443 is HTTPS), as @p user_agent: the program's name and version, as
  * "name/version" or "name-version" (made "name/version"), to which
- * libmusicbz adds its own. NULL without memory.
+ * libmusicbz adds its own.
+ *
+ * @p server may be a URL instead: "http://" or "https://", the host (an
+ * IPv6 address in brackets), a port if not the scheme's own, and the
+ * path the web service's /ws/2 is under, if any, as
+ * "https://musicbrainz.org" or "http://[::1]:5000/mb". @p port is not
+ * used then.
+ *
+ * NULL without memory, or if @p server is a URL of another scheme, or
+ * with a user name, a query or a fragment.
  */
 MBZ_API mbz_query *mbz_query_new(const char *user_agent, const char *server,
                                  int port);
@@ -123,6 +132,16 @@ MBZ_API mbz_release_list *mbz_query_lookup_discid(mbz_query *query,
  */
 MBZ_API mbz_release *mbz_query_lookup_release(mbz_query *query,
                                               const char *release);
+
+/**
+ * The metadata of @p json, an answer of the web service (with fmt=json)
+ * to a request of @p entity, @p id and @p resource, as mbz_query_query()
+ * would make it: for an answer saved, or fetched by other means. NULL if
+ * it is not a JSON object, or without memory. The caller frees it.
+ */
+MBZ_API mbz_metadata *mbz_metadata_parse(const char *entity, const char *id,
+                                         const char *resource,
+                                         const char *json);
 
 MBZ_API mbz_query_result mbz_query_get_lastresult(const mbz_query *query);
 /** The HTTP status of the last answer, or 0 if there was none: 0 for a

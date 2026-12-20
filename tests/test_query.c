@@ -434,6 +434,97 @@ static void test_retry(void)
     mbz_test_set_transport(transport);
 }
 
+static void test_server_url(void)
+{
+    static const struct {
+        const char *server;
+        int port;
+        const char *url; /* NULL: refused */
+    } cases[] = {
+        {"localhost", 8080, "http://localhost:8080/ws/2/release/r?fmt=json"},
+        {"mb.example", 443, "https://mb.example:443/ws/2/release/r?fmt=json"},
+        {"https://musicbrainz.org", 0,
+         "https://musicbrainz.org:443/ws/2/release/r?fmt=json"},
+        {"HTTP://mb.example/", 9,
+         "http://mb.example:80/ws/2/release/r?fmt=json"},
+        {"https://mb.example:8443/mirror/", 0,
+         "https://mb.example:8443/mirror/ws/2/release/r?fmt=json"},
+        {"http://[::1]:5000/mb", 0,
+         "http://[::1]:5000/mb/ws/2/release/r?fmt=json"},
+        {"http://[::1]", 0, "http://[::1]:80/ws/2/release/r?fmt=json"},
+        {"ftp://mb.example", 0, NULL},
+        {"http://", 0, NULL},
+        {"http://:80", 0, NULL},
+        {"http://mb.example:", 0, NULL},
+        {"http://mb.example:0", 0, NULL},
+        {"http://mb.example:65536", 0, NULL},
+        {"http://mb.example:8x", 0, NULL},
+        {"http://user@mb.example", 0, NULL},
+        {"http://mb.example/?a=b", 0, NULL},
+        {"http://mb.example#x", 0, NULL},
+        {"http://[::1", 0, NULL},
+        {"http://::1", 0, NULL},
+    };
+    answer(200, "HTTP/1.1 200 OK\r\n\r\n", ok_json);
+    for (size_t i = 0; i < sizeof(cases) / sizeof(cases[0]); i++) {
+        mbz_test_forget_servers();
+        mbz_query *q =
+            mbz_query_new("test-1.0", cases[i].server, cases[i].port);
+        if (!cases[i].url) {
+            if (q)
+                fprintf(stderr, "%s: not refused\n", cases[i].server);
+            CHECK(!q);
+            mbz_query_delete(q);
+            continue;
+        }
+        CHECK(q);
+        mbz_query *copy = mbz_query_clone(q);
+        mbz_query_delete(q);
+        mbz_metadata *m =
+            mbz_query_query(copy, "release", "r", NULL, 0, NULL, NULL);
+        CHECK(m);
+        mbz_metadata_delete(m);
+        CHECK_STR(last_url, cases[i].url);
+        mbz_query_delete(copy);
+    }
+    /* musicbrainz.org as a URL keeps its pace. */
+    mbz_test_forget_servers();
+    mbz_query *q = mbz_query_new("test-1.0", "https://musicbrainz.org", 0);
+    mbz_release *r = mbz_query_lookup_release(q, "r");
+    mbz_release_delete(r);
+    CHECK_INT(mbz_query_get_wait(q), 1000);
+    mbz_query_delete(q);
+}
+
+static void test_parse(void)
+{
+    static const char json[] =
+        "{\"id\":\"r1\",\"title\":\"T\",\"media\":[{\"position\":1,"
+        "\"tracks\":[{\"id\":\"t-mbid\",\"position\":1,\"number\":\"A1\","
+        "\"title\":\"One\",\"recording\":{\"id\":\"rec\"}}]}]}";
+    mbz_metadata *m = mbz_metadata_parse("release", "r1", NULL, json);
+    CHECK(m);
+    const mbz_release *rel = mbz_metadata_get_release(m);
+    CHECK(rel);
+    char buf[64];
+    mbz_release_get_title(rel, buf, sizeof(buf));
+    CHECK_STR(buf, "T");
+    const mbz_medium *medium =
+        mbz_medium_list_item(mbz_release_get_mediumlist(rel), 0);
+    const mbz_track *track =
+        mbz_track_list_item(mbz_medium_get_tracklist(medium), 0);
+    CHECK(track);
+    /* A track's MBID, which libmusicbrainz5 has no getter for. */
+    CHECK_INT(mbz_track_get_id(track, buf, sizeof(buf)), 6);
+    CHECK_STR(buf, "t-mbid");
+    mbz_track_get_number(track, buf, sizeof(buf));
+    CHECK_STR(buf, "A1");
+    mbz_metadata_delete(m);
+    CHECK(!mbz_metadata_parse("release", "r1", NULL, "[1]"));
+    CHECK(!mbz_metadata_parse("release", "r1", NULL, "not json"));
+    CHECK(!mbz_metadata_parse("release", "r1", NULL, NULL));
+}
+
 static void test_version(void)
 {
     char buf[64];
@@ -453,6 +544,8 @@ int main(void)
     test_throttled();
     test_interval();
     test_retry();
+    test_server_url();
+    test_parse();
     test_version();
     if (failures)
         fprintf(stderr, "%d checks failed\n", failures);
