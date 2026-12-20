@@ -1,6 +1,6 @@
 # libmusicbz news
 
-## 0.1.0 (not released)
+## 0.1.0 (2026-12-20)
 
 The first version: libmusicbrainz5's C interface, under the `mbz_`
 prefix and through `mb5_compat.h` under its own names, for lookups and
