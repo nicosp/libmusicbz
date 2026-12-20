@@ -27,6 +27,8 @@
 #define THROTTLE_DEFAULT_MS 2000
 /* A Retry-After of more than a day is a day. */
 #define THROTTLE_MAX_MS (24LL * 3600 * 1000)
+/* How often a waiting query asks its cancel callback. */
+#define CANCEL_POLL_MS 100
 /* What an answer may be at most. */
 #define MAX_ANSWER (64u * 1024 * 1024)
 
@@ -40,6 +42,11 @@ struct mbz_query {
     int proxy_port;
     char *proxy_user_name;
     char *proxy_password;
+    int interval_ms; /* less than 0: PACE_MS if paced(), else none */
+    int attempts;    /* 0: the query does not wait */
+    long long max_wait_ms;
+    mbz_cancel_callback cancel;
+    void *cancel_data;
     mbz_query_result last_result;
     int last_http_code;
     char *last_error;
@@ -48,6 +55,7 @@ struct mbz_query {
 /* What the tests put in place of libcurl and of the clock. */
 static mbz_test_transport test_transport;
 static long long (*test_clock)(void);
+static void (*test_sleep)(long long ms);
 
 void mbz_test_set_transport(mbz_test_transport transport)
 {
@@ -57,6 +65,21 @@ void mbz_test_set_transport(mbz_test_transport transport)
 void mbz_test_set_clock(long long (*clock)(void))
 {
     test_clock = clock;
+}
+
+void mbz_test_set_sleep(void (*sleep)(long long ms))
+{
+    test_sleep = sleep;
+}
+
+static void sleep_ms(long long ms)
+{
+    if (ms <= 0)
+        return;
+    if (test_sleep)
+        test_sleep(ms);
+    else
+        mbz_sleep_ms(ms);
 }
 
 static long long now_ms(void)
@@ -137,7 +160,7 @@ long long mbz_query_get_wait(const mbz_query *query)
 void mbz_query_wait(const mbz_query *query)
 {
     if (query)
-        mbz_sleep_ms(wait_ms(query));
+        sleep_ms(wait_ms(query));
 }
 
 static void set_error(mbz_query *query, mbz_query_result result, int code,
@@ -149,8 +172,16 @@ static void set_error(mbz_query *query, mbz_query_result result, int code,
     query->last_error = mbz_strdup(message ? message : "");
 }
 
-/* Whether a request may be sent now; if so, the next may not be before a
-   second from now (MusicBrainz's pace). If not, the query fails as the
+/* The least time between two requests of @query. */
+static int interval(const mbz_query *query)
+{
+    if (query->interval_ms >= 0)
+        return query->interval_ms;
+    return paced(query->server) ? PACE_MS : 0;
+}
+
+/* Whether a request may be sent now; if so, the next may not be before
+   the query's interval from now. If not, the query fails as the
    throttling answer before it did, or with 429 for the pace. */
 static bool take_turn(mbz_query *query)
 {
@@ -169,8 +200,8 @@ static bool take_turn(mbz_query *query)
     }
     s->code = 0;
     s->message[0] = '\0';
-    if (paced(query->server))
-        s->next_ms = now + PACE_MS;
+    if (interval(query) > 0)
+        s->next_ms = now + interval(query);
     mbz_unlock();
     return true;
 }
@@ -468,11 +499,13 @@ static CURLcode perform(const mbz_query *query, const char *url, answer *a,
     return rc;
 }
 
-/* GETs @url: the answer's body if it was 200, else NULL with the
-   query's result, code and message set. */
-static char *fetch(mbz_query *query, const char *url)
+/* GETs @url once: the answer's body if it was 200, else NULL with the
+   query's result, code and message set, and *@sent false if the request
+   was not sent as too soon. */
+static char *fetch_once(mbz_query *query, const char *url, bool *sent)
 {
-    if (!take_turn(query))
+    *sent = take_turn(query);
+    if (!*sent)
         return NULL;
 
     answer a = {.retry_after_ms = -1};
@@ -551,6 +584,42 @@ static char *fetch(mbz_query *query, const char *url)
     if (!a.data)
         a.data = mbz_strdup("");
     return a.data;
+}
+
+/* For a query that waits (mbz_query_set_retry()): sleeps until its
+   request may be sent, unless that is more than its longest wait (and
+   then the request is not sent); false, cancelled, if its callback said
+   to stop. */
+static bool wait_turn(mbz_query *query)
+{
+    for (;;) {
+        long long left = wait_ms(query);
+        if (left <= 0 || left > query->max_wait_ms)
+            return true;
+        if (query->cancel && query->cancel(query->cancel_data)) {
+            set_error(query, MBZ_QUERY_CANCELLED, 0, "cancelled");
+            return false;
+        }
+        sleep_ms(left < CANCEL_POLL_MS ? left : CANCEL_POLL_MS);
+    }
+}
+
+/* GETs @url, as fetch_once(); a query that waits waits for its turn
+   first, and after a 429 or 503 sends again, its attempts in all. */
+static char *fetch(mbz_query *query, const char *url)
+{
+    for (int attempt = 1;; attempt++) {
+        if (query->attempts > 0 && !wait_turn(query))
+            return NULL;
+        bool sent;
+        char *body = fetch_once(query, url, &sent);
+        if (body || query->last_result != MBZ_QUERY_THROTTLED ||
+            attempt >= query->attempts)
+            return body;
+        /* Not sent, as it would have been too long to wait. */
+        if (!sent && wait_ms(query) > query->max_wait_ms)
+            return NULL;
+    }
 }
 
 /* Metadata */
@@ -746,6 +815,7 @@ mbz_query *mbz_query_new(const char *ua, const char *server, int port)
         query->user_agent = user_agent(ua);
         query->server = mbz_strdup(server ? server : "musicbrainz.org");
         query->port = port ? port : 80;
+        query->interval_ms = -1;
         query->last_error = mbz_strdup("");
     }
     if (!query || !query->user_agent || !query->server || !query->last_error) {
@@ -791,6 +861,11 @@ mbz_query *mbz_query_clone(const mbz_query *query)
     }
     copy->port = query->port;
     copy->proxy_port = query->proxy_port;
+    copy->interval_ms = query->interval_ms;
+    copy->attempts = query->attempts;
+    copy->max_wait_ms = query->max_wait_ms;
+    copy->cancel = query->cancel;
+    copy->cancel_data = query->cancel_data;
     copy->last_result = query->last_result;
     copy->last_http_code = query->last_http_code;
     if (!copy_into(&copy->user_agent, query->user_agent) ||
@@ -848,6 +923,23 @@ void mbz_query_set_proxypassword(mbz_query *query, const char *s)
 {
     if (query)
         set_string(&query->proxy_password, s);
+}
+
+void mbz_query_set_interval(mbz_query *query, int interval_ms)
+{
+    if (query)
+        query->interval_ms = interval_ms < 0 ? -1 : interval_ms;
+}
+
+void mbz_query_set_retry(mbz_query *query, int attempts, long long max_wait_ms,
+                         mbz_cancel_callback cancel, void *data)
+{
+    if (!query)
+        return;
+    query->attempts = attempts > 0 ? attempts : 0;
+    query->max_wait_ms = max_wait_ms > 0 ? max_wait_ms : 0;
+    query->cancel = cancel;
+    query->cancel_data = data;
 }
 
 mbz_query_result mbz_query_get_lastresult(const mbz_query *query)

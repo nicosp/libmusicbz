@@ -21,11 +21,14 @@
  * What MusicBrainz didn't give is "", 0 or NULL.
  *
  * MusicBrainz asks for a request a second at most from each client, and
- * answers more with 429 or 503. libmusicbz never sleeps for it: a request
- * too soon after the last one to the same server, or before the time a
- * throttling answer gave, is not sent, and fails with
+ * answers more with 429 or 503. Each server has a time before which no
+ * request is sent to it: each request moves it a query's interval on
+ * (mbz_query_set_interval()), and a 429 or 503 to the time its
+ * Retry-After gives, or 2 seconds on. By default libmusicbz never sleeps
+ * for it: a request before that time is not sent, and fails with
  * MBZ_QUERY_THROTTLED. mbz_query_get_wait() says how long is left, and
- * mbz_query_wait() sleeps it, for a caller that will.
+ * mbz_query_wait() sleeps it, for a caller that will. A query given
+ * mbz_query_set_retry() waits itself, and sends again after a 429 or 503.
  *
  * libmusicbz is thread-safe as long as each query is used by one thread
  * at a time; the time of the next request to each server is the
@@ -65,8 +68,14 @@ typedef enum {
         sent, as it would have been too soon after the last one or before
         the time the server gave. mbz_query_get_wait() says how long to
         wait. */
-    MBZ_QUERY_THROTTLED
+    MBZ_QUERY_THROTTLED,
+    /** The cancel callback of mbz_query_set_retry() said to stop while
+        the query waited. */
+    MBZ_QUERY_CANCELLED
 } mbz_query_result;
+
+/** Whether to stop waiting: called with the @p data given with it. */
+typedef bool (*mbz_cancel_callback)(void *data);
 
 /**
  * A query of @p server (NULL: "musicbrainz.org") on @p port (0: 80;
@@ -132,6 +141,24 @@ MBZ_API int mbz_query_get_version(const mbz_query *query, char *str, int len);
 MBZ_API long long mbz_query_get_wait(const mbz_query *query);
 /** Sleeps until a request of @p query may be sent, if it needs to. */
 MBZ_API void mbz_query_wait(const mbz_query *query);
+
+/** The least milliseconds between two requests of @p query to its
+    server; less than 0, the default: 1000 for MusicBrainz's own servers
+    (a server name with "musicbrainz.org"), 0 for others. */
+MBZ_API void mbz_query_set_interval(mbz_query *query, int interval_ms);
+/**
+ * Has @p query wait itself, rather than fail with MBZ_QUERY_THROTTLED:
+ * before each request it sleeps until the request may be sent, and after
+ * a 429 or 503 it sends it again, @p attempts times in all. It does not
+ * wait if the wait would be more than @p max_wait_ms, and fails with
+ * MBZ_QUERY_THROTTLED then (or when it has made all its attempts). While
+ * it waits it calls @p cancel, if not NULL, with @p data, every 100 ms
+ * at most, and fails with MBZ_QUERY_CANCELLED if that returns true.
+ * @p attempts 0, the default, is not to wait.
+ */
+MBZ_API void mbz_query_set_retry(mbz_query *query, int attempts,
+                                 long long max_wait_ms,
+                                 mbz_cancel_callback cancel, void *data);
 
 /** The media of @p release with disc ID @p discid among their discs: a
     list of copies, the caller's, to free. */

@@ -283,6 +283,154 @@ static void test_throttled(void)
     mbz_query_delete(q);
 }
 
+static void test_interval(void)
+{
+    mbz_test_forget_servers();
+    mbz_query *q = mbz_query_new("test-1.0", "localhost", 8080);
+    answer(200, "HTTP/1.1 200 OK\r\n\r\n", ok_json);
+    /* Any server may be given one. */
+    mbz_query_set_interval(q, 250);
+    mbz_release *r = mbz_query_lookup_release(q, "r");
+    CHECK(r);
+    mbz_release_delete(r);
+    CHECK_INT(mbz_query_get_wait(q), 250);
+    CHECK(!mbz_query_lookup_release(q, "r"));
+    CHECK_STR(message(q), "429 Too Many Requests (not sent: wait 250 ms)");
+    fake_now += 250;
+    /* MusicBrainz's own: 0 is none, and less than 0 its second again. */
+    mbz_query *mb = mbz_query_new("test-1.0", NULL, 0);
+    mbz_query_set_interval(mb, 0);
+    r = mbz_query_lookup_release(mb, "r");
+    mbz_release_delete(r);
+    CHECK_INT(mbz_query_get_wait(mb), 0);
+    mbz_query_set_interval(mb, -5);
+    r = mbz_query_lookup_release(mb, "r");
+    mbz_release_delete(r);
+    CHECK_INT(mbz_query_get_wait(mb), 1000);
+    /* A clone has it too. */
+    mbz_query *copy = mbz_query_clone(q);
+    r = mbz_query_lookup_release(copy, "r");
+    CHECK(r);
+    mbz_release_delete(r);
+    CHECK_INT(mbz_query_get_wait(q), 250);
+    mbz_query_delete(copy);
+    mbz_query_delete(mb);
+    mbz_query_delete(q);
+}
+
+/* Answers given in turn, the last again once they are all given. */
+static mbz_test_answer answers[4];
+static int n_answers, answered;
+static long long slept;
+
+static void transport_in_turn(const char *url, mbz_test_answer *answer)
+{
+    (void)url;
+    sent++;
+    *answer = answers[answered < n_answers ? answered : n_answers - 1];
+    answered++;
+}
+
+static void sleep_fake(long long ms)
+{
+    slept += ms;
+    fake_now += ms;
+}
+
+static int cancel_calls, cancel_at;
+
+static bool cancel_after(void *data)
+{
+    int *calls = data;
+    return ++*calls >= cancel_at;
+}
+
+static void in_turn(int n, const mbz_test_answer *list)
+{
+    memcpy(answers, list, sizeof(*list) * (size_t)n);
+    n_answers = n;
+    answered = 0;
+    sent = 0;
+    slept = 0;
+}
+
+static const mbz_test_answer ok_answer = {0, 200, "HTTP/1.1 200 OK\r\n\r\n",
+                                          ok_json};
+static const mbz_test_answer busy_answer = {
+    0, 503, "HTTP/1.1 503 Service Unavailable\r\nRetry-After: 3\r\n\r\n", ""};
+static const mbz_test_answer too_many = {0, 429, "HTTP/2 429\r\n\r\n", ""};
+
+static void test_retry(void)
+{
+    mbz_test_set_transport(transport_in_turn);
+    mbz_test_set_sleep(sleep_fake);
+    mbz_test_forget_servers();
+    mbz_query *q = mbz_query_new("test-1.0", NULL, 0);
+    mbz_query_set_retry(q, 4, 60000, NULL, NULL);
+
+    /* A 503 with Retry-After 3, then a 429 without: 3 s, then 2 s. */
+    in_turn(3, (mbz_test_answer[]){busy_answer, too_many, ok_answer});
+    mbz_release *r = mbz_query_lookup_release(q, "r");
+    CHECK(r);
+    mbz_release_delete(r);
+    CHECK_INT(sent, 3);
+    CHECK_INT(slept, 5000);
+    CHECK_INT(mbz_query_get_lastresult(q), MBZ_QUERY_SUCCESS);
+    /* Then MusicBrainz's second, waited for. */
+    in_turn(1, &ok_answer);
+    r = mbz_query_lookup_release(q, "r");
+    CHECK(r);
+    mbz_release_delete(r);
+    CHECK_INT(slept, 1000);
+
+    /* Busy each time: its 4 attempts, then THROTTLED. */
+    in_turn(1, &busy_answer);
+    fake_now += 1000;
+    CHECK(!mbz_query_lookup_release(q, "r"));
+    CHECK_INT(sent, 4);
+    CHECK_INT(slept, 9000);
+    CHECK_INT(mbz_query_get_lastresult(q), MBZ_QUERY_THROTTLED);
+    CHECK_INT(mbz_query_get_lasthttpcode(q), 503);
+    CHECK_STR(message(q), "503 Service Unavailable");
+
+    /* More than its longest wait: none, and not sent. */
+    mbz_query_set_retry(q, 4, 2000, NULL, NULL);
+    in_turn(1, &ok_answer);
+    CHECK(!mbz_query_lookup_release(q, "r"));
+    CHECK_INT(sent, 0);
+    CHECK_INT(slept, 0);
+    CHECK_INT(mbz_query_get_lastresult(q), MBZ_QUERY_THROTTLED);
+    CHECK_STR(message(q), "503 Service Unavailable (not sent: wait 3000 ms)");
+
+    /* Cancelled while it waits: its callback asked each 100 ms. */
+    cancel_calls = 0;
+    cancel_at = 5;
+    mbz_query_set_retry(q, 4, 60000, cancel_after, &cancel_calls);
+    CHECK(!mbz_query_lookup_release(q, "r"));
+    CHECK_INT(sent, 0);
+    CHECK_INT(cancel_calls, 5);
+    CHECK_INT(slept, 400);
+    CHECK_INT(mbz_query_get_lastresult(q), MBZ_QUERY_CANCELLED);
+    CHECK_STR(message(q), "cancelled");
+    /* Not asked when there is nothing to wait for. */
+    fake_now += 3000;
+    cancel_calls = 0;
+    r = mbz_query_lookup_release(q, "r");
+    CHECK(r);
+    mbz_release_delete(r);
+    CHECK_INT(cancel_calls, 0);
+
+    /* Waiting off again: not sent, and THROTTLED at once. */
+    mbz_query_set_retry(q, 0, 0, NULL, NULL);
+    slept = 0;
+    CHECK(!mbz_query_lookup_release(q, "r"));
+    CHECK_INT(mbz_query_get_lastresult(q), MBZ_QUERY_THROTTLED);
+    CHECK_INT(slept, 0);
+    mbz_query_delete(q);
+    mbz_test_set_sleep(NULL);
+    mbz_test_set_transport(transport);
+}
+
 static void test_version(void)
 {
     char buf[64];
@@ -300,6 +448,8 @@ int main(void)
     test_errors();
     test_pace();
     test_throttled();
+    test_interval();
+    test_retry();
     test_version();
     if (failures)
         fprintf(stderr, "%d checks failed\n", failures);

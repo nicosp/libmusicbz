@@ -1,8 +1,8 @@
 /* SPDX-License-Identifier: LGPL-2.1-or-later
  *
  * What the tests reach inside libmusicbz for (they link its objects):
- * canned answers in place of libcurl, a clock they move, and the parse of
- * an answer alone. None of it is exported.
+ * canned answers in place of libcurl, a clock they move and a sleep that
+ * moves it, and the parse of an answer alone. None of it is exported.
  */
 #ifndef MUSICBZ_TESTING_H
 #define MUSICBZ_TESTING_H
@@ -24,6 +24,8 @@ typedef void (*mbz_test_transport)(const char *url, mbz_test_answer *answer);
 void mbz_test_set_transport(mbz_test_transport transport);
 /* The time, in milliseconds, is @clock's (NULL: the system's again). */
 void mbz_test_set_clock(long long (*clock)(void));
+/* Queries sleep with @sleep (NULL: the system's sleep again). */
+void mbz_test_set_sleep(void (*sleep)(long long ms));
 /* Every server's next time forgotten. */
 void mbz_test_forget_servers(void);
 

@@ -308,8 +308,8 @@ def gen_compat():
  * names, its Mb5 handle types (void *, as there) and its tQueryResult,
  * for a program written for it to build with libmusicbz.  Only what
  * libmusicbz has: lookups and searches, not the collections' changes.
- * MBZ_QUERY_THROTTLED is eQuery_FetchError here, as libmusicbrainz5 has
- * no other. */
+ * MBZ_QUERY_THROTTLED and MBZ_QUERY_CANCELLED are eQuery_FetchError here,
+ * as libmusicbrainz5 has no others. */
 #ifndef MUSICBZ_MB5_COMPAT_H
 #define MUSICBZ_MB5_COMPAT_H
 
@@ -457,7 +457,7 @@ static inline Mb5Metadata mb5_query_query(Mb5Query q, const char *entity,
 static inline tQueryResult mb5_query_get_lastresult(Mb5Query q)
 {
     mbz_query_result r = mbz_query_get_lastresult((const mbz_query *) q);
-    return r == MBZ_QUERY_THROTTLED ? eQuery_FetchError : (tQueryResult) r;
+    return r >= MBZ_QUERY_THROTTLED ? eQuery_FetchError : (tQueryResult) r;
 }
 
 static inline int mb5_query_get_lasthttpcode(Mb5Query q)

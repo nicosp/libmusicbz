@@ -44,11 +44,13 @@ What it has not: the collections' changes
 ## Too many requests
 
 MusicBrainz takes a request a second at most from each client, and answers
-more with 429 or 503 (with a `Retry-After`). libmusicbz never sleeps on its
-own:
+more with 429 or 503 (with a `Retry-After`). By default libmusicbz never
+sleeps on its own:
 
 - A request to musicbrainz.org less than a second after the last one is not
   sent. It fails with `MBZ_QUERY_THROTTLED` and HTTP code 429.
+  `mbz_query_set_interval()` sets that least time between requests, for
+  any server (by default a second for musicbrainz.org, none for others).
 - A 429 or 503 answer fails with `MBZ_QUERY_THROTTLED`. No request goes to
   that server before its `Retry-After` (in seconds, or as a date) is up, or
   two seconds if it gave none. A request before then is not sent: it fails
@@ -56,9 +58,17 @@ own:
 - `mbz_query_get_wait()` says how many milliseconds are left before a
   request may go (0: now), and `mbz_query_wait()` sleeps them, if any.
 
+A query given `mbz_query_set_retry(q, attempts, max_wait_ms, cancel, data)`
+waits itself instead: before each request it sleeps until it may go, and
+after a 429 or 503 it sends it again, `attempts` times in all. It does not
+wait more than `max_wait_ms`, and fails with `MBZ_QUERY_THROTTLED` then.
+While it waits it asks `cancel(data)` every 100 ms, and fails with
+`MBZ_QUERY_CANCELLED` if that says to stop.
+
 The time is the process's for each server, shared by every query and every
-thread. With `mb5_compat.h`, `MBZ_QUERY_THROTTLED` is `eQuery_FetchError`,
-as libmusicbrainz5 has no other. The HTTP code is 429 or 503 there, so a
+thread. With `mb5_compat.h`, `MBZ_QUERY_THROTTLED` and
+`MBZ_QUERY_CANCELLED` are `eQuery_FetchError`, as libmusicbrainz5 has no
+others. The HTTP code is 429 or 503 there, so a
 retry on `mb5_query_get_lasthttpcode()` (as cyanrip's) goes on working.
 
 ## How it differs from libmusicbrainz5
