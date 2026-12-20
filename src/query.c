@@ -181,8 +181,9 @@ static int interval(const mbz_query *query)
 }
 
 /* Whether a request may be sent now; if so, the next may not be before
-   the query's interval from now. If not, the query fails as the
-   throttling answer before it did, or with 429 for the pace. */
+   the query's interval from now. If not, the query fails as throttled,
+   without an HTTP code, as no answer came: its message the time left,
+   and the throttling answer that set it, if one did. */
 static bool take_turn(mbz_query *query)
 {
     mbz_lock();
@@ -190,12 +191,14 @@ static bool take_turn(mbz_query *query)
     long long now = now_ms();
     if (now < s->next_ms) {
         long long left = s->next_ms - now;
-        int code = s->code ? s->code : 429;
         char message[384];
-        snprintf(message, sizeof(message), "%s (not sent: wait %lld ms)",
-                 s->code ? s->message : "429 Too Many Requests", left);
+        if (s->code)
+            snprintf(message, sizeof(message),
+                     "not sent: wait %lld ms, after %s", left, s->message);
+        else
+            snprintf(message, sizeof(message), "not sent: wait %lld ms", left);
         mbz_unlock();
-        set_error(query, MBZ_QUERY_THROTTLED, code, message);
+        set_error(query, MBZ_QUERY_THROTTLED, 0, message);
         return false;
     }
     s->code = 0;

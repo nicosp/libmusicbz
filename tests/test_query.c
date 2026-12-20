@@ -205,8 +205,8 @@ static void test_pace(void)
     CHECK(!mbz_query_lookup_release(other, "r"));
     CHECK_INT(sent, before);
     CHECK_INT(mbz_query_get_lastresult(other), MBZ_QUERY_THROTTLED);
-    CHECK_INT(mbz_query_get_lasthttpcode(other), 429);
-    CHECK_STR(message(other), "429 Too Many Requests (not sent: wait 600 ms)");
+    CHECK_INT(mbz_query_get_lasthttpcode(other), 0);
+    CHECK_STR(message(other), "not sent: wait 600 ms");
     fake_now += 600;
     CHECK_INT(mbz_query_get_wait(q), 0);
     r = mbz_query_lookup_release(other, "r");
@@ -230,14 +230,15 @@ static void test_throttled(void)
     CHECK_INT(mbz_query_get_lasthttpcode(q), 503);
     CHECK_STR(message(q), "503 Service Unavailable");
     CHECK_INT(mbz_query_get_wait(q), 5000);
-    /* Before then: not sent, and the same answer, to the same time. */
+    /* Before then: not sent, no HTTP code, and the time left. */
     fake_now += 2000;
     int before = sent;
     CHECK(!mbz_query_lookup_release(q, "r"));
     CHECK_INT(sent, before);
     CHECK_INT(mbz_query_get_lastresult(q), MBZ_QUERY_THROTTLED);
-    CHECK_INT(mbz_query_get_lasthttpcode(q), 503);
-    CHECK_STR(message(q), "503 Service Unavailable (not sent: wait 3000 ms)");
+    CHECK_INT(mbz_query_get_lasthttpcode(q), 0);
+    CHECK_STR(message(q), "not sent: wait 3000 ms, after 503 Service "
+                          "Unavailable");
     CHECK_INT(mbz_query_get_wait(q), 3000);
     fake_now += 3000;
     CHECK_INT(mbz_query_get_wait(q), 0);
@@ -295,7 +296,7 @@ static void test_interval(void)
     mbz_release_delete(r);
     CHECK_INT(mbz_query_get_wait(q), 250);
     CHECK(!mbz_query_lookup_release(q, "r"));
-    CHECK_STR(message(q), "429 Too Many Requests (not sent: wait 250 ms)");
+    CHECK_STR(message(q), "not sent: wait 250 ms");
     fake_now += 250;
     /* MusicBrainz's own: 0 is none, and less than 0 its second again. */
     mbz_query *mb = mbz_query_new("test-1.0", NULL, 0);
@@ -400,7 +401,9 @@ static void test_retry(void)
     CHECK_INT(sent, 0);
     CHECK_INT(slept, 0);
     CHECK_INT(mbz_query_get_lastresult(q), MBZ_QUERY_THROTTLED);
-    CHECK_STR(message(q), "503 Service Unavailable (not sent: wait 3000 ms)");
+    CHECK_INT(mbz_query_get_lasthttpcode(q), 0);
+    CHECK_STR(message(q), "not sent: wait 3000 ms, after 503 Service "
+                          "Unavailable");
 
     /* Cancelled while it waits: its callback asked each 100 ms. */
     cancel_calls = 0;

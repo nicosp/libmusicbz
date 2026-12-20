@@ -125,9 +125,8 @@ MBZ_API mbz_release *mbz_query_lookup_release(mbz_query *query,
                                               const char *release);
 
 MBZ_API mbz_query_result mbz_query_get_lastresult(const mbz_query *query);
-/** The HTTP status of the last answer, or 0 if there was none. A request
-    not sent as too soon has the status of the throttling answer before
-    it, or 429. */
+/** The HTTP status of the last answer, or 0 if there was none: 0 for a
+    request libmusicbz did not send as too soon. */
 MBZ_API int mbz_query_get_lasthttpcode(const mbz_query *query);
 /** Why the last request failed (a string getter), "" if it didn't. */
 MBZ_API int mbz_query_get_lasterrormessage(const mbz_query *query, char *str,

@@ -48,13 +48,16 @@ more with 429 or 503 (with a `Retry-After`). By default libmusicbz never
 sleeps on its own:
 
 - A request to musicbrainz.org less than a second after the last one is not
-  sent. It fails with `MBZ_QUERY_THROTTLED` and HTTP code 429.
+  sent. It fails with `MBZ_QUERY_THROTTLED` and no HTTP code (0), as no
+  answer came: the message says "not sent: wait 600 ms".
   `mbz_query_set_interval()` sets that least time between requests, for
   any server (by default a second for musicbrainz.org, none for others).
 - A 429 or 503 answer fails with `MBZ_QUERY_THROTTLED`. No request goes to
   that server before its `Retry-After` (in seconds, or as a date) is up, or
   two seconds if it gave none. A request before then is not sent: it fails
-  as the answer did, with the same code and message, and the time left.
+  with `MBZ_QUERY_THROTTLED` and no HTTP code, and its message has the time
+  left and the answer that set it ("not sent: wait 3000 ms, after 503
+  Service Unavailable").
 - `mbz_query_get_wait()` says how many milliseconds are left before a
   request may go (0: now), and `mbz_query_wait()` sleeps them, if any.
 
@@ -68,8 +71,10 @@ While it waits it asks `cancel(data)` every 100 ms, and fails with
 The time is the process's for each server, shared by every query and every
 thread. With `mb5_compat.h`, `MBZ_QUERY_THROTTLED` and
 `MBZ_QUERY_CANCELLED` are `eQuery_FetchError`, as libmusicbrainz5 has no
-others. The HTTP code is 429 or 503 there, so a
-retry on `mb5_query_get_lasthttpcode()` (as cyanrip's) goes on working.
+others. A 429 or 503 answer has its HTTP code there too, so a retry on
+`mb5_query_get_lasthttpcode()` (as cyanrip's) goes on working, as long as
+it waits for `mbz_query_get_wait()`: a request libmusicbz did not send has
+no HTTP code (0).
 
 ## How it differs from libmusicbrainz5
 
